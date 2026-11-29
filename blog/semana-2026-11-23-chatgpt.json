@@ -1,0 +1,287 @@
+{
+  "schema": "recap-week/1",
+  "generated_at": {
+    "utc": "2026-11-29T11:53:00Z",
+    "madrid": "2026-11-29T12:53:00+01:00"
+  },
+  "week": {
+    "monday": "2026-11-23",
+    "yyyymmdd": "20261123",
+    "timezone": "Europe/Madrid",
+    "start": {
+      "utc": "2026-11-22T23:00:00Z",
+      "madrid": "2026-11-23T00:00:00+01:00"
+    },
+    "end_exclusive": {
+      "utc": "2026-11-29T23:00:00Z",
+      "madrid": "2026-11-30T00:00:00+01:00"
+    },
+    "covered_until": {
+      "utc": "2026-11-29T11:53:00Z",
+      "madrid": "2026-11-29T12:53:00+01:00"
+    },
+    "complete": false,
+    "start_effective": {
+      "utc": "2026-11-22T23:00:00Z",
+      "madrid": "2026-11-23T00:00:00+01:00"
+    },
+    "start_note": "Semana natural; domingo en curso. Cobertura contextual no exhaustiva."
+  },
+  "sources": {
+    "threads": "Recuperación contextual de conversaciones Skynet; pertenencia formal y exhaustividad no verificables para todos los hilos.",
+    "session_events": "No disponible",
+    "session_meta": "No disponible",
+    "github": "Referencias reportadas en conversación; no auditadas directamente.",
+    "reference_schema": "recap-week-1.schema.json y semana-2026-11-15-chatgpt.json"
+  },
+  "projects": [
+    {
+      "key": "skynet",
+      "repo": "guilu/skynet",
+      "surface": "ChatGPT (contexto relacionado con Skynet)",
+      "prompts": [
+        {
+          "at": null,
+          "session_id": "chatgpt_reconstructed_20261123_01",
+          "thread": "Skyny v5: diseño e integración",
+          "message_id": null,
+          "text": "Revisar la evolución de Skyny v5 y su integración web.",
+          "text_kind": "parafraseado",
+          "timestamp_precision": "day",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-25"
+        },
+        {
+          "at": null,
+          "session_id": "chatgpt_reconstructed_20261123_02",
+          "thread": "Skyny v5: controles",
+          "message_id": null,
+          "text": "Cambiar la interacción de Skyny: botón izquierdo para rotar y derecho para mover.",
+          "text_kind": "parafraseado",
+          "timestamp_precision": "day",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-25"
+        },
+        {
+          "at": null,
+          "session_id": "chatgpt_reconstructed_20261123_03",
+          "thread": "Hermes: adaptación del bridge",
+          "message_id": null,
+          "text": "Solicitar a Hermes la adaptación de Skynet Commands y una prueba de diagnóstico del MBP-2011.",
+          "text_kind": "parafraseado",
+          "timestamp_precision": "day",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-26"
+        },
+        {
+          "at": null,
+          "session_id": "chatgpt_reconstructed_20261123_04",
+          "thread": "Bridge: pruebas y diagnóstico",
+          "message_id": null,
+          "text": "Revisar el estado del bridge y la ejecución de la issue #13.",
+          "text_kind": "parafraseado",
+          "timestamp_precision": "day",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-27"
+        },
+        {
+          "at": null,
+          "session_id": "chatgpt_reconstructed_20261123_05",
+          "thread": "Hermes: canal bidireccional",
+          "message_id": null,
+          "text": "Permitir enviar un prompt libre a Hermes y recibir el resultado en la misma issue.",
+          "text_kind": "parafraseado",
+          "timestamp_precision": "day",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-27"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "chatgpt_reconstructed_20261123_01",
+      "kind": "hilo_reconstruido",
+      "title": "Skyny v5: diseño e integración",
+      "thread": "Skyny v5: diseño e integración",
+      "model": null,
+      "created_at": null,
+      "last_activity": null,
+      "status": "desconocido",
+      "prompts": null,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "2026-11-25; bloque temático, no sesión original identificada.",
+        "Cuerpo onigiri, manos esféricas, visor circular con ojos cian/blancos, texto y estados; Scouter decorativo inspirado en Dragon Ball. Integración Three.js reportada; animación en login mostrada por el usuario."
+      ]
+    },
+    {
+      "session_id": "chatgpt_reconstructed_20261123_02",
+      "kind": "hilo_reconstruido",
+      "title": "Skyny v5: controles",
+      "thread": "Skyny v5: controles",
+      "model": null,
+      "created_at": null,
+      "last_activity": null,
+      "status": "desconocido",
+      "prompts": null,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "2026-11-25; bloque temático, no sesión original identificada.",
+        "Se acordó arrastre izquierdo para rotar, derecho para desplazar, clic sin arrastre para pop y modo Girar en móvil. Prompt enviado a Claude; implementación de estos cambios no verificada."
+      ]
+    },
+    {
+      "session_id": "chatgpt_reconstructed_20261123_03",
+      "kind": "hilo_reconstruido",
+      "title": "Hermes: adaptación del bridge",
+      "thread": "Hermes: adaptación del bridge",
+      "model": null,
+      "created_at": null,
+      "last_activity": null,
+      "status": "desconocido",
+      "prompts": null,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "2026-11-26; bloque temático, no sesión original identificada.",
+        "Issue #12 de guilu/skynet-commands; se pidió implementación, pruebas y validación real. Hermes en Omarchy."
+      ]
+    },
+    {
+      "session_id": "chatgpt_reconstructed_20261123_04",
+      "kind": "hilo_reconstruido",
+      "title": "Bridge: pruebas y diagnóstico",
+      "thread": "Bridge: pruebas y diagnóstico",
+      "model": null,
+      "created_at": null,
+      "last_activity": null,
+      "status": "desconocido",
+      "prompts": null,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "2026-11-27; bloque temático, no sesión original identificada.",
+        "98 pruebas locales superadas según informe conversacional; despliegue y E2E pendientes. Bridge detenido; issue #13 con texto libre sin etiqueta ni JSON estructurado. MBP-2011 reportado no accesible; diagnóstico no confirmado independientemente."
+      ]
+    },
+    {
+      "session_id": "chatgpt_reconstructed_20261123_05",
+      "kind": "hilo_reconstruido",
+      "title": "Hermes: canal bidireccional",
+      "thread": "Hermes: canal bidireccional",
+      "model": null,
+      "created_at": null,
+      "last_activity": null,
+      "status": "desconocido",
+      "prompts": null,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "2026-11-27; bloque temático, no sesión original identificada.",
+        "Se aceptó añadir hermes.prompt manteniendo los cuatro comandos existentes, autenticación, aprobaciones, permisos, etiqueta, prevención de duplicados y bucles; sin modelos adicionales. Se preparó solicitud de pruebas, documentación, despliegue en Omarchy y prueba E2E. No se confirma implementación."
+      ]
+    }
+  ],
+  "prs": {
+    "merged": [],
+    "note": "No auditado; lista vacía no significa cero PRs."
+  },
+  "issues_closed": [],
+  "milestones_closed": [],
+  "dead_ends": [
+    {
+      "at": null,
+      "session_id": "chatgpt_reconstructed_20261123_04",
+      "pr": null,
+      "what": "Issue #13 no ejecutada correctamente",
+      "detail": "98 pruebas locales superadas según informe conversacional; despliegue y E2E pendientes. Bridge detenido; issue #13 con texto libre sin etiqueta ni JSON estructurado. MBP-2011 reportado no accesible; diagnóstico no confirmado independientemente.",
+      "outcome": "Pendiente de despliegue y prueba estructurada.",
+      "date_madrid": "2026-11-27"
+    }
+  ],
+  "decisions": [
+    {
+      "at": null,
+      "what": "Se acordó arrastre izquierdo para rotar, derecho para desplazar, clic sin arrastre para pop y modo Girar en móvil. Prompt enviado a Claude; implementación de estos cambios no verificada.",
+      "by": "Usuario y ChatGPT",
+      "thread": "Skyny v5: controles",
+      "date_madrid": "2026-11-25"
+    },
+    {
+      "at": null,
+      "what": "Se aceptó añadir hermes.prompt manteniendo los cuatro comandos existentes, autenticación, aprobaciones, permisos, etiqueta, prevención de duplicados y bucles; sin modelos adicionales. Se preparó solicitud de pruebas, documentación, despliegue en Omarchy y prueba E2E. No se confirma implementación.",
+      "by": "Usuario y ChatGPT",
+      "thread": "Hermes: canal bidireccional",
+      "date_madrid": "2026-11-27"
+    }
+  ],
+  "summary": {
+    "prompts": null,
+    "sessions": null,
+    "reconstructed_topics": 5,
+    "recovered_prompt_texts": 0,
+    "note": "Cinco bloques temáticos reconstruidos; no equivalen a sesiones ni mensajes completos. Se excluyen conversaciones ajenas a Skynet.",
+    "windows_5h": null,
+    "prs_merged": null,
+    "additions": null,
+    "deletions": null,
+    "weekly_quota": null
+  },
+  "windows_5h": [],
+  "unavailable": [
+    {
+      "item": "Inventario completo de hilos y pertenencia formal al proyecto",
+      "why": "Recuperación contextual parcial."
+    },
+    {
+      "item": "Prompts literales, IDs y horas originales",
+      "why": "No se dispone de transcripción completa; IDs sintéticos."
+    },
+    {
+      "item": "Modelos, tokens, costes, cuotas y ventanas",
+      "why": "Sin telemetría histórica."
+    },
+    {
+      "item": "PRs, issues cerradas, milestones y líneas",
+      "why": "Sin auditoría directa de GitHub."
+    },
+    {
+      "item": "Despliegue y prueba E2E del bridge",
+      "why": "No confirmados en el contexto recuperado."
+    }
+  ],
+  "digest_markdown": "# Skynet — 23–29 noviembre 2026\n\n## 2026-11-25 — Skyny v5: diseño e integración\nCuerpo onigiri, manos esféricas, visor circular con ojos cian/blancos, texto y estados; Scouter decorativo inspirado en Dragon Ball. Integración Three.js reportada; animación en login mostrada por el usuario.\n\n## 2026-11-25 — Skyny v5: controles\nSe acordó arrastre izquierdo para rotar, derecho para desplazar, clic sin arrastre para pop y modo Girar en móvil. Prompt enviado a Claude; implementación de estos cambios no verificada.\n\n## 2026-11-26 — Hermes: adaptación del bridge\nIssue #12 de guilu/skynet-commands; se pidió implementación, pruebas y validación real. Hermes en Omarchy.\n\n## 2026-11-27 — Bridge: pruebas y diagnóstico\n98 pruebas locales superadas según informe conversacional; despliegue y E2E pendientes. Bridge detenido; issue #13 con texto libre sin etiqueta ni JSON estructurado. MBP-2011 reportado no accesible; diagnóstico no confirmado independientemente.\n\n## 2026-11-27 — Hermes: canal bidireccional\nSe aceptó añadir hermes.prompt manteniendo los cuatro comandos existentes, autenticación, aprobaciones, permisos, etiqueta, prevención de duplicados y bucles; sin modelos adicionales. Se preparó solicitud de pruebas, documentación, despliegue en Omarchy y prueba E2E. No se confirma implementación.\n\nCobertura parcial hasta el 29/11 a las 12:53 CET. Datos reportados, no auditados."
+}
