@@ -1,0 +1,1224 @@
+{
+  "schema": "recap-week/1",
+  "generated_at": {
+    "utc": "2026-11-29T12:01:13Z",
+    "madrid": "2026-11-29T13:01:13+01:00"
+  },
+  "week": {
+    "monday": "2026-11-23",
+    "yyyymmdd": "20261123",
+    "timezone": "Europe/Madrid",
+    "start": {
+      "utc": "2026-11-22T23:00:00Z",
+      "madrid": "2026-11-23T00:00:00+01:00"
+    },
+    "end_exclusive": {
+      "utc": "2026-11-29T23:00:00Z",
+      "madrid": "2026-11-30T00:00:00+01:00"
+    },
+    "covered_until": {
+      "utc": "2026-11-29T12:01:13Z",
+      "madrid": "2026-11-29T13:01:13+01:00"
+    },
+    "complete": false,
+    "start_effective": {
+      "utc": "2026-11-22T15:19:24Z",
+      "madrid": "2026-11-22T16:19:24+01:00"
+    },
+    "start_note": "el periodo empieza antes del lunes para recoger lo que quedó fuera del informe anterior"
+  },
+  "sources": {
+    "threads": "hilos y chat del proyecto (mensajes de Diego con su hora)",
+    "session_events": "rate_limit_event y result de cada sesión (list_events)",
+    "session_meta": "get_session (uso acumulado, modelo, fechas)",
+    "github": "API de GitHub para PRs e issues; git log de main para líneas por PR (squash)"
+  },
+  "projects": [
+    {
+      "key": "skynet",
+      "repo": "guilu/skynet",
+      "surface": "Claude (proyecto «Skynet», sesiones en la nube)",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-11-23T06:42:03Z",
+            "madrid": "2026-11-23T07:42:03+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y64JtAjnWVG9HniCaBMYFjuY",
+          "text": "donde tenía que dejar el estudio 3d de skyny para actualizar el que hay ahora?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T06:43:43Z",
+            "madrid": "2026-11-23T07:43:43+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6Kn43U4bnZ5xRhJ1ihL1GLs",
+          "text": "hemos generado la nueva que es skyny-v5.html, así que quiero que portes la v5"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T17:48:48Z",
+            "madrid": "2026-11-23T18:48:48+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6RFpyq8vQr2qr57SeeJYqiL",
+          "text": "gemini (antigravity) ha actualizado la versión v5, vamos a integrarla en la web"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T18:14:20Z",
+            "madrid": "2026-11-23T19:14:20+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y629xGNDnrR7TPqb1wc7us8d",
+          "text": "acabo de crear un trabajo en Akademia y está Por empezar AKA-1 y tengo AKA-2 Entregado, pero en la lista de trabajos AKA-1 aparece como Abierto cuando en su detalle veo que está entregado.."
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T18:27:25Z",
+            "madrid": "2026-11-23T19:27:25+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6LrY62Dkjn3vqWh1Etpokq2",
+          "text": "podemos poner a skyny flotando encima de la web... que el canvas esté por encima de la pagina y que tenga como límites los bordes de la pantalla, con el raton podemos quitarlo de en medio para poder pinchar en los botones y formularios de la pagina... \nQue esté por una capa encima en Z y vaya interactuando con nostros... ya buscaremos que animaciones hacemos cuando baja la cortina, para que salga el de la web y entre el de la cortina"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T20:04:39Z",
+            "madrid": "2026-11-23T21:04:39+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6SenJoMh2oZLU4D36sYbwGL",
+          "text": "vale pon a skyny el doble de grande... y ahora que ya está en la pagina sobra el skyny 2D que aparece cuando no hay alguna lista, aprobaciones, no ah ejecuciones en marcha, etc. Y el skyny 2D de la ficha de proyecto  también lo vamos a quitar  pero quiero saber como guardamos los diferentes textos que salen en el bocadillo de skyny, porque podemos reutilizarlo para el skyny 3D, que se vean esos textos en el scouter, cuando lo lleve puesto."
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T20:19:30Z",
+            "madrid": "2026-11-23T21:19:30+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6MF1iQ9gxeF9p4vQBffmde5",
+          "text": "el scouter está en el v5, se le puede poner texto en una textarea y sale en el scouter... revisa este html e intégralo todo en la web"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T21:04:52Z",
+            "madrid": "2026-11-23T22:04:52+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6DZX9rJrMadNJx5rpXLNK1y",
+          "text": "vamos a hacer el cristal mas grande, a lo mejor hay que hacer mas grande a skyny.\nOtra cosa que hay que arreglar es la animación de bajar y subir la cortina no tiene que empezar hasta que no haya acabado la animación de skyny de entrar o de salir. Es decir, cuando hago click en SKYNET para bajar la cortina, antes de empezar a bajar, se ejecuta la animación de salir del skyny de la web, se baja la cortina, enpieza la animación de entrada en el skyny de la cortina. Al cerrar la cortina igual, no se sube la cortina todavía, se hace la animación completa de salir en el skyny de la cortina, se sube la cortina y se ejecuta la animación entera de entrar en el skyny de la web. El skyny de la cortina también podemos hacerlo grande de 512px o algo así a ver que tal queda"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T21:28:10Z",
+            "madrid": "2026-11-23T22:28:10+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6ETe4zmTGtrwNVRDaMAEgrR",
+          "text": "no me gusta el scouter grande que le tape la cara... prefiero como antes y quizas que se haga zoom a skyny o solo a la zona del scouter... y 512px en la cortina es demasiado grande. Y la animación de entrar y salir no hay que hacerla cada vez que en la cortina se cambia a una conversación nueva, o el histórico o una conversación anterior, solamente al bajar la cortina y al subirla."
+        },
+        {
+          "at": {
+            "utc": "2026-11-24T06:37:18Z",
+            "madrid": "2026-11-24T07:37:18+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y65ZLtkbFSHrtXwxfLzfJEJs",
+          "text": "lo del zoom me gusta pero no tanto que se vea recortado skyny a un cuadrado... o que se vea todo skyny o si va a ser un cuadrado que se amplie más todavía y se vea solamente el scouter en toda la ventana de zoom. Mira a ver que es mejor"
+        },
+        {
+          "at": {
+            "utc": "2026-11-24T07:06:18Z",
+            "madrid": "2026-11-24T08:06:18+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6UH8bivyqdFFwvq3Q3aDQ3K",
+          "text": "vamos a hacer que cuando no tiene el scouter el texto salga en el visor de skyny desplazandose hacia la izquierda como en el login.\nVamos a rediseñar el detalle del workflow: Vamos a poner 2 tabs principales, resumen y detalle, en el resumen vamos a poner hasta la ejecución completada (imagen 1) y en el detalle vamos a poner  el resto (imagen 2)\n\nlos 4 cuadros con los key points  ocupan mucho sitio (imagen 3) y se puede mostrar con chips o con pills de colores en un panel de Stats."
+        },
+        {
+          "at": {
+            "utc": "2026-11-24T16:41:16Z",
+            "madrid": "2026-11-24T17:41:16+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y652WEqa6f9ZGesz66CaGAwK",
+          "text": "la animación del ultimo fichero /Users/diegobarrioh/code/skyny-studio/skyny-v5.html estaba cambiada, no me da la sensación de que se ha cambiado en la web, puedes revisar si la web tiene la ultima versión de la animación de entrada y salida"
+        },
+        {
+          "at": {
+            "utc": "2026-11-25T13:40:27Z",
+            "madrid": "2026-11-25T14:40:27+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y65Na4jpk6xqiR1gNG9o5t19",
+          "text": "Implementa los controles de movimiento y rotación de Skyny v5 en la web de Skynet.\n\nLocaliza la integración actual de Skyny en Three.js y revisa cómo funcionan el arrastre y la animación «pop». Usa el estudio HTML como referencia para la rotación sobre los ejes X e Y y aplica el cambio al Skyny integrado en la web.\n\nEn escritorio:\n- Botón izquierdo y arrastre sobre Skyny: rota el modelo sobre su propio centro. El movimiento horizontal controla el giro en Y y el vertical, la inclinación en X. Su posición en la página se mantiene.\n- Botón derecho y arrastre sobre Skyny: mueve su contenedor por la página, conservando la orientación del modelo.\n- Clic izquierdo sin arrastre: reproduce la animación «pop» actual de los brazos una sola vez.\n- Suprime el menú contextual del navegador solo sobre Skyny.\n\nEn móvil:\n- Por defecto, arrastrar con un dedo sobre Skyny lo mueve por la página.\n- Añade un control discreto «Girar» con un estado activo visible. Al activarlo, arrastrar con un dedo rota el modelo. Al desactivarlo, el arrastre vuelve a moverlo.\n- Un toque sobre Skyny sin arrastrar sigue reproduciendo el «pop».\n\nReutiliza la lógica de arrastre existente. Usa eventos de puntero y un pequeño umbral de movimiento para distinguir un clic de un arrastre. Captura el puntero solo cuando el gesto comienza sobre Skyny y limpia el estado al soltarlo o cancelarlo. Mantén independientes la posición del contenedor, la orientación del modelo y las animaciones existentes.\n\nLa capa flotante debe seguir dejando pasar los clics, toques y el scroll fuera de Skyny y de su control «Girar». Conserva el visor circular con sus ojos y mensajes, las expresiones, los estados de los workflows y el Scouter decorativo.\n\nVerifica en la web integrada que ambos arrastres funcionan, que ninguno dispara el «pop», que el gesto termina correctamente al soltar fuera de la mascota y que los controles de la página siguen funcionando. Comprueba también los dos modos táctiles. Al terminar, indica qué archivos cambiaste y qué pudiste verificar."
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T20:09:49Z",
+            "madrid": "2026-11-26T21:09:49+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6Xd6XSKJ7TENijySMHibRj3",
+          "text": "antigravity me ha propuesto esto: Exportador de Widget limpio: un botón para descargar o copiar la versión embebible de Skyny (sin la barra lateral ni controles, fondo transparente) con una API lista (setState, microExpression, pulseEvent, sendToScouter).\nModo puente en vivo (postMessage / WebSocket): conectar los eventos reales de tus agentes en Skynet para que, mientras trabajan, Skyny cambie de estado y muestre en el cristal del Scouter los comandos reales que va ejecutando.\n\nlo primero te serviría para cuando te paso el studio actualizado y tu lo metes en la web?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T20:11:22Z",
+            "madrid": "2026-11-26T21:11:22+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6FtGNDRLFkVyzXjXrwhi7zD",
+          "text": "vale como le digo a antigravity que trabaje directamente con el estudio del repo?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T20:14:47Z",
+            "madrid": "2026-11-26T21:14:47+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6JBuEWtKvW37NjXzKJ6nfqt",
+          "text": "y sobre lo de \"Modo puente en vivo (postMessage / WebSocket): conectar los eventos reales de tus agentes en Skynet para que, mientras trabajan, Skyny cambie de estado y muestre en el cristal del Scouter los comandos reales que va ejecutando.\" que me dices"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T20:20:24Z",
+            "madrid": "2026-11-26T21:20:24+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6174rwhqXuuxfopkRFJUTx4",
+          "text": "vamos a dejar aparcado de momento esto último... .voy a pasarte la última versión del skyny-v5.html (que tiene sonidos cuando haces click) y vas a ponerlo en la PR y despues ya la podemos fusionar y le digo a antigravity que clone el repo y trabaje desde alli"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T21:32:33Z",
+            "madrid": "2026-11-26T22:32:33+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6LrPvitrB9owj8ytmS5HPni",
+          "text": "este hito está terminado..."
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T21:33:03Z",
+            "madrid": "2026-11-26T22:33:03+01:00"
+          },
+          "session_id": null,
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y69xmfERmrR5QjDXrLk3R8Xw",
+          "text": "Ahora Anigravity genera PRs de UI: con cambios directamente en el repo, tocando el estudio de skyny, puedo avisarte cada vez que lanza una PR así o puedes tu verlo directamente?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T21:33:40Z",
+            "madrid": "2026-11-26T22:33:40+01:00"
+          },
+          "session_id": null,
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y63XJ2mmx1XJf8gHWWWv1EZF",
+          "text": "no, no hace falta, yo te voy avisando cuando hay una PR nueva, en este caso hay una PR nueva 352"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T16:51:00Z",
+            "madrid": "2026-11-28T17:51:00+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6DH4brkppEgEKUfbU39xUgg",
+          "text": "Cómo van las PR de skynet?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T16:55:33Z",
+            "madrid": "2026-11-28T17:55:33+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6J5TrrYqsB4KzVzMQxW5X9g",
+          "text": "Las modificaciones las hace antigravity ya sobre los módulos de three verdad? Puedes de alguna manera mostrarme en un visor de HTML aquí como queda , para ello hay que ejecutar en el directorio web del repo npm run dev"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T16:59:34Z",
+            "madrid": "2026-11-28T17:59:34+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6A2PghVNKHWrsHNiJ4u4cRJ",
+          "text": "Abro el estudio\nPero no se ve, se supone que debía estar para móviles"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T17:08:57Z",
+            "madrid": "2026-11-28T18:08:57+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6UrhAXYCTL6qrR7voBfgBsE",
+          "text": "El estado en pareja solo tiene un aro no estoy seguro de que esté completo…. Debería tener un agente orbitando en ese aro como en delegando que salen otros 2 agentes nuevos …. Revisa y si es neceserario arréglalo…"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T17:16:30Z",
+            "madrid": "2026-11-28T18:16:30+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6Y1yv6v4fpCUUMZ7tiqS1GA",
+          "text": "Ya está ok puedes fusionarlas"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:36:18Z",
+            "madrid": "2026-11-28T23:36:18+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y623EtV9C1SQXbkL8Mh6pcHs",
+          "text": "hemos añadido un par de microexpresiones y estados más... se han fusionado y ya están en mailn. El estado de reposo tiene un par de interacciones al cabo de unos segundos, pero me gustaría que skyny pasara por estados aleatoriamente para que el usuario pueda ver todos los que   hay... como crees que es mejor hacerlo?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:38:09Z",
+            "madrid": "2026-11-28T23:38:09+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6T7scg63JxLEt5KcsnJN1Fj",
+          "text": "adelante"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T11:49:37Z",
+            "madrid": "2026-11-29T12:49:37+01:00"
+          },
+          "session_id": "session_01PyBwEY2qVnJTsMbyh8EMTt",
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6Up6UNdTqUmSFP6XNeg4fV9",
+          "text": "crea el recap de la semana"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "kind": "hilo",
+      "title": "Hacer pequeños cambios rápidos en el frontend",
+      "thread": "Hacer pequeños cambios rápidos en el frontend",
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-11-07T17:59:50Z",
+        "madrid": "2026-11-07T18:59:50+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-11-28T22:53:17Z",
+        "madrid": "2026-11-28T23:53:17+01:00"
+      },
+      "status": "esperando a Diego",
+      "prompts": 25,
+      "first_prompt": {
+        "utc": "2026-11-23T06:42:03Z",
+        "madrid": "2026-11-23T07:42:03+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-11-28T22:38:09Z",
+        "madrid": "2026-11-28T23:38:09+01:00"
+      },
+      "prs": [
+        351,
+        354,
+        356
+      ],
+      "agent_replies": 110,
+      "usage_session_total": {
+        "cost_usd": 155.72,
+        "input_tokens": 39498,
+        "output_tokens": 761586,
+        "cache_read_tokens": 370128137,
+        "cache_write_tokens": 8207970,
+        "note": "acumulado desde el sábado 7; aquí solo cuentan los eventos desde el domingo 22 a las 15:19 UTC"
+      },
+      "usage_this_week": {
+        "cost_usd": 59.5491,
+        "input": 17240,
+        "output": 307675,
+        "cache_read": 156471720,
+        "cache_write": 2754167,
+        "thinking": 63892,
+        "models": [
+          "claude-opus-5-5"
+        ]
+      },
+      "turns": {
+        "turns_total": 80,
+        "turns_by_origin": {
+          "human": 25,
+          "task-notification": 54,
+          "desconocido": 1
+        },
+        "turns_with_error": [],
+        "active_time_ms": 8221033,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1795434000,
+        1795473600,
+        1795519800,
+        1795556400,
+        1795632000,
+        1795741200,
+        1795902600,
+        1795923000
+      ],
+      "notes": [
+        "Skyny 3D v5 en toda la web (#351), estados y «En pareja» (#354); #356 (modo paseo) espera el «fusiona». Trabaja con carpetas del Mac de Diego (skyny-studio)."
+      ]
+    },
+    {
+      "session_id": "session_01PyBwEWnX1jTZqrDTkisNMW",
+      "kind": "coordinador",
+      "title": "Project coordinator (Skynet)",
+      "thread": "Chat del proyecto",
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-11-22T08:33:04Z",
+        "madrid": "2026-11-22T09:33:04+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-11-22T16:23:59Z",
+        "madrid": "2026-11-22T17:23:59+01:00"
+      },
+      "status": "archivada",
+      "prompts": 0,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": 0,
+      "usage_session_total": {
+        "cost_usd": 2.33,
+        "input_tokens": 51,
+        "output_tokens": 9440,
+        "cache_read_tokens": 1895067,
+        "cache_write_tokens": 220151,
+        "note": "acumulado; aquí solo cuentan los eventos desde las 15:19 UTC"
+      },
+      "usage_this_week": {
+        "cost_usd": 0.8222,
+        "input": 15,
+        "output": 6417,
+        "cache_read": 645984,
+        "cache_write": 70577,
+        "thinking": 91,
+        "models": [
+          "claude-opus-5-5"
+        ]
+      },
+      "turns": {
+        "turns_total": 3,
+        "turns_by_origin": {
+          "desconocido": 2,
+          "human": 1
+        },
+        "turns_with_error": [],
+        "active_time_ms": 68805,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1795377600
+      ],
+      "notes": []
+    },
+    {
+      "session_id": "session_01PyBwEY2qVnJTsMbyh8EMTt",
+      "kind": "coordinador",
+      "title": "Project coordinator (Skynet)",
+      "thread": "Chat del proyecto",
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-11-29T11:49:36Z",
+        "madrid": "2026-11-29T12:49:36+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-11-29T11:49:51Z",
+        "madrid": "2026-11-29T12:49:51+01:00"
+      },
+      "status": "activa",
+      "prompts": 1,
+      "first_prompt": {
+        "utc": "2026-11-29T11:49:37Z",
+        "madrid": "2026-11-29T12:49:37+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-11-29T11:49:37Z",
+        "madrid": "2026-11-29T12:49:37+01:00"
+      },
+      "prs": [],
+      "agent_replies": 0,
+      "usage_session_total": {
+        "cost_usd": 0.27,
+        "input_tokens": 6,
+        "output_tokens": 545,
+        "cache_read_tokens": 201246,
+        "cache_write_tokens": 27921
+      },
+      "usage_this_week": {
+        "cost_usd": 0.2745,
+        "input": 6,
+        "output": 545,
+        "cache_read": 201246,
+        "cache_write": 27921,
+        "thinking": 5,
+        "models": [
+          "claude-opus-5-5"
+        ]
+      },
+      "turns": {
+        "turns_total": 2,
+        "turns_by_origin": {
+          "task-notification": 1,
+          "human": 1
+        },
+        "turns_with_error": [],
+        "active_time_ms": 14088,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1795960800
+      ],
+      "notes": [
+        "Coordinador actual."
+      ]
+    }
+  ],
+  "prs": {
+    "merged": [
+      {
+        "number": 351,
+        "title": "UI: Skyny 3D v5 en toda la web (flotante con gestos, scouter y sonidos), login nuevo y ejecución en Resumen/Detalle",
+        "squash_sha": "0d51b90",
+        "merged_at": "2026-11-26T20:36:39Z",
+        "files_changed": 85,
+        "additions": 11677,
+        "deletions": 2764,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "UI",
+        "url": "https://github.com/guilu/skynet/pull/351",
+        "session_id": "session_01PyBwEXbBADKS5hr85yketR"
+      },
+      {
+        "number": 354,
+        "title": "UI: Skyny 3D con microexpresiones, estados y pulsos nuevos, y «En pareja» con compañero",
+        "squash_sha": "ec809ec",
+        "merged_at": "2026-11-28T17:16:35Z",
+        "files_changed": 14,
+        "additions": 398,
+        "deletions": 86,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "UI",
+        "url": "https://github.com/guilu/skynet/pull/354",
+        "session_id": "session_01PyBwEXbBADKS5hr85yketR"
+      },
+      {
+        "number": 355,
+        "title": "UI: 2 nuevos estados de Skyny 3D con accesorios 3D propios (Nexo del Enjambre y Punto de Control)",
+        "squash_sha": "b551a69",
+        "merged_at": "2026-11-28T22:35:08Z",
+        "files_changed": 8,
+        "additions": 401,
+        "deletions": 7,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "UI",
+        "url": "https://github.com/guilu/skynet/pull/355",
+        "session_id": null
+      }
+    ],
+    "open": [
+      {
+        "number": 356,
+        "title": "UI: Modo paseo del Skyny flotante (enseña sus estados cuando no hay nada que hacer)",
+        "url": "https://github.com/guilu/skynet/pull/356",
+        "created_at": "2026-11-28T22:49:39Z",
+        "milestone": null,
+        "state": "abierta",
+        "session_id": "session_01PyBwEXbBADKS5hr85yketR"
+      },
+      {
+        "number": 357,
+        "title": "UI: 3 nuevos estados de Skyny 3D con accesorios propios (web-search, building y encrypting)",
+        "url": "https://github.com/guilu/skynet/pull/357",
+        "created_at": "2026-11-29T11:35:22Z",
+        "milestone": null,
+        "state": "abierta",
+        "session_id": null,
+        "note": "rama antigravity/, hecha con Antigravity fuera de este proyecto"
+      }
+    ]
+  },
+  "issues_closed": [],
+  "milestones_closed": [],
+  "dead_ends": [
+    {
+      "at": "2026-11-23T20:25:31Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 351,
+      "what": "Cambiar el complemento de espalda congelaba el texto del scouter",
+      "detail": "Al portar el scouter de la v5 al estudio apareció que cambiar el complemento de espalda congelaba el texto del scouter. Además, con Skyny a 240 px el cristal medía unos 40 px y las frases largas casi no se leían.",
+      "outcome": "Arreglado de paso en la PR #351; lo del tamaño del cristal quedó como pregunta para Diego."
+    },
+    {
+      "at": "2026-11-23T21:32:31Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 351,
+      "what": "Scouter 1,5 veces más grande descartado",
+      "detail": "Se agrandó el cristal del scouter ×1,5 para que se leyeran las frases, pero a Diego no le gustó que le tapara la cara a Skyny.",
+      "outcome": "Se volvió al tamaño del estudio y se probó un zoom de cámara sobre el cristal al recibir texto."
+    },
+    {
+      "at": "2026-11-23T21:32:31Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 351,
+      "what": "Skyny de la cortina a 512 px, demasiado grande",
+      "detail": "Se puso el Skyny de la cortina a 512 px a petición de Diego; en una pantalla de 900 px la tercera sugerencia quedaba en el borde y Diego lo vio demasiado grande.",
+      "outcome": "Se bajó a 360 px, y 240 px cuando hay conversación."
+    },
+    {
+      "at": "2026-11-23T21:32:31Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 351,
+      "what": "La entrada de Skyny se repetía al cambiar de conversación en la cortina",
+      "detail": "Al cambiar de tamaño (conversación nueva, histórico o una anterior), Skyny se volvía a crear desde cero y repetía la animación de entrada.",
+      "outcome": "Ahora solo se redimensiona; entra y sale solo al bajar y subir la cortina. Verificado solo revisando el código, no con conversaciones reales."
+    },
+    {
+      "at": "2026-11-24T06:40:33Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 351,
+      "what": "Zoom del scouter que recortaba a Skyny en un cuadrado, descartado",
+      "detail": "El zoom de cámara sobre el cristal recortaba a Skyny por los bordes de su lienzo en el flotante. Hacer que no se notara el cuadrado exigía tapar todo el lienzo.",
+      "outcome": "En el flotante, Skyny crece entero hasta 1,75 veces mientras enseña el texto; el zoom de cámara se queda solo en el estudio."
+    },
+    {
+      "at": "2026-11-24T08:55:33Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 351,
+      "what": "E2E de la #351 en rojo tras el rediseño de la ejecución y el flotante",
+      "detail": "Fallaban 6 pruebas en 4 tandas: el Skyny flotante, al ser el doble de grande, tapaba las pestañas del inspector y botones («Publicar…», «Más»); al enviar un mensaje la ejecución nueva caía en Resumen; el ayudante de pruebas no encontraba «Conversación»; la prueba de entrega por PR buscaba en la pestaña equivocada; y abrir una fase en el Resumen saltaba al Detalle.",
+      "outcome": "Solo el cuerpo de Skyny recoge clics, las E2E arrancan sin flotante, se corrigió la navegación entre pestañas y la CI quedó en verde (5f01a19)."
+    },
+    {
+      "at": "2026-11-24T16:48:48Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 351,
+      "what": "La web tenía la animación de entrada antigua de la v5",
+      "detail": "El skyny-v5.html de Diego cambió después de que se copiara y no se detectó; la web seguía con la entrada de frenado y rebote.",
+      "outcome": "Se portó la entrada nueva (planeo con propulsores, apagado y caída suave) en 3edd3de, con duraciones alargadas en proporción. No se pudo ver animada en las capturas."
+    },
+    {
+      "at": "2026-11-26T20:10:01Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": null,
+      "what": "Exportador de widget propuesto por Antigravity, descartado",
+      "detail": "Antigravity propuso un exportador del widget de Skyny con API. No ahorraría trabajo: seguiría haciendo falta comparar el HTML y pasarlo a los módulos de three/, y esa API ya existe en la web.",
+      "outcome": "Se optó por que Antigravity trabaje directamente en el estudio del repo, en ramas antigravity/ y PRs «UI:»."
+    },
+    {
+      "at": "2026-11-26T20:20:24Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": null,
+      "what": "«Modo puente» con comandos reales en el scouter, aparcado",
+      "detail": "La propuesta de enseñar en el scouter los comandos reales de los agentes necesitaría llevar agent.tool.started al stream global y revisar que no se filtren secretos.",
+      "outcome": "Diego lo deja aparcado de momento."
+    },
+    {
+      "at": "2026-11-28T16:51:36Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 352,
+      "what": "La #352 de Antigravity no actualizaba la documentación",
+      "detail": "La PR #352 (4 microexpresiones y filtros del estudio, rama antigravity/) estaba en verde, pero docs/ui/skyny-3d.md seguía listando solo las 6 microexpresiones antiguas. La #353 iba montada sobre la #352 y tampoco tocaba la doc.",
+      "outcome": "La doc se completó en la #354; la #352 se cerró sin fusionar porque ya iba incluida."
+    },
+    {
+      "at": "2026-11-28T17:00:27Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 353,
+      "what": "El estudio de la #353 publicado salía sin estilos ni Skyny",
+      "detail": "El visor mete la página dentro del <body> y el estudio, al arrancar, reescribe ese <body> y se llevaba los estilos.",
+      "outcome": "En la copia publicada los estilos se mueven al <head> antes de arrancar; probado simulando un iPhone."
+    },
+    {
+      "at": "2026-11-28T17:12:42Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 353,
+      "what": "Estado «En pareja» de la #353 incompleto",
+      "detail": "«En pareja», de la PR #353 de Antigravity, reutilizaba el accesorio de «Aprendiendo», que es solo un aro, sin el compañero orbitando. No se podían subir cambios a las ramas antigravity/.",
+      "outcome": "Se hizo un accesorio propio (aro con mini agente orbitando) en una PR nueva, la #354, montada sobre la #353; se fusionó la #354 y se cerraron la #352 y la #353."
+    },
+    {
+      "at": "2026-11-28T22:49:52Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 356,
+      "what": "Nombre del estado en el scouter durante el modo paseo, descartado",
+      "detail": "Con texto en el scouter, Skyny crece entero y se habría quedado grande todo el paseo.",
+      "outcome": "El nombre y la explicación del estado salen en un rótulo encima de Skyny."
+    }
+  ],
+  "decisions": [
+    {
+      "at": "2026-11-23T06:43:43Z",
+      "what": "Portar a la web la nueva skyny-v5.html",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-23T17:48:48Z",
+      "what": "Integrar en la web la v5 actualizada por Gemini (Antigravity)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-23T18:27:25Z",
+      "what": "Poner a Skyny flotando en una capa por encima de la web, arrastrable y dentro de la pantalla",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-23T20:04:39Z",
+      "what": "Skyny flotante al doble de tamaño y quitar el Skyny 2D de las listas vacías y de la ficha de proyecto",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-23T20:19:30Z",
+      "what": "Integrar en la web el scouter de la v5 con su caja de texto",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-23T21:04:52Z",
+      "what": "Agrandar el cristal del scouter, encadenar las animaciones de Skyny con la cortina y probar el Skyny de la cortina a 512 px",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-23T21:28:10Z",
+      "what": "Descartar el scouter grande (prefiere zoom), 512 px en la cortina es demasiado y la entrada/salida solo al bajar y subir la cortina",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-24T06:37:18Z",
+      "what": "Rechazar el zoom que recorta a Skyny en un cuadrado y dejar que se elija la mejor alternativa",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-24T07:06:18Z",
+      "what": "Texto en el visor cuando no lleva scouter; detalle del workflow con pestañas Resumen y Detalle y cifras en píldoras",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-25T13:40:27Z",
+      "what": "Implementar en la web los controles de giro y movimiento de Skyny v5 (escritorio y móvil)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-26T20:11:22Z",
+      "what": "Que Antigravity trabaje directamente en el estudio del repo",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-26T20:20:24Z",
+      "what": "Aparcar el «modo puente»; meter la v5 con sonidos en la PR #351 y fusionarla",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-26T21:32:33Z",
+      "what": "Dar por terminado el hito (los sonidos se quedan activados por defecto)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-26T21:33:40Z",
+      "what": "No programar revisiones automáticas: Diego avisará de cada PR de Antigravity; revisar la #352",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-28T17:08:57Z",
+      "what": "Revisar y arreglar el estado «En pareja» de la #353 de Antigravity",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-28T17:16:30Z",
+      "what": "Fusionar la #354 y cerrar la #352 y la #353 de Antigravity",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-28T22:38:09Z",
+      "what": "Aprobar el «modo paseo» del Skyny flotante",
+      "by": "Diego"
+    }
+  ],
+  "summary": {
+    "prompts": 28,
+    "sessions": 3,
+    "sessions_note": "sesiones con prompts o turnos esta semana: hilos de trabajo + coordinadores del chat del proyecto",
+    "windows_5h": {
+      "total": 9,
+      "per_day": {
+        "lunes": 2,
+        "martes": 2,
+        "miércoles": 1,
+        "jueves": 1,
+        "viernes": 0,
+        "sábado": 2,
+        "domingo": 1
+      },
+      "sparkline": {
+        "es": [
+          {
+            "d": "L",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "M",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "X",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "J",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "V",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "S",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "D",
+            "v": 1,
+            "on": 1
+          }
+        ],
+        "en": [
+          {
+            "d": "M",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "T",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "W",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "T",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "F",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "S",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "S",
+            "v": 1,
+            "on": 1
+          }
+        ],
+        "max": 2
+      },
+      "before_monday": {
+        "label": "domingo anterior, desde 16:19",
+        "windows": 0,
+        "prompts": 0,
+        "shared_with_previous_report": [
+          {
+            "start": {
+              "utc": "2026-11-22T15:00:00Z",
+              "madrid": "2026-11-22T16:00:00+01:00"
+            },
+            "end": {
+              "utc": "2026-11-22T20:00:00Z",
+              "madrid": "2026-11-22T21:00:00+01:00"
+            },
+            "prompts_in_this_report": 0
+          }
+        ],
+        "note": "ventanas del domingo anterior al lunes; cuentan en total pero no en per_day ni en sparkline. Las de shared_with_previous_report empezaron antes de --desde, ya están en el informe anterior y no se cuentan aquí"
+      },
+      "method": "una ventana por cada valor distinto de five_hour.resetsAt en los rate_limit_event; los prompts que no caen en ninguna se agrupan en ventanas inferidas desde su hora en punto"
+    },
+    "prompts_per_window": 3.1,
+    "first_timestamp": {
+      "utc": "2026-11-23T06:42:03Z",
+      "madrid": "2026-11-23T07:42:03+01:00"
+    },
+    "last_timestamp": {
+      "utc": "2026-11-29T11:49:37Z",
+      "madrid": "2026-11-29T12:49:37+01:00"
+    },
+    "days_without_activity": [
+      "viernes"
+    ],
+    "days_not_yet_elapsed": [],
+    "weekly_quota": {
+      "exhausted": false,
+      "warning": false,
+      "seven_day_utilization_max": 0.31,
+      "statuses_seen": [
+        "allowed"
+      ],
+      "periods": [
+        {
+          "resets_at": {
+            "utc": "2026-11-28T20:00:00Z",
+            "madrid": "2026-11-28T21:00:00+01:00"
+          },
+          "seven_day_utilization_max": 0.31,
+          "statuses_seen": [],
+          "warning": false,
+          "exhausted": false,
+          "events_from": "2026-11-22T15:19:37.295894Z",
+          "events_to": "2026-11-28T17:16:52.311208Z"
+        },
+        {
+          "resets_at": {
+            "utc": "2026-12-05T20:00:00Z",
+            "madrid": "2026-12-05T21:00:00+01:00"
+          },
+          "seven_day_utilization_max": 0.03,
+          "statuses_seen": [],
+          "warning": false,
+          "exhausted": false,
+          "events_from": "2026-11-28T22:36:28.023746Z",
+          "events_to": "2026-11-29T11:49:47.890803Z"
+        }
+      ],
+      "overage_used": false,
+      "five_hour_limit_reached": [],
+      "note": "allowed_warning = aviso de uso alto, no agotada; exhausted solo si el límite semanal llegó al 100 % o lo rechazó. Los rechazos del límite de 5 h van en five_hour_limit_reached"
+    },
+    "prs_merged": 3,
+    "prs_merged_by_repo": {
+      "guilu/skynet": 3
+    },
+    "prs_open": 2,
+    "prs_cumulative_skynet": 188,
+    "lines": {
+      "added": 12476,
+      "removed": 2857,
+      "files_changed_net": {
+        "files": 85,
+        "added": 12384,
+        "removed": 2765,
+        "note": "git diff de main del domingo 22 a las 15:19 UTC (3eafcde, tras la #349) → main del domingo 29 (b551a69, tras la #355)"
+      }
+    },
+    "flyway_migrations": {
+      "range": null,
+      "added": [],
+      "engine": "Flyway / PostgreSQL"
+    },
+    "issues_closed": 0,
+    "milestones_closed": 0,
+    "deploys_to_production": null,
+    "cost_usd_week_estimate": 60.65
+  },
+  "windows_5h": [
+    {
+      "start": {
+        "utc": "2026-11-22T15:00:00Z",
+        "madrid": "2026-11-22T16:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-22T20:00:00Z",
+        "madrid": "2026-11-22T21:00:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 0,
+      "utilization_5h_max": 0.36,
+      "utilization_7d_max": 0.11,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEWnX1jTZqrDTkisNMW"
+      ],
+      "source": "rate_limit_event",
+      "shared_with_previous_report": true
+    },
+    {
+      "start": {
+        "utc": "2026-11-23T06:40:00Z",
+        "madrid": "2026-11-23T07:40:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-23T11:40:00Z",
+        "madrid": "2026-11-23T12:40:00+01:00"
+      },
+      "weekday": "lunes",
+      "prompts": 2,
+      "utilization_5h_max": 0.08,
+      "utilization_7d_max": 0.14,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-23T17:40:00Z",
+        "madrid": "2026-11-23T18:40:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-23T22:40:00Z",
+        "madrid": "2026-11-23T23:40:00+01:00"
+      },
+      "weekday": "lunes",
+      "prompts": 7,
+      "utilization_5h_max": 0.4,
+      "utilization_7d_max": 0.19,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-24T06:30:00Z",
+        "madrid": "2026-11-24T07:30:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-24T11:30:00Z",
+        "madrid": "2026-11-24T12:30:00+01:00"
+      },
+      "weekday": "martes",
+      "prompts": 2,
+      "utilization_5h_max": 0.34,
+      "utilization_7d_max": 0.24,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-24T16:40:00Z",
+        "madrid": "2026-11-24T17:40:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-24T21:40:00Z",
+        "madrid": "2026-11-24T22:40:00+01:00"
+      },
+      "weekday": "martes",
+      "prompts": 1,
+      "utilization_5h_max": 0.07,
+      "utilization_7d_max": 0.25,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-25T13:40:00Z",
+        "madrid": "2026-11-25T14:40:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-25T18:40:00Z",
+        "madrid": "2026-11-25T19:40:00+01:00"
+      },
+      "weekday": "miércoles",
+      "prompts": 1,
+      "utilization_5h_max": 0.14,
+      "utilization_7d_max": 0.27,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-26T20:00:00Z",
+        "madrid": "2026-11-26T21:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-27T01:00:00Z",
+        "madrid": "2026-11-27T02:00:00+01:00"
+      },
+      "weekday": "jueves",
+      "prompts": 7,
+      "utilization_5h_max": 0.2,
+      "utilization_7d_max": 0.3,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-28T16:50:00Z",
+        "madrid": "2026-11-28T17:50:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-28T21:50:00Z",
+        "madrid": "2026-11-28T22:50:00+01:00"
+      },
+      "weekday": "sábado",
+      "prompts": 5,
+      "utilization_5h_max": 0.11,
+      "utilization_7d_max": 0.31,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-28T22:30:00Z",
+        "madrid": "2026-11-28T23:30:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-29T03:30:00Z",
+        "madrid": "2026-11-29T04:30:00+01:00"
+      },
+      "weekday": "sábado",
+      "prompts": 2,
+      "utilization_5h_max": 0.12,
+      "utilization_7d_max": 0.02,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-29T09:00:00Z",
+        "madrid": "2026-11-29T10:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-29T14:00:00Z",
+        "madrid": "2026-11-29T15:00:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 1,
+      "utilization_5h_max": 0.13,
+      "utilization_7d_max": 0.03,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEY2qVnJTsMbyh8EMTt"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    }
+  ],
+  "unavailable": [
+    {
+      "item": "skills_used",
+      "why": "Los registros a los que llego no listan las herramientas ni las skills invocadas por turno."
+    },
+    {
+      "item": "deploys_to_production",
+      "why": "No hay despliegues registrados en estas sesiones; Hermes despliega las PRs «UI:» en omarchy fuera de ellas."
+    },
+    {
+      "item": "engram",
+      "why": "Las sesiones en la nube no usan Engram."
+    },
+    {
+      "item": "periodo ampliado",
+      "why": "El informe empieza el domingo 22 a las 15:19 UTC, donde terminó el de la semana anterior."
+    },
+    {
+      "item": "coordinadores sin localizar",
+      "why": "Del domingo 22 a las 16:24 UTC al domingo 29 a las 11:49 UTC el chat lo atendieron coordinadores que no aparecen como padre de ningún hilo; su uso y coste no están. Dos mensajes de Diego en el chat (jueves 26 a las 21:33 UTC, sobre las PRs de Antigravity) quedan sin sesión."
+    },
+    {
+      "item": "Antigravity",
+      "why": "Las PRs de ramas antigravity/ (#352, #353, #355, #357) se hicieron con Antigravity en el Mac de Diego; su uso no está aquí."
+    },
+    {
+      "item": "uso de esta sesión",
+      "why": "La sesión que genera el fichero no se incluye en los totales."
+    },
+    {
+      "item": "lo posterior a la hora de generación",
+      "why": "El informe se generó el domingo 29 a mediodía a petición de Diego; #356 y #357 siguen abiertas."
+    }
+  ],
+  "digest_markdown": "# Semana 2026-11-23 (Europe/Madrid) · desde 2026-11-22 16:19\n\n## skynet\n\n- 2026-11-23 07:42 · Hacer pequeños cambios rápidos en el frontend · donde tenía que dejar el estudio 3d de skyny para actualizar el que hay ahora?\n- 2026-11-23 07:43 · Hacer pequeños cambios rápidos en el frontend · hemos generado la nueva que es skyny-v5.html, así que quiero que portes la v5\n- 2026-11-23 18:48 · Hacer pequeños cambios rápidos en el frontend · gemini (antigravity) ha actualizado la versión v5, vamos a integrarla en la web\n- 2026-11-23 19:14 · Hacer pequeños cambios rápidos en el frontend · acabo de crear un trabajo en Akademia y está Por empezar AKA-1 y tengo AKA-2 Entregado, pero en la lista de trabajos AKA-1 aparece como Abierto cuando en su detalle veo que está entregado..\n- 2026-11-23 19:27 · Hacer pequeños cambios rápidos en el frontend · podemos poner a skyny flotando encima de la web... que el canvas esté por encima de la pagina y que tenga como límites los bordes de la pantalla, con el raton podemos quitarlo de en medio para poder pinchar en los botones y formularios de la pagina...  Que esté por una capa encima en Z y vaya interactuando con nostros... ya buscaremos que animaciones hacemos cuando baja la cortina, para que salga el de la web y entre el de la cortina\n- 2026-11-23 21:04 · Hacer pequeños cambios rápidos en el frontend · vale pon a skyny el doble de grande... y ahora que ya está en la pagina sobra el skyny 2D que aparece cuando no hay alguna lista, aprobaciones, no ah ejecuciones en marcha, etc. Y el skyny 2D de la ficha de proyecto  también lo vamos a quitar  pero quiero saber como guardamos los diferentes textos que salen en el bocadillo de skyny, porque podemos reutilizarlo para el skyny 3D, que se vean esos textos en el scouter, cuando lo lleve puesto.\n- 2026-11-23 21:19 · Hacer pequeños cambios rápidos en el frontend · el scouter está en el v5, se le puede poner texto en una textarea y sale en el scouter... revisa este html e intégralo todo en la web\n- 2026-11-23 22:04 · Hacer pequeños cambios rápidos en el frontend · vamos a hacer el cristal mas grande, a lo mejor hay que hacer mas grande a skyny. Otra cosa que hay que arreglar es la animación de bajar y subir la cortina no tiene que empezar hasta que no haya acabado la animación de skyny de entrar o de salir. Es decir, cuando hago click en SKYNET para bajar la cortina, antes de empezar a bajar, se ejecuta la animación de salir del skyny de la web, se baja la cortina, enpieza la animación de entrada en el skyny de la cortina. Al cerrar la cortina igual, no se sube la cortina todavía, se hace la animación completa de salir en el skyny de la cortina, se sube la cortina y se ejecuta la animación entera de entrar en el skyny de la web. El skyny de la cortina también podemos hacerlo grande de 512px o algo así a ver que tal queda\n- 2026-11-23 22:28 · Hacer pequeños cambios rápidos en el frontend · no me gusta el scouter grande que le tape la cara... prefiero como antes y quizas que se haga zoom a skyny o solo a la zona del scouter... y 512px en la cortina es demasiado grande. Y la animación de entrar y salir no hay que hacerla cada vez que en la cortina se cambia a una conversación nueva, o el histórico o una conversación anterior, solamente al bajar la cortina y al subirla.\n- 2026-11-24 07:37 · Hacer pequeños cambios rápidos en el frontend · lo del zoom me gusta pero no tanto que se vea recortado skyny a un cuadrado... o que se vea todo skyny o si va a ser un cuadrado que se amplie más todavía y se vea solamente el scouter en toda la ventana de zoom. Mira a ver que es mejor\n- 2026-11-24 08:06 · Hacer pequeños cambios rápidos en el frontend · vamos a hacer que cuando no tiene el scouter el texto salga en el visor de skyny desplazandose hacia la izquierda como en el login. Vamos a rediseñar el detalle del workflow: Vamos a poner 2 tabs principales, resumen y detalle, en el resumen vamos a poner hasta la ejecución completada (imagen 1) y en el detalle vamos a poner  el resto (imagen 2)  los 4 cuadros con los key points  ocupan mucho sitio (imagen 3) y se puede mostrar con chips o con pills de colores en un panel de Stats.\n- 2026-11-24 17:41 · Hacer pequeños cambios rápidos en el frontend · la animación del ultimo fichero /Users/diegobarrioh/code/skyny-studio/skyny-v5.html estaba cambiada, no me da la sensación de que se ha cambiado en la web, puedes revisar si la web tiene la ultima versión de la animación de entrada y salida\n- 2026-11-25 14:40 · Hacer pequeños cambios rápidos en el frontend · Implementa los controles de movimiento y rotación de Skyny v5 en la web de Skynet.  Localiza la integración actual de Skyny en Three.js y revisa cómo funcionan el arrastre y la animación «pop». Usa el estudio HTML como referencia para la rotación sobre los ejes X e Y y aplica el cambio al Skyny integrado en la web.  En escritorio: - Botón izquierdo y arrastre sobre Skyny: rota el modelo sobre su propio centro. El movimiento horizontal controla el giro en Y y el vertical, la inclinación en X. Su posición en la página se mantiene. - Botón derecho y arrastre sobre Skyny: mueve su contenedor por la página, conservando la orientación del modelo. - Clic izquierdo sin arrastre: reproduce la animación «pop» actual de los brazos una sola vez. - Suprime el menú contextual del navegador solo sobre Skyny.  En móvil: - Por defecto, arrastrar con un dedo sobre Skyny lo mueve por la página. - Añade un control discreto «Girar» con un estado activo visible. Al activarlo, arrastrar con un dedo rota el modelo. Al desactivarlo, el arrastre vuelve a moverlo. - Un toque sobre Skyny sin arrastrar sigue reproduciendo el «pop».  Reutiliza la lógica de arrastre existente. Usa eventos de puntero y un pequeño umbral de movimiento para distinguir un clic de un arrastre. Captura el puntero solo cuando el gesto comienza sobre Skyny y limpia el estado al soltarlo o cancelarlo. Mantén independientes la posición del contenedor, la orientación del modelo y las animaciones existentes.  La capa flotante debe seguir dejando pasar los clics, toques y el scroll fuera de Skyny y de su control «Girar». Conserva el visor circular con sus ojos y mensajes, las expresiones, los estados de los workflows y el Scouter decorativo.  Verifica en la web integrada que ambos arrastres funcionan, que ninguno dispara el «pop», que el gesto termina correctamente al soltar fuera de la mascota y que los controles de la página siguen funcionando. Comprueba también los dos modos táctiles. Al terminar, indica qué archivos cambiaste y qué pudiste verificar.\n- 2026-11-26 21:09 · Hacer pequeños cambios rápidos en el frontend · antigravity me ha propuesto esto: Exportador de Widget limpio: un botón para descargar o copiar la versión embebible de Skyny (sin la barra lateral ni controles, fondo transparente) con una API lista (setState, microExpression, pulseEvent, sendToScouter). Modo puente en vivo (postMessage / WebSocket): conectar los eventos reales de tus agentes en Skynet para que, mientras trabajan, Skyny cambie de estado y muestre en el cristal del Scouter los comandos reales que va ejecutando.  lo primero te serviría para cuando te paso el studio actualizado y tu lo metes en la web?\n- 2026-11-26 21:11 · Hacer pequeños cambios rápidos en el frontend · vale como le digo a antigravity que trabaje directamente con el estudio del repo?\n- 2026-11-26 21:14 · Hacer pequeños cambios rápidos en el frontend · y sobre lo de \"Modo puente en vivo (postMessage / WebSocket): conectar los eventos reales de tus agentes en Skynet para que, mientras trabajan, Skyny cambie de estado y muestre en el cristal del Scouter los comandos reales que va ejecutando.\" que me dices\n- 2026-11-26 21:20 · Hacer pequeños cambios rápidos en el frontend · vamos a dejar aparcado de momento esto último... .voy a pasarte la última versión del skyny-v5.html (que tiene sonidos cuando haces click) y vas a ponerlo en la PR y despues ya la podemos fusionar y le digo a antigravity que clone el repo y trabaje desde alli\n- 2026-11-26 22:32 · Hacer pequeños cambios rápidos en el frontend · este hito está terminado...\n- 2026-11-26 22:33 · Chat del proyecto · Ahora Anigravity genera PRs de UI: con cambios directamente en el repo, tocando el estudio de skyny, puedo avisarte cada vez que lanza una PR así o puedes tu verlo directamente?\n- 2026-11-26 22:33 · Chat del proyecto · no, no hace falta, yo te voy avisando cuando hay una PR nueva, en este caso hay una PR nueva 352\n- 2026-11-28 17:51 · Hacer pequeños cambios rápidos en el frontend · Cómo van las PR de skynet?\n- 2026-11-28 17:55 · Hacer pequeños cambios rápidos en el frontend · Las modificaciones las hace antigravity ya sobre los módulos de three verdad? Puedes de alguna manera mostrarme en un visor de HTML aquí como queda , para ello hay que ejecutar en el directorio web del repo npm run dev\n- 2026-11-28 17:59 · Hacer pequeños cambios rápidos en el frontend · Abro el estudio Pero no se ve, se supone que debía estar para móviles\n- 2026-11-28 18:08 · Hacer pequeños cambios rápidos en el frontend · El estado en pareja solo tiene un aro no estoy seguro de que esté completo…. Debería tener un agente orbitando en ese aro como en delegando que salen otros 2 agentes nuevos …. Revisa y si es neceserario arréglalo…\n- 2026-11-28 18:16 · Hacer pequeños cambios rápidos en el frontend · Ya está ok puedes fusionarlas\n- 2026-11-28 23:36 · Hacer pequeños cambios rápidos en el frontend · hemos añadido un par de microexpresiones y estados más... se han fusionado y ya están en mailn. El estado de reposo tiene un par de interacciones al cabo de unos segundos, pero me gustaría que skyny pasara por estados aleatoriamente para que el usuario pueda ver todos los que   hay... como crees que es mejor hacerlo?\n- 2026-11-28 23:38 · Hacer pequeños cambios rápidos en el frontend · adelante\n- 2026-11-29 12:49 · Chat del proyecto · crea el recap de la semana\n\n## Summary\n\n- prompts: 28\n- sesiones: 3\n- ventanas de 5 h: 9 (lunes 2, martes 2, miércoles 1, jueves 1, viernes 0, sábado 2, domingo 1)\n- primera marca: 2026-11-23T07:42:03+01:00 · última: 2026-11-29T12:49:37+01:00\n- días sin actividad: viernes\n- cuota semanal agotada: no; periodo hasta 2026-11-28T21:00:00+01:00: uso máx. 0.31; periodo hasta 2026-12-05T21:00:00+01:00: uso máx. 0.03\n- límite de 5 h alcanzado: no\n- PRs fusionadas: 3 · +12476 / -2857 líneas"
+}

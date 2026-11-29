@@ -1,0 +1,1327 @@
+{
+  "schema": "recap-week/1",
+  "generated_at": {
+    "utc": "2026-11-29T18:16:38Z",
+    "madrid": "2026-11-29T19:16:38+01:00"
+  },
+  "week": {
+    "monday": "2026-11-23",
+    "yyyymmdd": "20261123",
+    "timezone": "Europe/Madrid",
+    "start": {
+      "utc": "2026-11-22T23:00:00Z",
+      "madrid": "2026-11-23T00:00:00+01:00"
+    },
+    "end_exclusive": {
+      "utc": "2026-11-29T23:00:00Z",
+      "madrid": "2026-11-30T00:00:00+01:00"
+    },
+    "covered_until": {
+      "utc": "2026-11-29T18:16:38Z",
+      "madrid": "2026-11-29T19:16:38+01:00"
+    },
+    "complete": false
+  },
+  "sources": [
+    "gh pr list (ramas antigravity/*)",
+    "git diff --shortstat"
+  ],
+  "projects": [
+    {
+      "key": "skynet",
+      "repo": "guilu/skynet",
+      "surface": "Antigravity (conversaciones locales, ~/.gemini/antigravity)",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-11-23T06:50:45Z",
+            "madrid": "2026-11-23T07:50:45+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#1",
+          "text": "en este proyecto está el fichero autocontenido skyny-v5.html con el estudio 3d de la mascota skyny de mi aplicación web Skynet"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T06:52:01Z",
+            "madrid": "2026-11-23T07:52:01+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#2",
+          "text": "puedes mostrarme la vista previa de la web"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T06:53:15Z",
+            "madrid": "2026-11-23T07:53:15+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#3",
+          "text": "quiero hacer cambios en skyny-v5.html"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T06:53:40Z",
+            "madrid": "2026-11-23T07:53:40+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#4",
+          "text": "quiero mejorar las animaciones de entrar y de salir"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T07:00:20Z",
+            "madrid": "2026-11-23T08:00:20+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#5",
+          "text": "cuando hago click varias veces en skyny da una vuelta y al terminar vuelve a girar bruscamente hacia el otro lado... corrige esa sobre-vuelta"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T07:02:53Z",
+            "madrid": "2026-11-23T08:02:53+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#6",
+          "text": "tenemos 45 estados, vamos a agruparlos por los que son de Software development life cycle, de los que son de Programación Agéntica, devops, sistemas, seguridad, etc."
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T07:07:43Z",
+            "madrid": "2026-11-23T08:07:43+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#7",
+          "text": "no, revisa los estados actuales... dime si hay alguno que pueda necesitar una mejora significativa, y analiza si es mejor crear más estados o crear micro-expresiones que podamos añadir a los estados actuales."
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T07:10:14Z",
+            "madrid": "2026-11-23T08:10:14+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#8",
+          "text": "vale, mejora los estados que has indicado learning, waiting, running, delegating y ready"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T07:37:32Z",
+            "madrid": "2026-11-23T08:37:32+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#9",
+          "text": "vamos a diseñar micro-expresiones"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T07:42:54Z",
+            "madrid": "2026-11-23T08:42:54+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#10",
+          "text": "veo que los ojos unas veces tienen el interior blanco y otras veces no, se supone que sin blanco es cuando hace algún gesto?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T07:43:55Z",
+            "madrid": "2026-11-23T08:43:55+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#11",
+          "text": "vamos a probarlo a ver como queda"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T07:48:11Z",
+            "madrid": "2026-11-23T08:48:11+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#12",
+          "text": "hay algunos en los que no se ven alguna parte de los ojos, como sincronizando. pull request,  revirtiendo cambios, etc revisa a ver que pasa"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T07:54:51Z",
+            "madrid": "2026-11-23T08:54:51+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#13",
+          "text": "quiero cambiar el cybervisor por un visor como los medidores de dragon ball, te pongo referencias... a ver como podemos adaptarlo en el lado derecho, apoyado sobre el cuerpo de skyny, el visor de cristal se situa delante de la cara de skyny sin tocarla y queda horizontal, aunque haya que girar el bloque del medidor"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T08:01:08Z",
+            "madrid": "2026-11-23T09:01:08+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#14",
+          "text": "podemos cambiar el color del cristal acorde al color del estado. hay que subir el bloque del medidor más arriba y un poco más adelante de la cara,  también hacerlo más grande y conectar el cristal con el brazo y el brazo con el bloque del medidor que ahora mismo está desconectado"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T08:08:08Z",
+            "madrid": "2026-11-23T09:08:08+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#15",
+          "text": "no me gusta la forma cilindrica del brazo,  y el conector con el cristal tambien me sobra, toma la referencia para hacer el brazo más plano y conectar directamente con el cristal"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T08:12:57Z",
+            "madrid": "2026-11-23T09:12:57+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#16",
+          "text": "está bien, puedes suavizar el codo que hace el brazo plano ahora para que se vea más fluido, pego visión superior donde se ve el codo. y la forma del cristal quiero que sea como la referencia plano por arriba y rebajado por abajo (el actual tiene rebajado tanto por arriba como por abajo para conectar con el brazo plano)"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T08:17:37Z",
+            "madrid": "2026-11-23T09:17:37+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#17",
+          "text": "podemos utilizar el cristal como un cuadro de texto? para mostrar mensajes?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T08:20:05Z",
+            "madrid": "2026-11-23T09:20:05+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#18",
+          "text": "quiero que salga texto, pero no quiero quitar los mensajes que salen en la pantalla principal (la cara de skyny)"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T08:24:38Z",
+            "madrid": "2026-11-23T09:24:38+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#19",
+          "text": "está genial, podemos agrandar el cristal por la parte de abajo para que quepa más texto, incluso podríamos enviar texto para que se muestre en el scouter.... sería como darle instrucciones, yo envío texto a skyny y le aparece en el scouter"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T17:07:21Z",
+            "madrid": "2026-11-23T18:07:21+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#20",
+          "text": "pon el texto indentado a la izquierda en el scouter"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T17:11:01Z",
+            "madrid": "2026-11-23T18:11:01+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#21",
+          "text": "podemos tener un textarea para escribir texto y que salga en el scouter. Y alinea el texto en la parte superior"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T17:35:04Z",
+            "madrid": "2026-11-23T18:35:04+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#22",
+          "text": "te adjunto la imagen de como se ve el texto en el cristal del estado en reposo.  Hay mucho trozo del cristal desaprovechado por debajo que cabría más texto, igual se puede aprovechar"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T17:40:49Z",
+            "madrid": "2026-11-23T18:40:49+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#23",
+          "text": "podemos poner el texto como si fuera una terminal, con un prompt e incluso con resaltado de sintaxis?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T17:46:06Z",
+            "madrid": "2026-11-23T18:46:06+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#24",
+          "text": "como exporto el fichero .html"
+        },
+        {
+          "at": {
+            "utc": "2026-11-23T18:03:38Z",
+            "madrid": "2026-11-23T19:03:38+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#25",
+          "text": "la caída que hace skyny en la animación de entrada es un poco brusca...haz que planee un poco más con los propulsores encendidos hasta que los apaga y ya cae"
+        },
+        {
+          "at": {
+            "utc": "2026-11-25T17:23:16Z",
+            "madrid": "2026-11-25T18:23:16+01:00"
+          },
+          "session_id": "session_8bc23e77-3db2-475c-9f3e-535bc9c14bd9",
+          "thread": "Reviewing And Deleting Gradle Spring Skill",
+          "message_id": "8bc23e77-3db2-475c-9f3e-535bc9c14bd9#1",
+          "text": "hay un error siempre que cargo antigravity en la skill gradle-spring-quiet/SKILL.md revisa esta skill y. si no es necesaria la vamos a borrar"
+        },
+        {
+          "at": {
+            "utc": "2026-11-25T17:53:44Z",
+            "madrid": "2026-11-25T18:53:44+01:00"
+          },
+          "session_id": "session_8bc23e77-3db2-475c-9f3e-535bc9c14bd9",
+          "thread": "Reviewing And Deleting Gradle Spring Skill",
+          "message_id": "8bc23e77-3db2-475c-9f3e-535bc9c14bd9#2",
+          "text": "que implica corregirla?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-25T18:04:22Z",
+            "madrid": "2026-11-25T19:04:22+01:00"
+          },
+          "session_id": "session_8bc23e77-3db2-475c-9f3e-535bc9c14bd9",
+          "thread": "Reviewing And Deleting Gradle Spring Skill",
+          "message_id": "8bc23e77-3db2-475c-9f3e-535bc9c14bd9#3",
+          "text": "corrigelas"
+        },
+        {
+          "at": {
+            "utc": "2026-11-25T22:33:48Z",
+            "madrid": "2026-11-25T23:33:48+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#26",
+          "text": "levanta de nuevo el servidor localhost:8765 para previsualizar skyny-v5.html"
+        },
+        {
+          "at": {
+            "utc": "2026-11-25T22:35:31Z",
+            "madrid": "2026-11-25T23:35:31+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#27",
+          "text": "abrelo aqui en el navegador de antigravity"
+        },
+        {
+          "at": {
+            "utc": "2026-11-25T22:37:43Z",
+            "madrid": "2026-11-25T23:37:43+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#28",
+          "text": "está muy bien, ya no se me ocurre que más animaciones poner, microexpresiones o estados nuevos. Dame ideas a ver que más hacemos"
+        },
+        {
+          "at": {
+            "utc": "2026-11-25T22:41:44Z",
+            "madrid": "2026-11-25T23:41:44+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#29",
+          "text": "vale, pues vamos a hacer el despliegue animado del Scouter y el audio procedimental"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T20:22:05Z",
+            "madrid": "2026-11-26T21:22:05+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#30",
+          "text": "el studio skyny 3d yo se lo. paso a claude code y el lo convierte en modulos de three/ con tokens de color, typescript y sin CDN... me dice que lo verdaderamente optime sería que Antigravity trabaje directamente en el estudio del repo. Está en web/src/components/companion/three/ (npm run dev → /skyny-studio.html) y AGENTS.md le explica las reglas. Lo que cambie ahí es ya la web, así que no hay nada que portar, solo revisar su PR, vamos a preparar esto a ver como se hace."
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T20:39:49Z",
+            "madrid": "2026-11-26T21:39:49+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#31",
+          "text": "podemos hacer el punto 2 y 3 si el proyecto lo configuro como en remoto desde github... ya que tengo poco espacio para clonar el repositorio en mi disco local?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T20:42:11Z",
+            "madrid": "2026-11-26T21:42:11+01:00"
+          },
+          "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+          "thread": "Estudio 3D Mascota Skyny",
+          "message_id": "31cb7698-e6d3-4e23-8079-ccd4a9ea80e5#32",
+          "text": "voy a abrir un proyecto remoto github aqui en antigravity dime que tengo que decir en esa conversación"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T21:07:24Z",
+            "madrid": "2026-11-26T22:07:24+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#1",
+          "text": "clona en ese repo mi proyecto de github guilu/skynet"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T21:10:00Z",
+            "madrid": "2026-11-26T22:10:00+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#2",
+          "text": "quiero que te pongas en la rama antigravity/studio-filtros-grupos y una vez ahí arranques la web con el estudio de skyny con las instruciones: cd web && npm ci && npm run dev, luego yo podré verlo en http://localhost:5173/skyny-studio.html"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T21:23:04Z",
+            "madrid": "2026-11-26T22:23:04+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#3",
+          "text": "vale, ya lo veo, entonces ya puedes hacer cambios directamente en el repo y cuando termines, lo súbes con git push -u origin antigravity/skyny-<tema> y abres la PR con un título que empiece por «UI:». Le pasamos el enlace a claude y  la revisa y, si hace falta, retoca lo que se integra con el resto de la web (flotante, cortina, login). Pues vamos a estudiar a ver que más cambios podemos hacer, micro-expresiones, más estados, dame opciones"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T21:27:01Z",
+            "madrid": "2026-11-26T22:27:01+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#4",
+          "text": "vale, mete 4 microexpresiones nuevas con sus botones en el estudio"
+        },
+        {
+          "at": {
+            "utc": "2026-11-26T21:36:08Z",
+            "madrid": "2026-11-26T22:36:08+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#5",
+          "text": "vale ahora añade los estados y los pulsos que me habías propuesto"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T21:55:00Z",
+            "madrid": "2026-11-28T22:55:00+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#6",
+          "text": "hemos fusionado las ramas, actualiza main y arranca el servidor de nuevo"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:03:40Z",
+            "madrid": "2026-11-28T23:03:40+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#7",
+          "text": "genera algún estado más, alguno que sea espectacular y tenga algún elemento 3D genuino, a ver que se te ocurre"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:10:05Z",
+            "madrid": "2026-11-28T23:10:05+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#8",
+          "text": "Hay muchos estados y me cuesta encontrarlos.... pon un filtro de texto debajo debajo de los chips Todos,Agenticos, SLDC,... de manera que cuando escriba \"Swarm\" filtre por ese estado y solo muestre ese"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:15:34Z",
+            "madrid": "2026-11-28T23:15:34+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#9",
+          "text": "en el estado checpoint que levante la mano derecha y el reloj de arena esté mas arriba y flote acorde al movimiento de la mano derecha... Me cuesta ver que relacion tiene el accesorio gyro-nexus con enjambre... dale una vuelta a ver si cambiamos de elemento"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:20:00Z",
+            "madrid": "2026-11-28T23:20:00+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#10",
+          "text": "está bien, pero en lugar de ser abejitas que sean mini skynys, que vuelen sustentándose con propulsores en las manos como en la animación de entrada y que se muevan hasta las celdas del enjambre hexagonal, pueden empezar la animación estando en las celdas, luego salir a revolotear y volver a su celda hexagonal"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:23:35Z",
+            "madrid": "2026-11-28T23:23:35+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#11",
+          "text": "las celdas hexagonales tienen que ser mas grandes para que quepan los skynys, y cuando estén en la celda que dejen de pulsar los nucleos luminosos, cuando salgan pueden volver a pulsar, que hayan 6 skynys ocupando las celdas exteriores y los propulsores de los skyny están al reves deben tener la parte grande del cono pegado a las manos (rota 180º)"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:26:05Z",
+            "madrid": "2026-11-28T23:26:05+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#12",
+          "text": "sube el enjambre un poco más arriba (está demasiado cerca de la cabeza del skyny grande) y corrige la posición de cada mini skyny en su celda para que esté centrado. Ahora mismo no ocupan justo el centro de la celda."
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:28:06Z",
+            "madrid": "2026-11-28T23:28:06+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#13",
+          "text": "pon el enhambre delante de skyny a media altura, no importa que le tepe un poco la cara"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:29:02Z",
+            "madrid": "2026-11-28T23:29:02+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#14",
+          "text": "todavía más adelante y un poco más hacia arriba"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:31:09Z",
+            "madrid": "2026-11-28T23:31:09+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#15",
+          "text": "mas arriba, que pase por encima del visor de skyny y cuando los mini skyny descansan en sus celdas hexagonales que lo hagan en el centro (de altura y de anchura) de la celda hexagonal"
+        },
+        {
+          "at": {
+            "utc": "2026-11-28T22:34:44Z",
+            "madrid": "2026-11-28T23:34:44+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#16",
+          "text": "fusiona la PR"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T11:22:54Z",
+            "madrid": "2026-11-29T12:22:54+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#17",
+          "text": "dime que 3 estados más podemos añadir que no tengamos"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T11:28:23Z",
+            "madrid": "2026-11-29T12:28:23+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#18",
+          "text": "adelante"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T11:42:16Z",
+            "madrid": "2026-11-29T12:42:16+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#19",
+          "text": "el globo terráqueo de web-search hazlo más arriba que no interfiera en la mano"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T11:43:03Z",
+            "madrid": "2026-11-29T12:43:03+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#20",
+          "text": "la base hexagonal y los bloques de bulding también que estén mas arriba por encima de la mano"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T11:43:42Z",
+            "madrid": "2026-11-29T12:43:42+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#21",
+          "text": "lo mismo con el candado de encripting, que esté más alto que la mano y se meta dentro"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T11:46:42Z",
+            "madrid": "2026-11-29T12:46:42+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#22",
+          "text": "el candado de encryption un poco más arriba, que la orbita sigue pegando con la mano"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T11:47:23Z",
+            "madrid": "2026-11-29T12:47:23+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#23",
+          "text": "perfecto, ahor que otras microexpresiones se te ocurren que no tengamos?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T11:48:19Z",
+            "madrid": "2026-11-29T12:48:19+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#24",
+          "text": "añade las 6"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T17:38:58Z",
+            "madrid": "2026-11-29T18:38:58+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#25",
+          "text": "se supone que hay una skill gemini-weekly-stats que saca las estadísitcas semanales de las sesiones de gemini, que hago para generar lo mismo con las sesiones de antigravity?"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T17:49:53Z",
+            "madrid": "2026-11-29T18:49:53+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#26",
+          "text": "he creado una skill recap-semanal, que hago para que se cargue en antigravity"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T17:50:42Z",
+            "madrid": "2026-11-29T18:50:42+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#27",
+          "text": "ejecuta el recap"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "session_dbdee3a3-5afe-4869-aa7c-ae3f08701fc6",
+      "kind": "subagente",
+      "title": "Subagente (dbdee3a3)",
+      "thread": "Subagente (dbdee3a3)",
+      "model": "gemini-4-hydrogen-tiered-high",
+      "created_at": {
+        "utc": "2026-11-23T06:52:11Z",
+        "madrid": "2026-11-23T07:52:11+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-11-23T18:05:15Z",
+        "madrid": "2026-11-23T19:05:15+01:00"
+      },
+      "status": "completada",
+      "prompts": 0,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": 77,
+      "usage_session_total": {
+        "cost_usd": null,
+        "input_tokens": 408352,
+        "output_tokens": 36481,
+        "cache_read_tokens": 3129578,
+        "cache_write_tokens": 0
+      },
+      "usage_this_week": {
+        "cost_usd": 0,
+        "input": 408352,
+        "output": 36481,
+        "cache_read": 3129578,
+        "cache_write": 0,
+        "thinking": 0,
+        "models": [
+          "gemini-4-hydrogen-tiered-high"
+        ]
+      },
+      "turns": {
+        "turns_total": 77,
+        "turns_by_origin": {
+          "user": 77
+        },
+        "turns_with_error": [],
+        "active_time_ms": 0,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [],
+      "notes": "Workspace: [\"file:///Users/diegobarrioh/code/skyny-studio\"]"
+    },
+    {
+      "session_id": "session_8bc23e77-3db2-475c-9f3e-535bc9c14bd9",
+      "kind": "hilo",
+      "title": "Reviewing And Deleting Gradle Spring Skill",
+      "thread": "Reviewing And Deleting Gradle Spring Skill",
+      "model": "gemini-4-hydrogen-medium",
+      "created_at": {
+        "utc": "2026-11-25T17:23:16Z",
+        "madrid": "2026-11-25T18:23:16+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-11-25T18:04:56Z",
+        "madrid": "2026-11-25T19:04:56+01:00"
+      },
+      "status": "completada",
+      "prompts": 3,
+      "first_prompt": {
+        "utc": "2026-11-25T17:23:16Z",
+        "madrid": "2026-11-25T18:23:16+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-11-25T18:04:22Z",
+        "madrid": "2026-11-25T19:04:22+01:00"
+      },
+      "prs": [],
+      "agent_replies": 8,
+      "usage_session_total": {
+        "cost_usd": null,
+        "input_tokens": 60537,
+        "output_tokens": 4224,
+        "cache_read_tokens": 131221,
+        "cache_write_tokens": 0
+      },
+      "usage_this_week": {
+        "cost_usd": 0,
+        "input": 60537,
+        "output": 4224,
+        "cache_read": 131221,
+        "cache_write": 0,
+        "thinking": 0,
+        "models": [
+          "gemini-4-hydrogen-medium"
+        ]
+      },
+      "turns": {
+        "turns_total": 8,
+        "turns_by_origin": {
+          "user": 8
+        },
+        "turns_with_error": [],
+        "active_time_ms": 0,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [],
+      "notes": "Workspace: [\"file:///Users/diegobarrioh/code/skyny-studio\"]"
+    },
+    {
+      "session_id": "session_c0ef9897-31d6-4976-93d6-2d35ac074821",
+      "kind": "subagente",
+      "title": "Subagente (c0ef9897)",
+      "thread": "Subagente (c0ef9897)",
+      "model": "gemini-4-hydrogen-tiered-high",
+      "created_at": {
+        "utc": "2026-11-25T22:35:38Z",
+        "madrid": "2026-11-25T23:35:38+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-11-25T22:43:50Z",
+        "madrid": "2026-11-25T23:43:50+01:00"
+      },
+      "status": "completada",
+      "prompts": 0,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": 13,
+      "usage_session_total": {
+        "cost_usd": null,
+        "input_tokens": 54078,
+        "output_tokens": 5916,
+        "cache_read_tokens": 261478,
+        "cache_write_tokens": 0
+      },
+      "usage_this_week": {
+        "cost_usd": 0,
+        "input": 54078,
+        "output": 5916,
+        "cache_read": 261478,
+        "cache_write": 0,
+        "thinking": 0,
+        "models": [
+          "gemini-4-hydrogen-tiered-high"
+        ]
+      },
+      "turns": {
+        "turns_total": 13,
+        "turns_by_origin": {
+          "user": 13
+        },
+        "turns_with_error": [],
+        "active_time_ms": 0,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [],
+      "notes": "Workspace: [\"file:///Users/diegobarrioh/code/skyny-studio\"]"
+    },
+    {
+      "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+      "kind": "hilo",
+      "title": "Estudio 3D Mascota Skyny",
+      "thread": "Estudio 3D Mascota Skyny",
+      "model": "gemini-4-hydrogen-medium",
+      "created_at": {
+        "utc": "2026-11-23T06:50:45Z",
+        "madrid": "2026-11-23T07:50:45+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-11-28T21:53:09Z",
+        "madrid": "2026-11-28T22:53:09+01:00"
+      },
+      "status": "completada",
+      "prompts": 32,
+      "first_prompt": {
+        "utc": "2026-11-23T06:50:45Z",
+        "madrid": "2026-11-23T07:50:45+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-11-26T20:42:11Z",
+        "madrid": "2026-11-26T21:42:11+01:00"
+      },
+      "prs": [],
+      "agent_replies": 213,
+      "usage_session_total": {
+        "cost_usd": null,
+        "input_tokens": 3031970,
+        "output_tokens": 147452,
+        "cache_read_tokens": 33191026,
+        "cache_write_tokens": 0
+      },
+      "usage_this_week": {
+        "cost_usd": 0,
+        "input": 3031970,
+        "output": 147452,
+        "cache_read": 33191026,
+        "cache_write": 0,
+        "thinking": 0,
+        "models": [
+          "gemini-4-hydrogen-medium"
+        ]
+      },
+      "turns": {
+        "turns_total": 215,
+        "turns_by_origin": {
+          "user": 215
+        },
+        "turns_with_error": [
+          {
+            "at": "2026-11-23T17:11:59Z",
+            "subtype": "error",
+            "api_error": "malformed_function_call",
+            "terminal": null,
+            "result_head": "Error: Your previous response contained an improperly formatted function call: Malformed function call: Failed to parse function call: Function call is empty - "
+          },
+          {
+            "at": "2026-11-23T17:35:50Z",
+            "subtype": "error",
+            "api_error": "malformed_function_call",
+            "terminal": null,
+            "result_head": "Error: Your previous response contained an improperly formatted function call: Malformed function call: Failed to parse function call: Function call is empty - "
+          }
+        ],
+        "active_time_ms": 0,
+        "subagents_spawned": 2
+      },
+      "rate_limit_windows_seen": [],
+      "notes": "Workspace: [\"file:///Users/diegobarrioh/code/skyny-studio\"]"
+    },
+    {
+      "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+      "kind": "hilo",
+      "title": "Clonar Repo GitHub Guilu/Skynet",
+      "thread": "Clonar Repo GitHub Guilu/Skynet",
+      "model": "gemini-4-hydrogen-medium",
+      "created_at": {
+        "utc": "2026-11-26T21:07:24Z",
+        "madrid": "2026-11-26T22:07:24+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-11-29T18:05:15Z",
+        "madrid": "2026-11-29T19:05:15+01:00"
+      },
+      "status": "completada",
+      "prompts": 27,
+      "first_prompt": {
+        "utc": "2026-11-26T21:07:24Z",
+        "madrid": "2026-11-26T22:07:24+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-11-29T17:50:42Z",
+        "madrid": "2026-11-29T18:50:42+01:00"
+      },
+      "prs": [
+        "#352",
+        "#353",
+        "#355",
+        "#357"
+      ],
+      "agent_replies": 218,
+      "usage_session_total": {
+        "cost_usd": null,
+        "input_tokens": 2293203,
+        "output_tokens": 110845,
+        "cache_read_tokens": 38394396,
+        "cache_write_tokens": 0
+      },
+      "usage_this_week": {
+        "cost_usd": 0,
+        "input": 2293203,
+        "output": 110845,
+        "cache_read": 38394396,
+        "cache_write": 0,
+        "thinking": 0,
+        "models": [
+          "gemini-4-hydrogen-medium"
+        ]
+      },
+      "turns": {
+        "turns_total": 218,
+        "turns_by_origin": {
+          "user": 218
+        },
+        "turns_with_error": [],
+        "active_time_ms": 0,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [],
+      "notes": "Workspace: [\"file:///Users/diegobarrioh/code/skynet\"]"
+    }
+  ],
+  "prs": {
+    "merged": [
+      {
+        "number": 355,
+        "title": "UI: 2 nuevos estados de Skyny 3D con accesorios 3D propios (Nexo del Enjambre y Punto de Control)",
+        "squash_sha": "b551a69fa51bf34566bdff776b90068240ee137d",
+        "merged_at": "2026-11-28T22:35:08Z",
+        "files_changed": 8,
+        "additions": 401,
+        "deletions": 7,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": null,
+        "url": "https://github.com/guilu/skynet/pull/355",
+        "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068"
+      }
+    ],
+    "open": [
+      {
+        "number": 357,
+        "title": "UI: 3 nuevos estados de Skyny 3D con accesorios propios (web-search, building y encrypting)",
+        "url": "https://github.com/guilu/skynet/pull/357"
+      }
+    ]
+  },
+  "issues_closed": [],
+  "milestones_closed": [],
+  "dead_ends": [
+    {
+      "at": "2026-11-23T17:11:59Z",
+      "session_id": "session_31cb7698-e6d3-4e23-8079-ccd4a9ea80e5",
+      "pr": null,
+      "what": "Error de llamada a herramienta mal formada en sesión del estudio 3D",
+      "detail": "Malformed function call (2 ocurrencias en 31cb7698)",
+      "outcome": "Reintentado automáticamente en el siguiente turno"
+    },
+    {
+      "at": "2026-11-26T21:28:06Z",
+      "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+      "pr": "#352",
+      "what": "npx tsc -b falla por error previo en RunPage.tsx",
+      "detail": "Mismatch de mayúsculas/minúsculas entre Timeline y timeline.ts en RunPage.tsx",
+      "outcome": "Verificado con oxlint, prettier y vitest run src/components/companion"
+    }
+  ],
+  "decisions": [
+    {
+      "at": "2026-11-26T21:27:01Z",
+      "what": "Añadir 4 microexpresiones nuevas (celebrate, shrug, salute, focus) con botones en el estudio",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-26T21:36:08Z",
+      "what": "Añadir 3 estados nuevos (waiting-review, pair-coding, readonly) y 3 pulsos al vivo (test_failed, branch_created, context_warning)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-28T22:03:40Z",
+      "what": "Crear estados swarm (panal hexagonal con 6 mini Skynys con propulsores) y checkpoint (reloj de arena 3D sobre la mano derecha), más buscador de texto en el estudio",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-29T11:28:23Z",
+      "what": "Añadir 3 estados con accesorios 3D (web-search, building, encrypting) y 6 microexpresiones más (wave, aha, facepalm, yawn, bow, shiver)",
+      "by": "Diego"
+    }
+  ],
+  "summary": {
+    "prompts": 62,
+    "sessions": 5,
+    "sessions_note": "sesiones con prompts o turnos esta semana: hilos de trabajo + coordinadores del chat del proyecto",
+    "windows_5h": {
+      "total": 8,
+      "per_day": {
+        "lunes": 2,
+        "martes": 0,
+        "miércoles": 2,
+        "jueves": 1,
+        "viernes": 0,
+        "sábado": 1,
+        "domingo": 2
+      },
+      "sparkline": {
+        "es": [
+          {
+            "d": "L",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "M",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "X",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "J",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "V",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "S",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "D",
+            "v": 2,
+            "on": 1
+          }
+        ],
+        "en": [
+          {
+            "d": "M",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "T",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "W",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "T",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "F",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "S",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "S",
+            "v": 2,
+            "on": 1
+          }
+        ],
+        "max": 2
+      },
+      "method": "una ventana por cada valor distinto de five_hour.resetsAt en los rate_limit_event; los prompts que no caen en ninguna se agrupan en ventanas inferidas desde su hora en punto"
+    },
+    "prompts_per_window": 7.8,
+    "first_timestamp": {
+      "utc": "2026-11-23T06:50:45Z",
+      "madrid": "2026-11-23T07:50:45+01:00"
+    },
+    "last_timestamp": {
+      "utc": "2026-11-29T17:50:42Z",
+      "madrid": "2026-11-29T18:50:42+01:00"
+    },
+    "days_without_activity": [
+      "martes",
+      "viernes"
+    ],
+    "days_not_yet_elapsed": [],
+    "weekly_quota": {
+      "exhausted": false,
+      "warning": false,
+      "seven_day_utilization_max": null,
+      "statuses_seen": [],
+      "periods": [],
+      "overage_used": false,
+      "five_hour_limit_reached": [],
+      "note": "allowed_warning = aviso de uso alto, no agotada; exhausted solo si el límite semanal llegó al 100 % o lo rechazó. Los rechazos del límite de 5 h van en five_hour_limit_reached"
+    },
+    "prs_merged": 1,
+    "prs_merged_by_repo": {
+      "guilu/skynet": 1
+    },
+    "prs_open": 1,
+    "prs_cumulative_skynet": 1,
+    "lines": {
+      "added": 401,
+      "removed": 7,
+      "files_changed_net": "8 files changed, 401 insertions(+), 7 deletions(-)"
+    },
+    "flyway_migrations": null,
+    "issues_closed": 0,
+    "milestones_closed": 0,
+    "deploys_to_production": null,
+    "cost_usd_week_estimate": 0
+  },
+  "windows_5h": [
+    {
+      "start": {
+        "utc": "2026-11-23T06:00:00Z",
+        "madrid": "2026-11-23T07:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-23T11:00:00Z",
+        "madrid": "2026-11-23T12:00:00+01:00"
+      },
+      "weekday": "lunes",
+      "prompts": 19,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-23T17:00:00Z",
+        "madrid": "2026-11-23T18:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-23T22:00:00Z",
+        "madrid": "2026-11-23T23:00:00+01:00"
+      },
+      "weekday": "lunes",
+      "prompts": 6,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-25T17:00:00Z",
+        "madrid": "2026-11-25T18:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-25T22:00:00Z",
+        "madrid": "2026-11-25T23:00:00+01:00"
+      },
+      "weekday": "miércoles",
+      "prompts": 3,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-25T22:00:00Z",
+        "madrid": "2026-11-25T23:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-26T03:00:00Z",
+        "madrid": "2026-11-26T04:00:00+01:00"
+      },
+      "weekday": "miércoles",
+      "prompts": 4,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-26T20:00:00Z",
+        "madrid": "2026-11-26T21:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-27T01:00:00Z",
+        "madrid": "2026-11-27T02:00:00+01:00"
+      },
+      "weekday": "jueves",
+      "prompts": 8,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-28T21:00:00Z",
+        "madrid": "2026-11-28T22:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-29T02:00:00Z",
+        "madrid": "2026-11-29T03:00:00+01:00"
+      },
+      "weekday": "sábado",
+      "prompts": 11,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-29T11:00:00Z",
+        "madrid": "2026-11-29T12:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-29T16:00:00Z",
+        "madrid": "2026-11-29T17:00:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 8,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-11-29T17:00:00Z",
+        "madrid": "2026-11-29T18:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-29T22:00:00Z",
+        "madrid": "2026-11-29T23:00:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 3,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": false
+    }
+  ],
+  "unavailable": [
+    {
+      "item": "cost_usd",
+      "why": "Antigravity no registra coste por turno."
+    },
+    {
+      "item": "windows_5h",
+      "why": "Antigravity no publica ventanas de 5 h; las de este informe son inferidas de la hora de los prompts."
+    },
+    {
+      "item": "weekly_quota",
+      "why": "Antigravity no publica una cuota semanal."
+    },
+    {
+      "item": "duration_ms",
+      "why": "Los transcripts de Antigravity no guardan duración por turno."
+    },
+    {
+      "item": "engram",
+      "why": "No se usó Engram en estas sesiones."
+    },
+    {
+      "item": "deploys_to_production",
+      "why": "No hay despliegues a producción registrados en estas sesiones."
+    },
+    {
+      "item": "project_threads",
+      "why": "Los hilos del proyecto Skynet de Claude no son visibles desde Antigravity; esos van en el informe de Claude."
+    }
+  ],
+  "digest_markdown": "# Semana 2026-11-23 (Europe/Madrid)\n\n## skynet\n\n- 2026-11-23 07:50 · Estudio 3D Mascota Skyny · en este proyecto está el fichero autocontenido skyny-v5.html con el estudio 3d de la mascota skyny de mi aplicación web Skynet\n- 2026-11-23 07:52 · Estudio 3D Mascota Skyny · puedes mostrarme la vista previa de la web\n- 2026-11-23 07:53 · Estudio 3D Mascota Skyny · quiero hacer cambios en skyny-v5.html\n- 2026-11-23 07:53 · Estudio 3D Mascota Skyny · quiero mejorar las animaciones de entrar y de salir\n- 2026-11-23 08:00 · Estudio 3D Mascota Skyny · cuando hago click varias veces en skyny da una vuelta y al terminar vuelve a girar bruscamente hacia el otro lado... corrige esa sobre-vuelta\n- 2026-11-23 08:02 · Estudio 3D Mascota Skyny · tenemos 45 estados, vamos a agruparlos por los que son de Software development life cycle, de los que son de Programación Agéntica, devops, sistemas, seguridad, etc.\n- 2026-11-23 08:07 · Estudio 3D Mascota Skyny · no, revisa los estados actuales... dime si hay alguno que pueda necesitar una mejora significativa, y analiza si es mejor crear más estados o crear micro-expresiones que podamos añadir a los estados actuales.\n- 2026-11-23 08:10 · Estudio 3D Mascota Skyny · vale, mejora los estados que has indicado learning, waiting, running, delegating y ready\n- 2026-11-23 08:37 · Estudio 3D Mascota Skyny · vamos a diseñar micro-expresiones\n- 2026-11-23 08:42 · Estudio 3D Mascota Skyny · veo que los ojos unas veces tienen el interior blanco y otras veces no, se supone que sin blanco es cuando hace algún gesto?\n- 2026-11-23 08:43 · Estudio 3D Mascota Skyny · vamos a probarlo a ver como queda\n- 2026-11-23 08:48 · Estudio 3D Mascota Skyny · hay algunos en los que no se ven alguna parte de los ojos, como sincronizando. pull request,  revirtiendo cambios, etc revisa a ver que pasa\n- 2026-11-23 08:54 · Estudio 3D Mascota Skyny · quiero cambiar el cybervisor por un visor como los medidores de dragon ball, te pongo referencias... a ver como podemos adaptarlo en el lado derecho, apoyado sobre el cuerpo de skyny, el visor de cristal se situa delante de la cara de skyny sin tocarla y queda horizontal, aunque haya que girar el bloque del medidor\n- 2026-11-23 09:01 · Estudio 3D Mascota Skyny · podemos cambiar el color del cristal acorde al color del estado. hay que subir el bloque del medidor más arriba y un poco más adelante de la cara,  también hacerlo más grande y conectar el cristal con el brazo y el brazo con el bloque del medidor que ahora mismo está desconectado\n- 2026-11-23 09:08 · Estudio 3D Mascota Skyny · no me gusta la forma cilindrica del brazo,  y el conector con el cristal tambien me sobra, toma la referencia para hacer el brazo más plano y conectar directamente con el cristal\n- 2026-11-23 09:12 · Estudio 3D Mascota Skyny · está bien, puedes suavizar el codo que hace el brazo plano ahora para que se vea más fluido, pego visión superior donde se ve el codo. y la forma del cristal quiero que sea como la referencia plano por arriba y rebajado por abajo (el actual tiene rebajado tanto por arriba como por abajo para conectar con el brazo plano)\n- 2026-11-23 09:17 · Estudio 3D Mascota Skyny · podemos utilizar el cristal como un cuadro de texto? para mostrar mensajes?\n- 2026-11-23 09:20 · Estudio 3D Mascota Skyny · quiero que salga texto, pero no quiero quitar los mensajes que salen en la pantalla principal (la cara de skyny)\n- 2026-11-23 09:24 · Estudio 3D Mascota Skyny · está genial, podemos agrandar el cristal por la parte de abajo para que quepa más texto, incluso podríamos enviar texto para que se muestre en el scouter.... sería como darle instrucciones, yo envío texto a skyny y le aparece en el scouter\n- 2026-11-23 18:07 · Estudio 3D Mascota Skyny · pon el texto indentado a la izquierda en el scouter\n- 2026-11-23 18:11 · Estudio 3D Mascota Skyny · podemos tener un textarea para escribir texto y que salga en el scouter. Y alinea el texto en la parte superior\n- 2026-11-23 18:35 · Estudio 3D Mascota Skyny · te adjunto la imagen de como se ve el texto en el cristal del estado en reposo.  Hay mucho trozo del cristal desaprovechado por debajo que cabría más texto, igual se puede aprovechar\n- 2026-11-23 18:40 · Estudio 3D Mascota Skyny · podemos poner el texto como si fuera una terminal, con un prompt e incluso con resaltado de sintaxis?\n- 2026-11-23 18:46 · Estudio 3D Mascota Skyny · como exporto el fichero .html\n- 2026-11-23 19:03 · Estudio 3D Mascota Skyny · la caída que hace skyny en la animación de entrada es un poco brusca...haz que planee un poco más con los propulsores encendidos hasta que los apaga y ya cae\n- 2026-11-25 18:23 · Reviewing And Deleting Gradle Spring Skill · hay un error siempre que cargo antigravity en la skill gradle-spring-quiet/SKILL.md revisa esta skill y. si no es necesaria la vamos a borrar\n- 2026-11-25 18:53 · Reviewing And Deleting Gradle Spring Skill · que implica corregirla?\n- 2026-11-25 19:04 · Reviewing And Deleting Gradle Spring Skill · corrigelas\n- 2026-11-25 23:33 · Estudio 3D Mascota Skyny · levanta de nuevo el servidor localhost:8765 para previsualizar skyny-v5.html\n- 2026-11-25 23:35 · Estudio 3D Mascota Skyny · abrelo aqui en el navegador de antigravity\n- 2026-11-25 23:37 · Estudio 3D Mascota Skyny · está muy bien, ya no se me ocurre que más animaciones poner, microexpresiones o estados nuevos. Dame ideas a ver que más hacemos\n- 2026-11-25 23:41 · Estudio 3D Mascota Skyny · vale, pues vamos a hacer el despliegue animado del Scouter y el audio procedimental\n- 2026-11-26 21:22 · Estudio 3D Mascota Skyny · el studio skyny 3d yo se lo. paso a claude code y el lo convierte en modulos de three/ con tokens de color, typescript y sin CDN... me dice que lo verdaderamente optime sería que Antigravity trabaje directamente en el estudio del repo. Está en web/src/components/companion/three/ (npm run dev → /skyny-studio.html) y AGENTS.md le explica las reglas. Lo que cambie ahí es ya la web, así que no hay nada que portar, solo revisar su PR, vamos a preparar esto a ver como se hace.\n- 2026-11-26 21:39 · Estudio 3D Mascota Skyny · podemos hacer el punto 2 y 3 si el proyecto lo configuro como en remoto desde github... ya que tengo poco espacio para clonar el repositorio en mi disco local?\n- 2026-11-26 21:42 · Estudio 3D Mascota Skyny · voy a abrir un proyecto remoto github aqui en antigravity dime que tengo que decir en esa conversación\n- 2026-11-26 22:07 · Clonar Repo GitHub Guilu/Skynet · clona en ese repo mi proyecto de github guilu/skynet\n- 2026-11-26 22:10 · Clonar Repo GitHub Guilu/Skynet · quiero que te pongas en la rama antigravity/studio-filtros-grupos y una vez ahí arranques la web con el estudio de skyny con las instruciones: cd web && npm ci && npm run dev, luego yo podré verlo en http://localhost:5173/skyny-studio.html\n- 2026-11-26 22:23 · Clonar Repo GitHub Guilu/Skynet · vale, ya lo veo, entonces ya puedes hacer cambios directamente en el repo y cuando termines, lo súbes con git push -u origin antigravity/skyny-<tema> y abres la PR con un título que empiece por «UI:». Le pasamos el enlace a claude y  la revisa y, si hace falta, retoca lo que se integra con el resto de la web (flotante, cortina, login). Pues vamos a estudiar a ver que más cambios podemos hacer, micro-expresiones, más estados, dame opciones\n- 2026-11-26 22:27 · Clonar Repo GitHub Guilu/Skynet · vale, mete 4 microexpresiones nuevas con sus botones en el estudio\n- 2026-11-26 22:36 · Clonar Repo GitHub Guilu/Skynet · vale ahora añade los estados y los pulsos que me habías propuesto\n- 2026-11-28 22:55 · Clonar Repo GitHub Guilu/Skynet · hemos fusionado las ramas, actualiza main y arranca el servidor de nuevo\n- 2026-11-28 23:03 · Clonar Repo GitHub Guilu/Skynet · genera algún estado más, alguno que sea espectacular y tenga algún elemento 3D genuino, a ver que se te ocurre\n- 2026-11-28 23:10 · Clonar Repo GitHub Guilu/Skynet · Hay muchos estados y me cuesta encontrarlos.... pon un filtro de texto debajo debajo de los chips Todos,Agenticos, SLDC,... de manera que cuando escriba \"Swarm\" filtre por ese estado y solo muestre ese\n- 2026-11-28 23:15 · Clonar Repo GitHub Guilu/Skynet · en el estado checpoint que levante la mano derecha y el reloj de arena esté mas arriba y flote acorde al movimiento de la mano derecha... Me cuesta ver que relacion tiene el accesorio gyro-nexus con enjambre... dale una vuelta a ver si cambiamos de elemento\n- 2026-11-28 23:20 · Clonar Repo GitHub Guilu/Skynet · está bien, pero en lugar de ser abejitas que sean mini skynys, que vuelen sustentándose con propulsores en las manos como en la animación de entrada y que se muevan hasta las celdas del enjambre hexagonal, pueden empezar la animación estando en las celdas, luego salir a revolotear y volver a su celda hexagonal\n- 2026-11-28 23:23 · Clonar Repo GitHub Guilu/Skynet · las celdas hexagonales tienen que ser mas grandes para que quepan los skynys, y cuando estén en la celda que dejen de pulsar los nucleos luminosos, cuando salgan pueden volver a pulsar, que hayan 6 skynys ocupando las celdas exteriores y los propulsores de los skyny están al reves deben tener la parte grande del cono pegado a las manos (rota 180º)\n- 2026-11-28 23:26 · Clonar Repo GitHub Guilu/Skynet · sube el enjambre un poco más arriba (está demasiado cerca de la cabeza del skyny grande) y corrige la posición de cada mini skyny en su celda para que esté centrado. Ahora mismo no ocupan justo el centro de la celda.\n- 2026-11-28 23:28 · Clonar Repo GitHub Guilu/Skynet · pon el enhambre delante de skyny a media altura, no importa que le tepe un poco la cara\n- 2026-11-28 23:29 · Clonar Repo GitHub Guilu/Skynet · todavía más adelante y un poco más hacia arriba\n- 2026-11-28 23:31 · Clonar Repo GitHub Guilu/Skynet · mas arriba, que pase por encima del visor de skyny y cuando los mini skyny descansan en sus celdas hexagonales que lo hagan en el centro (de altura y de anchura) de la celda hexagonal\n- 2026-11-28 23:34 · Clonar Repo GitHub Guilu/Skynet · fusiona la PR\n- 2026-11-29 12:22 · Clonar Repo GitHub Guilu/Skynet · dime que 3 estados más podemos añadir que no tengamos\n- 2026-11-29 12:28 · Clonar Repo GitHub Guilu/Skynet · adelante\n- 2026-11-29 12:42 · Clonar Repo GitHub Guilu/Skynet · el globo terráqueo de web-search hazlo más arriba que no interfiera en la mano\n- 2026-11-29 12:43 · Clonar Repo GitHub Guilu/Skynet · la base hexagonal y los bloques de bulding también que estén mas arriba por encima de la mano\n- 2026-11-29 12:43 · Clonar Repo GitHub Guilu/Skynet · lo mismo con el candado de encripting, que esté más alto que la mano y se meta dentro\n- 2026-11-29 12:46 · Clonar Repo GitHub Guilu/Skynet · el candado de encryption un poco más arriba, que la orbita sigue pegando con la mano\n- 2026-11-29 12:47 · Clonar Repo GitHub Guilu/Skynet · perfecto, ahor que otras microexpresiones se te ocurren que no tengamos?\n- 2026-11-29 12:48 · Clonar Repo GitHub Guilu/Skynet · añade las 6\n- 2026-11-29 18:38 · Clonar Repo GitHub Guilu/Skynet · se supone que hay una skill gemini-weekly-stats que saca las estadísitcas semanales de las sesiones de gemini, que hago para generar lo mismo con las sesiones de antigravity?\n- 2026-11-29 18:49 · Clonar Repo GitHub Guilu/Skynet · he creado una skill recap-semanal, que hago para que se cargue en antigravity\n- 2026-11-29 18:50 · Clonar Repo GitHub Guilu/Skynet · ejecuta el recap\n\n## Summary\n\n- prompts: 62\n- sesiones: 5\n- ventanas de 5 h: 8 (lunes 2, martes 0, miércoles 2, jueves 1, viernes 0, sábado 1, domingo 2)\n- primera marca: 2026-11-23T07:50:45+01:00 · última: 2026-11-29T18:50:42+01:00\n- días sin actividad: martes, viernes\n- cuota semanal agotada: no; \n- límite de 5 h alcanzado: no\n- PRs fusionadas: 1 · +401 / -7 líneas"
+}
