@@ -1,0 +1,420 @@
+{
+  "schema": "recap-week/1",
+  "generated_at": {
+    "utc": "2026-12-06T18:36:23Z",
+    "madrid": "2026-12-06T19:36:23+01:00"
+  },
+  "week": {
+    "monday": "2026-11-30",
+    "yyyymmdd": "20261130",
+    "timezone": "Europe/Madrid",
+    "start": {
+      "utc": "2026-11-29T23:00:00Z",
+      "madrid": "2026-11-30T00:00:00+01:00"
+    },
+    "end_exclusive": {
+      "utc": "2026-12-06T23:00:00Z",
+      "madrid": "2026-12-07T00:00:00+01:00"
+    },
+    "covered_until": {
+      "utc": "2026-12-06T18:36:23Z",
+      "madrid": "2026-12-06T19:36:23+01:00"
+    },
+    "complete": false,
+    "start_effective": {
+      "utc": "2026-11-29T18:16:38Z",
+      "madrid": "2026-11-29T19:16:38+01:00"
+    },
+    "start_note": "el periodo empieza antes del lunes para recoger lo que quedó fuera del informe anterior"
+  },
+  "sources": [
+    "gh pr list (ramas antigravity/*)",
+    "git diff --shortstat f0ce3cf~1 f0ce3cf"
+  ],
+  "projects": [
+    {
+      "key": "skynet",
+      "repo": "guilu/skynet",
+      "surface": "Antigravity (conversaciones locales, ~/.gemini/antigravity)",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-11-29T21:00:16Z",
+            "madrid": "2026-11-29T22:00:16+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#28",
+          "text": "en el repositorio puedes analizar toda la funcionalidad que hay con skyny y como aparece en la web. Dame más ideas de comportamiento o acciones que podamos implementar para darle incluso más protagonismo"
+        },
+        {
+          "at": {
+            "utc": "2026-11-29T21:03:51Z",
+            "madrid": "2026-11-29T22:03:51+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#29",
+          "text": "",
+          "note": "mensaje sin texto, solo con adjunto"
+        },
+        {
+          "at": {
+            "utc": "2026-11-30T06:58:44Z",
+            "madrid": "2026-11-30T07:58:44+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#30",
+          "text": "Arregla la PR #358 de guilu/skynet para que se pueda fusionar:\n\n1. Cambia la base de la PR a main (la #357 ya está fusionada) y haz rebase sobre main actual, que ya incluye el modo paseo (#356).\n2. Resuelve el conflicto en FloatingSkyny.tsx conservando el modo paseo. El bostezo cada 45 s solo debe dispararse cuando Skyny NO está paseando.\n3. Corrige los errores de tipos que rompen la CI Web:\n   - runLive.ts usa `agentRuns`, pero el campo de la fase se llama `agents`.\n   - El test usa el estado `WAITING_APPROVAL`, que no existe en `RunStatus`; usa uno que exista.\n   - RunBand.tsx lee `.type` y `.key` de un `Gesture`, que no tiene esos campos; ajústalo al tipo real.\n4. Antes de subir, ejecuta en web/: tsc (sin errores), oxlint, prettier y vitest, y deja todo en verde.\n5. Mantén lo que añade la PR (celebrar al aprobar, saludar al volver a la pestaña y los estados nuevos en la banda de la ejecución) y añade tsc a la descripción de la PR."
+        },
+        {
+          "at": {
+            "utc": "2026-12-02T18:04:29Z",
+            "madrid": "2026-12-02T19:04:29+01:00"
+          },
+          "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+          "thread": "Clonar Repo GitHub Guilu/Skynet",
+          "message_id": "a8a21345-cf83-4c67-ae6b-fb2e4b1be068#31",
+          "text": "actualiza main que hemos subido algún cambio"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+      "kind": "hilo",
+      "title": "Clonar Repo GitHub Guilu/Skynet",
+      "thread": "Clonar Repo GitHub Guilu/Skynet",
+      "model": "gemini-4-hydrogen-medium",
+      "created_at": {
+        "utc": "2026-11-26T21:07:24Z",
+        "madrid": "2026-11-26T22:07:24+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-12-04T20:26:39Z",
+        "madrid": "2026-12-04T21:26:39+01:00"
+      },
+      "status": "completada",
+      "prompts": 4,
+      "first_prompt": {
+        "utc": "2026-11-29T21:00:16Z",
+        "madrid": "2026-11-29T22:00:16+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-12-02T18:04:29Z",
+        "madrid": "2026-12-02T19:04:29+01:00"
+      },
+      "prs": [
+        "#357",
+        "#358"
+      ],
+      "agent_replies": 267,
+      "usage_session_total": {
+        "cost_usd": null,
+        "input_tokens": 5282775,
+        "output_tokens": 138722,
+        "cache_read_tokens": 54887110,
+        "cache_write_tokens": 0
+      },
+      "usage_this_week": {
+        "cost_usd": 0,
+        "input": 2989572,
+        "output": 27877,
+        "cache_read": 16492714,
+        "cache_write": 0,
+        "thinking": 1176,
+        "models": [
+          "gemini-4-hydrogen-medium"
+        ]
+      },
+      "turns": {
+        "turns_total": 49,
+        "turns_by_origin": {
+          "user": 49
+        },
+        "turns_with_error": [],
+        "active_time_ms": 0,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [],
+      "notes": "Workspace: [\"file:///Users/diegobarrioh/code/skynet\"]"
+    }
+  ],
+  "prs": {
+    "merged": [
+      {
+        "number": 357,
+        "title": "UI: 3 nuevos estados de Skyny 3D con accesorios propios (web-search, building y encrypting)",
+        "squash_sha": "f0ce3cffddc39f231d53371a092a6e0155e64e49",
+        "merged_at": "2026-11-30T06:45:32Z",
+        "files_changed": 9,
+        "additions": 352,
+        "deletions": 5,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": null,
+        "url": "https://github.com/guilu/skynet/pull/357",
+        "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068"
+      }
+    ],
+    "open": []
+  },
+  "issues_closed": [],
+  "milestones_closed": [],
+  "dead_ends": [
+    {
+      "at": "2026-11-30T06:58:44Z",
+      "session_id": "session_a8a21345-cf83-4c67-ae6b-fb2e4b1be068",
+      "pr": "#358",
+      "what": "Conflicto y errores de tipos en PR #358 tras fusionarse el modo paseo (#356)",
+      "detail": "La rama antigravity/skyny-reacciones-web apuntaba a la rama de #357 y tras el rebase sobre main presentó conflicto en FloatingSkyny.tsx y errores de TypeScript en runLive.ts, runLive.test.ts y RunBand.tsx. Aunque se corrigió, la PR #358 acabó cerrándose sin fusionar el 2026-12-01 (sustituida por #359).",
+      "outcome": "Rebase y corrección de tipos aplicados en la sesión; PR #358 cerrada sin fusionar posteriormente."
+    }
+  ],
+  "decisions": [
+    {
+      "at": "2026-11-29T21:03:51Z",
+      "what": "Ordenar las propuestas de protagonismo de Skyny en la web e implementar los dos primeros bloques.",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-30T06:58:44Z",
+      "what": "Cambiar la base de la PR #358 a main, conservar el modo paseo (#356) y limitar el bostezo cada 45 s a cuando Skyny no está paseando.",
+      "by": "Diego"
+    }
+  ],
+  "summary": {
+    "prompts": 4,
+    "sessions": 1,
+    "sessions_note": "sesiones con prompts o turnos esta semana: hilos de trabajo + coordinadores del chat del proyecto",
+    "windows_5h": {
+      "total": 3,
+      "per_day": {
+        "lunes": 1,
+        "martes": 0,
+        "miércoles": 1,
+        "jueves": 0,
+        "viernes": 0,
+        "sábado": 0,
+        "domingo": 0
+      },
+      "sparkline": {
+        "es": [
+          {
+            "d": "L",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "M",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "X",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "J",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "V",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "S",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "D",
+            "v": 0,
+            "on": 0
+          }
+        ],
+        "en": [
+          {
+            "d": "M",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "T",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "W",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "T",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "F",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "S",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "S",
+            "v": 0,
+            "on": 0
+          }
+        ],
+        "max": 1
+      },
+      "before_monday": {
+        "label": "domingo anterior, desde 19:16",
+        "windows": 1,
+        "prompts": 2,
+        "shared_with_previous_report": [],
+        "note": "ventanas del domingo anterior al lunes; cuentan en total pero no en per_day ni en sparkline. Las de shared_with_previous_report empezaron antes de --desde, ya están en el informe anterior y no se cuentan aquí"
+      },
+      "method": "una ventana por cada valor distinto de five_hour.resetsAt en los rate_limit_event; los prompts que no caen en ninguna se agrupan en ventanas inferidas desde su hora en punto"
+    },
+    "prompts_per_window": 1.3,
+    "first_timestamp": {
+      "utc": "2026-11-29T21:00:16Z",
+      "madrid": "2026-11-29T22:00:16+01:00"
+    },
+    "last_timestamp": {
+      "utc": "2026-12-02T18:04:29Z",
+      "madrid": "2026-12-02T19:04:29+01:00"
+    },
+    "days_without_activity": [
+      "martes",
+      "jueves",
+      "viernes",
+      "sábado",
+      "domingo"
+    ],
+    "days_not_yet_elapsed": [],
+    "weekly_quota": {
+      "exhausted": false,
+      "warning": false,
+      "seven_day_utilization_max": null,
+      "statuses_seen": [],
+      "periods": [],
+      "overage_used": false,
+      "five_hour_limit_reached": [],
+      "note": "allowed_warning = aviso de uso alto, no agotada; exhausted solo si el límite semanal llegó al 100 % o lo rechazó. Los rechazos del límite de 5 h van en five_hour_limit_reached"
+    },
+    "prs_merged": 1,
+    "prs_merged_by_repo": {
+      "guilu/skynet": 1
+    },
+    "prs_open": 0,
+    "prs_cumulative_skynet": 2,
+    "lines": {
+      "added": 352,
+      "removed": 5,
+      "files_changed_net": "9 files changed, 352 insertions(+), 5 deletions(-)"
+    },
+    "flyway_migrations": null,
+    "issues_closed": 0,
+    "milestones_closed": 0,
+    "deploys_to_production": null,
+    "cost_usd_week_estimate": 0
+  },
+  "windows_5h": [
+    {
+      "start": {
+        "utc": "2026-11-29T21:00:00Z",
+        "madrid": "2026-11-29T22:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-30T02:00:00Z",
+        "madrid": "2026-11-30T03:00:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 2,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": true
+    },
+    {
+      "start": {
+        "utc": "2026-11-30T06:00:00Z",
+        "madrid": "2026-11-30T07:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-30T11:00:00Z",
+        "madrid": "2026-11-30T12:00:00+01:00"
+      },
+      "weekday": "lunes",
+      "prompts": 1,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-02T18:00:00Z",
+        "madrid": "2026-12-02T19:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-02T23:00:00Z",
+        "madrid": "2026-12-03T00:00:00+01:00"
+      },
+      "weekday": "miércoles",
+      "prompts": 1,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": false
+    }
+  ],
+  "unavailable": [
+    {
+      "item": "cost_usd",
+      "why": "Antigravity no registra coste por turno."
+    },
+    {
+      "item": "windows_5h",
+      "why": "Antigravity no publica ventanas de 5 h; las de este informe son inferidas de la hora de los prompts."
+    },
+    {
+      "item": "weekly_quota",
+      "why": "Antigravity no publica una cuota semanal."
+    },
+    {
+      "item": "duration_ms",
+      "why": "Los registros de Antigravity no guardan duración por turno."
+    },
+    {
+      "item": "engram",
+      "why": "No se usó Engram en estas sesiones."
+    },
+    {
+      "item": "deploys_to_production",
+      "why": "No hay despliegues a producción registrados en estas sesiones."
+    },
+    {
+      "item": "project_threads",
+      "why": "Los hilos del proyecto Skynet de Claude no son visibles desde Antigravity; esos van en el informe de Claude."
+    }
+  ],
+  "digest_markdown": "# Semana 2026-11-30 (Europe/Madrid) · desde 2026-11-29 19:16\n\n## skynet\n\n- 2026-11-29 22:00 · Clonar Repo GitHub Guilu/Skynet · en el repositorio puedes analizar toda la funcionalidad que hay con skyny y como aparece en la web. Dame más ideas de comportamiento o acciones que podamos implementar para darle incluso más protagonismo\n- 2026-11-29 22:03 · Clonar Repo GitHub Guilu/Skynet · (solo adjunto)\n- 2026-11-30 07:58 · Clonar Repo GitHub Guilu/Skynet · Arregla la PR #358 de guilu/skynet para que se pueda fusionar:  1. Cambia la base de la PR a main (la #357 ya está fusionada) y haz rebase sobre main actual, que ya incluye el modo paseo (#356). 2. Resuelve el conflicto en FloatingSkyny.tsx conservando el modo paseo. El bostezo cada 45 s solo debe dispararse cuando Skyny NO está paseando. 3. Corrige los errores de tipos que rompen la CI Web:    - runLive.ts usa `agentRuns`, pero el campo de la fase se llama `agents`.    - El test usa el estado `WAITING_APPROVAL`, que no existe en `RunStatus`; usa uno que exista.    - RunBand.tsx lee `.type` y `.key` de un `Gesture`, que no tiene esos campos; ajústalo al tipo real. 4. Antes de subir, ejecuta en web/: tsc (sin errores), oxlint, prettier y vitest, y deja todo en verde. 5. Mantén lo que añade la PR (celebrar al aprobar, saludar al volver a la pestaña y los estados nuevos en la banda de la ejecución) y añade tsc a la descripción de la PR.\n- 2026-12-02 19:04 · Clonar Repo GitHub Guilu/Skynet · actualiza main que hemos subido algún cambio\n\n## Summary\n\n- prompts: 4\n- sesiones: 1\n- ventanas de 5 h: 3 (domingo anterior 1, lunes 1, martes 0, miércoles 1, jueves 0, viernes 0, sábado 0, domingo 0)\n- primera marca: 2026-11-29T22:00:16+01:00 · última: 2026-12-02T19:04:29+01:00\n- días sin actividad: martes, jueves, viernes, sábado, domingo\n- cuota semanal agotada: no; \n- límite de 5 h alcanzado: no\n- PRs fusionadas: 1 · +352 / -5 líneas"
+}
