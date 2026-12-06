@@ -1,0 +1,660 @@
+{
+  "schema": "recap-week/1",
+  "generated_at": {
+    "utc": "2026-12-06T16:59:03Z",
+    "madrid": "2026-12-06T17:59:03+01:00"
+  },
+  "week": {
+    "monday": "2026-11-30",
+    "yyyymmdd": "20261130",
+    "timezone": "Europe/Madrid",
+    "start": {
+      "utc": "2026-11-29T23:00:00Z",
+      "madrid": "2026-11-30T00:00:00+01:00"
+    },
+    "end_exclusive": {
+      "utc": "2026-12-06T23:00:00Z",
+      "madrid": "2026-12-07T00:00:00+01:00"
+    },
+    "covered_until": {
+      "utc": "2026-12-06T16:59:03Z",
+      "madrid": "2026-12-06T17:59:03+01:00"
+    },
+    "complete": false,
+    "start_effective": {
+      "utc": "2026-11-29T23:00:00Z",
+      "madrid": "2026-11-30T00:00:00+01:00"
+    },
+    "start_note": "Semana natural, domingo aún en curso. Cobertura de conversaciones no exhaustiva. No se incorpora la tarde del domingo anterior."
+  },
+  "sources": {
+    "threads": "Hilos de ChatGPT y llamada de Dot relacionados con Skynet; selección temática, no inventario completo del proyecto.",
+    "session_events": "Sin telemetría individual de tokens, coste ni cuotas.",
+    "session_meta": "Identificadores y fechas de los fragmentos visibles; sin metadatos completos de sesiones.",
+    "github": "GitHub: ocho PRs fusionadas de guilu/skynet, tres issues cerradas entre ambos repositorios, snapshot de abiertas y resultado de Actions.",
+    "reference_schema": "recap-week-1.schema.json y semana-2026-11-23-chatgpt.json",
+    "links": [
+      "https://chatgpt.com/c/6b0d9441-4bc0-83ed-a2d6-5a3ac52cedbd",
+      "https://chatgpt.com/c/6b0ddca5-d620-83ed-9d41-cbad06fbf8e1",
+      "https://chatgpt.com/c/6b101b24-c854-83eb-ad4e-72e6c9f6cc7a",
+      "https://chatgpt.com/c/6b119589-e8ac-83ea-a6a0-f76eceb986bb",
+      "https://chatgpt.com/dots?id=b188ba38f5ab187e2b873720666580a5c9334da21e4bf77825e8831df9aa244c~6b107708f62c8197912b426e3fd30321&message_id=Sentinel_1e8ff6c9792c81918dabc3fb7f21b694",
+      "https://github.com/guilu/skynet/actions/runs/47500934362",
+      "https://github.com/guilu/skynet/pull/366"
+    ]
+  },
+  "projects": [
+    {
+      "key": "skynet",
+      "repo": "guilu/skynet",
+      "surface": "ChatGPT y Dot; GitHub como fuente independiente",
+      "prompts": [
+        {
+          "at": "2026-11-30T15:20:59Z",
+          "session_id": "6b0d9441-4bc0-83ed-a2d6-5a3ac52cedbd",
+          "thread": "Puente Hermes: cierre de la vía anterior y prueba #13",
+          "message_id": "b124facc-1186-4744-b02e-92bb90ed9ec3",
+          "text": "Has probado ya si puedes comunicarte con Hermes a través de github?",
+          "text_kind": "literal",
+          "timestamp_precision": "second",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-30",
+          "url": "https://chatgpt.com/c/6b0d9441-4bc0-83ed-a2d6-5a3ac52cedbd?messageId=b124facc-1186-4744-b02e-92bb90ed9ec3"
+        },
+        {
+          "at": "2026-11-30T15:21:58Z",
+          "session_id": "6b0d9441-4bc0-83ed-a2d6-5a3ac52cedbd",
+          "thread": "Puente Hermes: cierre de la vía anterior y prueba #13",
+          "message_id": "3e27a7e8-c965-4ab3-8d6b-58c31d909cff",
+          "text": "La issue 12 vamos a cerrarla pues no vamos a ir por ese camino… estamos haciendo lo de la issue 13",
+          "text_kind": "literal",
+          "timestamp_precision": "second",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-30",
+          "url": "https://chatgpt.com/c/6b0d9441-4bc0-83ed-a2d6-5a3ac52cedbd?messageId=3e27a7e8-c965-4ab3-8d6b-58c31d909cff"
+        },
+        {
+          "at": "2026-11-30T15:22:43Z",
+          "session_id": "6b0d9441-4bc0-83ed-a2d6-5a3ac52cedbd",
+          "thread": "Puente Hermes: cierre de la vía anterior y prueba #13",
+          "message_id": "865fb27f-e991-46b2-a789-3037962b0eea",
+          "text": "Como podemos lanzar la prueba de la 13",
+          "text_kind": "literal",
+          "timestamp_precision": "second",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-30",
+          "url": "https://chatgpt.com/c/6b0d9441-4bc0-83ed-a2d6-5a3ac52cedbd?messageId=865fb27f-e991-46b2-a789-3037962b0eea"
+        },
+        {
+          "at": "2026-11-30T15:23:59Z",
+          "session_id": "6b0d9441-4bc0-83ed-a2d6-5a3ac52cedbd",
+          "thread": "Puente Hermes: cierre de la vía anterior y prueba #13",
+          "message_id": "607b46c3-0142-4aeb-ab65-c7d6ece4e3a7",
+          "text": "Dime que tengo que decirle a Hermes que implemente",
+          "text_kind": "literal",
+          "timestamp_precision": "second",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-30",
+          "url": "https://chatgpt.com/c/6b0d9441-4bc0-83ed-a2d6-5a3ac52cedbd?messageId=607b46c3-0142-4aeb-ab65-c7d6ece4e3a7"
+        },
+        {
+          "at": "2026-11-30T21:10:02Z",
+          "session_id": "6b0ddca5-d620-83ed-9d41-cbad06fbf8e1",
+          "thread": "Puente Hermes: prueba #16 y gateway real",
+          "message_id": "1477fcf9-6260-4c18-a36e-e06621cd018f",
+          "text": "Vale que tenemos que hacer ahora para que yo te diga a ti lo que tienes que pedirle a Hermes y el tras procesarlo conteste en la issue",
+          "text_kind": "literal",
+          "timestamp_precision": "second",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-30",
+          "url": "https://chatgpt.com/c/6b0ddca5-d620-83ed-9d41-cbad06fbf8e1?messageId=1477fcf9-6260-4c18-a36e-e06621cd018f"
+        },
+        {
+          "at": "2026-11-30T21:17:54Z",
+          "session_id": "6b0ddca5-d620-83ed-9d41-cbad06fbf8e1",
+          "thread": "Puente Hermes: prueba #16 y gateway real",
+          "message_id": "00a2f35c-a658-4bde-a031-76f1c734df1c",
+          "text": "Me dice La extracción y los filtros de la #16 ya están preparados y probados localmente. Falta conectar y verificar el ejecutor real de Hermes sin herramientas; todavía no he activado la issue.",
+          "text_kind": "literal",
+          "timestamp_precision": "second",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-30",
+          "url": "https://chatgpt.com/c/6b0ddca5-d620-83ed-9d41-cbad06fbf8e1?messageId=00a2f35c-a658-4bde-a031-76f1c734df1c"
+        },
+        {
+          "at": "2026-11-30T21:33:00Z",
+          "session_id": "6b0ddca5-d620-83ed-9d41-cbad06fbf8e1",
+          "thread": "Puente Hermes: prueba #16 y gateway real",
+          "message_id": "71493dc4-294e-44e8-81cb-411fd5460c7c",
+          "text": "Me dice El bloqueo está en el ejecutor real de Hermes. Aunque se seleccionen cero herramientas, el runtime instalado carga plugins y contexto adicional; no he podido verificar todavía el aislamiento de solo lectura que pediste. El puente falla de forma cerrada para no ejecutar la petición con permisos no comprobados.\n\nLa llamada directa al proveedor sí respondió a una pregunta de prueba, pero eso no equivale a pasar por Hermes, así que no la he conectado como sustituto. La ruta de la #16 y sus filtros están probados localmente; falta un transporte seguro al ejecutor real y una prueba completa antes de activar la etiqueta.",
+          "text_kind": "literal",
+          "timestamp_precision": "second",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-30",
+          "url": "https://chatgpt.com/c/6b0ddca5-d620-83ed-9d41-cbad06fbf8e1?messageId=71493dc4-294e-44e8-81cb-411fd5460c7c"
+        },
+        {
+          "at": "2026-11-30T21:50:40Z",
+          "session_id": "6b0ddca5-d620-83ed-9d41-cbad06fbf8e1",
+          "thread": "Puente Hermes: prueba #16 y gateway real",
+          "message_id": "233a1f60-8b17-4d87-b23a-f341a9d5acfe",
+          "text": "Ya me dice Ya he comprobado un turno real a través del gateway de Hermes: recibió «Responde solo al revés: SOL» y devolvió «LOS». Falta conectar y verificar ese recorrido desde el puente de GitHub; la #16 sigue sin etiqueta.",
+          "text_kind": "literal",
+          "timestamp_precision": "second",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-30",
+          "url": "https://chatgpt.com/c/6b0ddca5-d620-83ed-9d41-cbad06fbf8e1?messageId=233a1f60-8b17-4d87-b23a-f341a9d5acfe"
+        },
+        {
+          "at": "2026-11-30T21:53:09Z",
+          "session_id": "6b0ddca5-d620-83ed-9d41-cbad06fbf8e1",
+          "thread": "Puente Hermes: prueba #16 y gateway real",
+          "message_id": "acaf5f9e-3fe0-4b94-b3b8-37dd33b70fbb",
+          "text": "Al final le he dicho que este repo es privado y solo puedo escribir yo, así que es como si escribiera en Telegram, por lo que simplemente recibe la instrucción y la pasa al modelo que contesta en la issue, vamos a probar nosotros desde aquí",
+          "text_kind": "literal",
+          "timestamp_precision": "second",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-30",
+          "url": "https://chatgpt.com/c/6b0ddca5-d620-83ed-9d41-cbad06fbf8e1?messageId=acaf5f9e-3fe0-4b94-b3b8-37dd33b70fbb"
+        },
+        {
+          "at": "2026-11-30T21:55:16Z",
+          "session_id": "6b0ddca5-d620-83ed-9d41-cbad06fbf8e1",
+          "thread": "Puente Hermes: prueba #16 y gateway real",
+          "message_id": "860783e1-baed-49f5-9fae-1e607ddf1123",
+          "text": "La conexión con el gateway real ya responde a preguntas variables. Estoy terminando la conexión persistente con el puente y comprobando que una aprobación pendiente no se acepte automáticamente ni se pierda. La #16 aún no está lista para etiquetar.",
+          "text_kind": "literal",
+          "timestamp_precision": "second",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-11-30",
+          "url": "https://chatgpt.com/c/6b0ddca5-d620-83ed-9d41-cbad06fbf8e1?messageId=860783e1-baed-49f5-9fae-1e607ddf1123"
+        },
+        {
+          "at": "2026-12-02T13:29:20Z",
+          "session_id": "6b101b24-c854-83eb-ad4e-72e6c9f6cc7a",
+          "thread": "Puente Hermes: aprobaciones y prueba #17",
+          "message_id": "3c030647-02c3-45ab-a280-8f467c7bd8fa",
+          "text": "Okay, pues dame, dame prompt, dame prompt para Hermes",
+          "text_kind": "transcripcion",
+          "timestamp_precision": "second",
+          "source_quality": "voice_transcript",
+          "date_madrid": "2026-12-02",
+          "url": "https://chatgpt.com/c/6b101b24-c854-83eb-ad4e-72e6c9f6cc7a?messageId=3c030647-02c3-45ab-a280-8f467c7bd8fa"
+        },
+        {
+          "at": "2026-12-02T15:28:15Z",
+          "session_id": "6b101b24-c854-83eb-ad4e-72e6c9f6cc7a",
+          "thread": "Puente Hermes: aprobaciones y prueba #17",
+          "message_id": "c9474f1d-6477-48e9-b38f-6987906310e1",
+          "text": "Me ha dicho todo esto: No he desplegado la ruta general ni reprocesado la #17, porque todavía no se cumple tu condición sobre las aprobaciones.\n\nLo que sí está probado:\n\n- La ruta de desarrollo valida firma, repositorio, autor y etiquetador, y usa el número de la issue.\n- La reentrega de la #17 y la deduplicación pasan con GitHub simulado.\n- La prueba seleccionada del gateway de Hermes pasó en una copia temporal: 255 tests, con el guard activo para el directorio real.\n\nEl bloqueo es el relay de aprobación: aún no conecta de forma durable una petición del gateway con una decisión autenticada en Telegram y su reanudación. Los componentes aislados pasan pruebas, pero eso no demuestra el flujo completo. Activar ahora la ruta incumpliría lo que pediste.\n\nLa #17 sigue sin comentario y su evento no se ha vuelto a entregar. El bridge existente continúa activo con las rutas anteriores.",
+          "text_kind": "literal",
+          "timestamp_precision": "second",
+          "source_quality": "conversation_retrieval",
+          "date_madrid": "2026-12-02",
+          "url": "https://chatgpt.com/c/6b101b24-c854-83eb-ad4e-72e6c9f6cc7a?messageId=c9474f1d-6477-48e9-b38f-6987906310e1"
+        },
+        {
+          "at": "2026-12-03T16:19:48Z",
+          "session_id": "6b119589-e8ac-83ea-a6a0-f76eceb986bb",
+          "thread": "Puente Hermes: escucha permanente y prueba #18",
+          "message_id": "4f61f12d-9297-4fee-bf6a-aa39fd5d4333",
+          "text": "Pero no quiero que active la issue dieciocho. Quiero que el puente o el bridge o lo que sea esté siempre escuchando todas las issues que reciban la etiqueta esa de Hermes run",
+          "text_kind": "transcripcion",
+          "timestamp_precision": "second",
+          "source_quality": "voice_transcript",
+          "date_madrid": "2026-12-03",
+          "url": "https://chatgpt.com/c/6b119589-e8ac-83ea-a6a0-f76eceb986bb?messageId=4f61f12d-9297-4fee-bf6a-aa39fd5d4333"
+        },
+        {
+          "at": "2026-12-03T16:20:27Z",
+          "session_id": "6b119589-e8ac-83ea-a6a0-f76eceb986bb",
+          "thread": "Puente Hermes: escucha permanente y prueba #18",
+          "message_id": "d26499fc-688a-40e6-be4a-83f35e4837ed",
+          "text": "Vale, ¿cómo le digo a Skynet que habilite el bridge general, ese o el puente general, o , o que esté escuchando a todas las Skynet commands issues",
+          "text_kind": "transcripcion",
+          "timestamp_precision": "second",
+          "source_quality": "voice_transcript",
+          "date_madrid": "2026-12-03",
+          "url": "https://chatgpt.com/c/6b119589-e8ac-83ea-a6a0-f76eceb986bb?messageId=d26499fc-688a-40e6-be4a-83f35e4837ed"
+        },
+        {
+          "at": "2026-12-03T16:20:39Z",
+          "session_id": "6b119589-e8ac-83ea-a6a0-f76eceb986bb",
+          "thread": "Puente Hermes: escucha permanente y prueba #18",
+          "message_id": "8c86cc87-bb52-4525-8ebe-ab7641e4f26e",
+          "text": "que empiece e- Hermes run",
+          "text_kind": "transcripcion",
+          "timestamp_precision": "second",
+          "source_quality": "voice_transcript",
+          "date_madrid": "2026-12-03",
+          "url": "https://chatgpt.com/c/6b119589-e8ac-83ea-a6a0-f76eceb986bb?messageId=8c86cc87-bb52-4525-8ebe-ab7641e4f26e"
+        },
+        {
+          "at": null,
+          "session_id": "dot-voice-2026-12-05",
+          "thread": "Skyny: qué añadir y estado de GitHub",
+          "message_id": "Sentinel_1e8ff6c9792c81918dabc3fb7f21b694",
+          "text": "Ahora mismo, ¿cuántas PRs hay abiertas de, de Skynet",
+          "text_kind": "transcripcion",
+          "timestamp_precision": "day",
+          "source_quality": "dot_voice_transcript",
+          "date_madrid": "2026-12-05",
+          "url": "https://chatgpt.com/dots?id=b188ba38f5ab187e2b873720666580a5c9334da21e4bf77825e8831df9aa244c~6b107708f62c8197912b426e3fd30321&message_id=Sentinel_1e8ff6c9792c81918dabc3fb7f21b694"
+        },
+        {
+          "at": null,
+          "session_id": "dot-voice-2026-12-05",
+          "thread": "Skyny: qué añadir y estado de GitHub",
+          "message_id": "Sentinel_1e8ff6c9792c81918dabc3fb7f21b694",
+          "text": "Vale. Pues creo que lo que estábamos mirando cuál, cuáles son las funcionalidades que podíamos añadirle porque ya tenemos todo un montón de estados, un montón de microexpresiones y ya no sé qué más ponerle. Puedes mirar a ver qué más le puedo, qué más le podemos poner a Sk",
+          "text_kind": "transcripcion",
+          "timestamp_precision": "day",
+          "source_quality": "dot_voice_transcript",
+          "date_madrid": "2026-12-05",
+          "url": "https://chatgpt.com/dots?id=b188ba38f5ab187e2b873720666580a5c9334da21e4bf77825e8831df9aa244c~6b107708f62c8197912b426e3fd30321&message_id=Sentinel_1e8ff6c9792c81918dabc3fb7f21b694"
+        },
+        {
+          "at": null,
+          "session_id": "dot-voice-2026-12-05",
+          "thread": "Skyny: qué añadir y estado de GitHub",
+          "message_id": "Sentinel_1e8ff6c9792c81918dabc3fb7f21b694",
+          "text": "ynet, a Skyny, en realidad",
+          "text_kind": "transcripcion",
+          "timestamp_precision": "day",
+          "source_quality": "dot_voice_transcript",
+          "date_madrid": "2026-12-05",
+          "url": "https://chatgpt.com/dots?id=b188ba38f5ab187e2b873720666580a5c9334da21e4bf77825e8831df9aa244c~6b107708f62c8197912b426e3fd30321&message_id=Sentinel_1e8ff6c9792c81918dabc3fb7f21b694"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "6b0d9441-4bc0-83ed-a2d6-5a3ac52cedbd",
+      "kind": "hilo",
+      "title": "Puente Hermes: cierre de la vía anterior y prueba #13",
+      "thread": "https://chatgpt.com/c/6b0d9441-4bc0-83ed-a2d6-5a3ac52cedbd",
+      "model": null,
+      "created_at": null,
+      "last_activity": "2026-11-30T15:23:59Z",
+      "status": "desconocido",
+      "prompts": 4,
+      "first_prompt": "2026-11-30T15:20:59Z",
+      "last_prompt": "2026-11-30T15:23:59Z",
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "Recuento de prompts recuperados y seleccionados; no exhaustivo.",
+        "Se cerró la #12 como descartada; se mantuvo la #13 como prueba de ida y vuelta. https://github.com/guilu/skynet-commands/issues/12"
+      ]
+    },
+    {
+      "session_id": "6b0ddca5-d620-83ed-9d41-cbad06fbf8e1",
+      "kind": "hilo",
+      "title": "Puente Hermes: prueba #16 y gateway real",
+      "thread": "https://chatgpt.com/c/6b0ddca5-d620-83ed-9d41-cbad06fbf8e1",
+      "model": null,
+      "created_at": null,
+      "last_activity": "2026-11-30T21:55:16Z",
+      "status": "desconocido",
+      "prompts": 6,
+      "first_prompt": "2026-11-30T21:10:02Z",
+      "last_prompt": "2026-11-30T21:55:16Z",
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "Recuento de prompts recuperados y seleccionados; no exhaustivo.",
+        "Hermes reportó SOL → LOS en una llamada directa al gateway. No acredita el recorrido por GitHub. La #16 quedó etiquetada y sin respuesta. https://github.com/guilu/skynet-commands/issues/16"
+      ]
+    },
+    {
+      "session_id": "6b101b24-c854-83eb-ad4e-72e6c9f6cc7a",
+      "kind": "hilo",
+      "title": "Puente Hermes: aprobaciones y prueba #17",
+      "thread": "https://chatgpt.com/c/6b101b24-c854-83eb-ad4e-72e6c9f6cc7a",
+      "model": null,
+      "created_at": null,
+      "last_activity": "2026-12-02T15:28:15Z",
+      "status": "desconocido",
+      "prompts": 2,
+      "first_prompt": "2026-12-02T13:29:20Z",
+      "last_prompt": "2026-12-02T15:28:15Z",
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "Recuento de prompts recuperados y seleccionados; no exhaustivo.",
+        "Según Hermes, pasaron validación de entrada, deduplicación y 255 pruebas seleccionadas del gateway en una copia temporal; no se acreditó el relay durable de Telegram ni se reprocesó la #17. https://github.com/guilu/skynet-commands/issues/17"
+      ]
+    },
+    {
+      "session_id": "6b119589-e8ac-83ea-a6a0-f76eceb986bb",
+      "kind": "hilo",
+      "title": "Puente Hermes: escucha permanente y prueba #18",
+      "thread": "https://chatgpt.com/c/6b119589-e8ac-83ea-a6a0-f76eceb986bb",
+      "model": null,
+      "created_at": null,
+      "last_activity": "2026-12-03T16:20:39Z",
+      "status": "desconocido",
+      "prompts": 3,
+      "first_prompt": "2026-12-03T16:19:48Z",
+      "last_prompt": "2026-12-03T16:20:39Z",
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "Recuento de prompts recuperados y seleccionados; no exhaustivo.",
+        "La #18 comprueba el canal con un único LOS; no activa el modo permanente. Sigue sin etiqueta ni comentarios. La etiqueta descrita oralmente y la del texto preparado difieren. https://github.com/guilu/skynet-commands/issues/18"
+      ]
+    },
+    {
+      "session_id": "dot-voice-2026-12-05",
+      "kind": "hilo",
+      "title": "Skyny: qué añadir y estado de GitHub",
+      "thread": "https://chatgpt.com/dots?id=b188ba38f5ab187e2b873720666580a5c9334da21e4bf77825e8831df9aa244c~6b107708f62c8197912b426e3fd30321&message_id=Sentinel_1e8ff6c9792c81918dabc3fb7f21b694",
+      "model": null,
+      "created_at": null,
+      "last_activity": "2026-12-05T10:19:21Z",
+      "status": "desconocido",
+      "prompts": 3,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "Recuento de prompts recuperados y seleccionados; no exhaustivo.",
+        "A esa hora no había PRs ni issues abiertas; la foto de GitHub cambió después. Diego no pidió seguir investigando E2E.",
+        "Ideas, no decisiones: «¿Qué me necesita?» y resumen de novedades relevantes entre proyectos. El chat recién fusionado ya aporta parte de los datos."
+      ]
+    }
+  ],
+  "prs": {
+    "merged": [
+      {
+        "number": 356,
+        "title": "UI: Modo paseo del Skyny flotante (enseña sus estados cuando no hay nada que hacer)",
+        "url": "https://github.com/guilu/skynet/pull/356",
+        "squash_sha": "61e0e341a2bf64d584ef71ff32ae91b187dfb5f9",
+        "merged_at": "2026-11-30T06:45:25Z",
+        "files_changed": 8,
+        "additions": 275,
+        "deletions": 3,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "Skyny",
+        "session_id": null,
+        "repo": "guilu/skynet",
+        "notes": "Modo paseo al estar inactivo; luego retirado en #361."
+      },
+      {
+        "number": 357,
+        "title": "UI: 3 nuevos estados de Skyny 3D con accesorios propios (web-search, building y encrypting)",
+        "url": "https://github.com/guilu/skynet/pull/357",
+        "squash_sha": "f0ce3cffddc39f231d53371a092a6e0155e64e49",
+        "merged_at": "2026-11-30T06:45:32Z",
+        "files_changed": 9,
+        "additions": 352,
+        "deletions": 5,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "Skyny",
+        "session_id": null,
+        "repo": "guilu/skynet",
+        "notes": "Nuevos estados 3D para búsqueda web, construcción y cifrado."
+      },
+      {
+        "number": 359,
+        "title": "UI: Reacciones de Skyny 3D en la web y estados ricos en En curso",
+        "url": "https://github.com/guilu/skynet/pull/359",
+        "squash_sha": "50fa198336cf08afa537cc0778a189cbc4350b8b",
+        "merged_at": "2026-12-01T21:41:25Z",
+        "files_changed": 12,
+        "additions": 157,
+        "deletions": 24,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "Skyny",
+        "session_id": null,
+        "repo": "guilu/skynet",
+        "notes": "Reacciones 3D y estados más ricos para ejecuciones en curso; reemplaza la PR #358."
+      },
+      {
+        "number": 360,
+        "title": "UI: «Pensando» más vivo: burbujas que suben, bombilla de idea y mirada que repasa",
+        "url": "https://github.com/guilu/skynet/pull/360",
+        "squash_sha": "614a0bee6fda4448db9b78a047d96cec15b617dd",
+        "merged_at": "2026-12-02T19:55:23Z",
+        "files_changed": 4,
+        "additions": 130,
+        "deletions": 21,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "Skyny",
+        "session_id": null,
+        "repo": "guilu/skynet",
+        "notes": "Pensando con burbujas ascendentes, bombilla y mirada de repaso."
+      },
+      {
+        "number": 361,
+        "title": "UI: Skyny sigue los workflows (tubo 3D y avisos en su pantalla), color en reposo y sin modo paseo",
+        "url": "https://github.com/guilu/skynet/pull/361",
+        "squash_sha": "d10380f3842ce44c02a5425a52f9bf1af298dd89",
+        "merged_at": "2026-12-04T12:43:55Z",
+        "files_changed": 19,
+        "additions": 817,
+        "deletions": 299,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "Skyny",
+        "session_id": null,
+        "repo": "guilu/skynet",
+        "notes": "Sigue el workflow y avisa desde el flotante; añadió un tubo 3D, retiró el modo paseo y permitió elegir el color en reposo."
+      },
+      {
+        "number": 362,
+        "title": "UI: Skyny: aprobar, mini Skyny, campana, coste, resumen del día, atajos, logros, reacciones, humor, comandos y progreso en el visor",
+        "url": "https://github.com/guilu/skynet/pull/362",
+        "squash_sha": "03620b1a7c7ec837927d44a816d47ecd23e1887f",
+        "merged_at": "2026-12-05T08:47:55Z",
+        "files_changed": 57,
+        "additions": 2987,
+        "deletions": 608,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "Skyny",
+        "session_id": null,
+        "repo": "guilu/skynet",
+        "notes": "Aprobaciones, mini Skyny, avisos, costes, atajos y comandos; sustituyó el tubo por progreso en el visor."
+      },
+      {
+        "number": 365,
+        "title": "CV-A - Cortina en dos columnas",
+        "url": "https://github.com/guilu/skynet/pull/365",
+        "squash_sha": "994eb036fa792551f3926699ec194ce0c0691325",
+        "merged_at": "2026-12-05T15:39:27Z",
+        "files_changed": 16,
+        "additions": 1933,
+        "deletions": 256,
+        "milestone": "CV-A - Cortina en dos columnas",
+        "closes_issues": [
+          363
+        ],
+        "phase": "Cortina v2",
+        "session_id": null,
+        "repo": "guilu/skynet",
+        "notes": "Chat de escritorio en dos columnas."
+      },
+      {
+        "number": 366,
+        "title": "CV-B - Respuestas con estructura",
+        "url": "https://github.com/guilu/skynet/pull/366",
+        "squash_sha": "5e2aa2bd1ddc70e74a1f9d8c54fdaf359afc3f28",
+        "merged_at": "2026-12-05T23:27:24Z",
+        "files_changed": 14,
+        "additions": 785,
+        "deletions": 30,
+        "milestone": "CV-B - Respuestas con estructura",
+        "closes_issues": [
+          364
+        ],
+        "phase": "Cortina v2",
+        "session_id": null,
+        "repo": "guilu/skynet",
+        "notes": "Respuestas estructuradas y tarjetas de ejecución con datos de API; aceptación real pendiente."
+      }
+    ],
+    "note": "Fusiones verificadas en GitHub. Las líneas son la suma de estadísticas por PR, no el diff neto. Sin atribución a sesiones de ChatGPT.",
+    "open": [
+      {
+        "number": 371,
+        "title": "CV-C - Modelo y proveedor por conversación",
+        "url": "https://github.com/guilu/skynet/pull/371",
+        "kind": "pull_request"
+      }
+    ]
+  },
+  "issues_closed": [
+    {
+      "number": 364,
+      "title": "CV-B - Respuestas con estructura",
+      "repo": "guilu/skynet",
+      "closed_at": "2026-12-05T23:27:25Z",
+      "url": "https://github.com/guilu/skynet/issues/364"
+    },
+    {
+      "number": 363,
+      "title": "CV-A - Cortina en dos columnas",
+      "repo": "guilu/skynet",
+      "closed_at": "2026-12-05T15:39:29Z",
+      "url": "https://github.com/guilu/skynet/issues/363"
+    },
+    {
+      "number": 12,
+      "title": "Añadir diagnóstico del MVP-2011 mediante Hermes de Omarchy",
+      "repo": "guilu/skynet-commands",
+      "closed_at": "2026-11-30T15:22:07Z",
+      "url": "https://github.com/guilu/skynet-commands/issues/12"
+    }
+  ],
+  "milestones_closed": [],
+  "dead_ends": [
+    {
+      "at": "2026-12-02T15:28:15Z",
+      "session_id": "6b101b24-c854-83eb-ad4e-72e6c9f6cc7a",
+      "pr": null,
+      "what": "Prueba #17 sin respuesta",
+      "detail": "Se reportó que la ruta heredada no aceptaba el disparador general y que el relay durable aún no estaba verificado.",
+      "outcome": "No hay comentario en GitHub; la prueba de aceptación posterior es #18.",
+      "url": "https://github.com/guilu/skynet-commands/issues/17"
+    },
+    {
+      "at": "2026-12-05T08:47:58Z",
+      "session_id": "dot-voice-2026-12-05",
+      "pr": 362,
+      "what": "E2E completo en main en rojo",
+      "detail": "Dos lentas reincidentes (spec y aprobación) y una rápida en Cascada antes del reinicio.",
+      "outcome": "Investigación no solicitada; no confundir con caída de Skynet.",
+      "url": "https://github.com/guilu/skynet/actions/runs/47500934362"
+    }
+  ],
+  "decisions": [
+    {
+      "at": "2026-11-30T15:21:58Z",
+      "what": "Cerrar la issue #12 y mantener el camino de la #13.",
+      "by": "Diego",
+      "thread": "Puente Hermes: cierre de la vía anterior y prueba #13"
+    },
+    {
+      "at": "2026-12-03T16:19:48Z",
+      "what": "Escucha permanente de issues etiquetadas; #18 es solo una prueba de aceptación. Verificar la etiqueta efectiva antes de lanzar.",
+      "by": "Diego",
+      "thread": "Puente Hermes: escucha permanente y prueba #18"
+    },
+    {
+      "at": null,
+      "what": "No continuar por ahora con el diagnóstico de los E2E. Las PRs de interfaz solo ejecutan los rápidos por diseño.",
+      "by": "Diego",
+      "thread": "Llamada de Dot, 5 de diciembre"
+    }
+  ],
+  "summary": {
+    "prompts": 18,
+    "sessions": 5,
+    "reconstructed_topics": 0,
+    "recovered_prompt_texts": 18,
+    "note": "Conteos correspondientes a los fragmentos recuperados. No son un inventario exhaustivo de ChatGPT.",
+    "windows_5h": null,
+    "prs_merged": 8,
+    "additions": 7436,
+    "deletions": 1246,
+    "weekly_quota": null,
+    "issues_open": [
+      {
+        "number": 370,
+        "title": "CV-F - Antigravity en el chat con Skyny",
+        "url": "https://github.com/guilu/skynet/issues/370",
+        "kind": "issue"
+      },
+      {
+        "number": 369,
+        "title": "CV-E - Codex en el chat con Skyny",
+        "url": "https://github.com/guilu/skynet/issues/369",
+        "kind": "issue"
+      },
+      {
+        "number": 368,
+        "title": "CV-D - Selector de modelo y proveedor en la cortina",
+        "url": "https://github.com/guilu/skynet/issues/368",
+        "kind": "issue"
+      },
+      {
+        "number": 367,
+        "title": "CV-C - Modelo y proveedor por conversación (API)",
+        "url": "https://github.com/guilu/skynet/issues/367",
+        "kind": "issue"
+      }
+    ],
+    "ideas": [
+      "«¿Qué me necesita?» con enlaces al punto accionable.",
+      "«¿Qué cambió mientras no estaba?» entre proyectos."
+    ]
+  },
+  "windows_5h": [],
+  "unavailable": [
+    {
+      "item": "Tokens, coste, cuota semanal y ventanas de 5 h",
+      "why": "No se dispone de telemetría de las sesiones ChatGPT/Dot incluidas."
+    },
+    {
+      "item": "Inventario exhaustivo y pertenencia formal al proyecto",
+      "why": "El buscador y el historial recuperan fragmentos, no garantizan cubrir todos los hilos o mensajes."
+    },
+    {
+      "item": "Milestones cerrados",
+      "why": "No se pudo verificar el inventario; la lista vacía no implica cero."
+    },
+    {
+      "item": "Estado de despliegue de Hermes y respuesta real de Skyny",
+      "why": "No hay verificación operativa; #18 no fue activada y la aceptación de Cortina v2 usó un proveedor simulado."
+    }
+  ],
+  "digest_markdown": "# Recap de ChatGPT · Skynet\n\n**Del 30 de noviembre al 6 de diciembre de 2026.** Corte: 17:59 de Madrid del domingo; semana todavía abierta.\n\n## Qué avanzó\n- **Skyny:** ocho PRs fusionadas en Skynet. #356, #357, #359 y #360 ampliaron estados y animaciones. #361 añadió seguimiento de workflows y retiró el modo paseo. #362 llevó las aprobaciones al flotante y sustituyó el tubo 3D por progreso en el visor.\n- **Cortina v2:** #365 reorganizó el chat de escritorio; #366 introdujo respuestas estructuradas y fichas que enlazan a las ejecuciones. Siguen abiertos #371 y las issues #367–#370 para API, selector, Codex y la posible integración de Antigravity.\n- **Hermes:** el gateway devolvió `LOS` en la prueba directa según Hermes, pero eso no valida GitHub → Hermes → GitHub. La #17 sigue sin respuesta. La #18 queda como prueba de la escucha permanente, sin etiquetar; verificar antes el disparador realmente desplegado.\n\n## Lo que quedó por comprobar\n- En la fusión de #362, CI pasó y el E2E completo de main falló en dos grupos lentos y uno rápido. Los fixtures de propuesta y la aserción de comprobaciones son una pista, no un diagnóstico confirmado; Diego no pidió continuar la investigación. [Ejecución](https://github.com/guilu/skynet/actions/runs/47500934362).\n- La aceptación de #366 no ejercitó una respuesta real ni la ficha resultante con fake-Claude. La idea de probar «¿Qué ejecuciones necesitan que intervenga y por qué?» usa las capacidades existentes antes de crear otro flujo; quedó como propuesta.\n\n## Cobertura\nConversaciones recuperadas de ChatGPT y Dot; GitHub contrastado como fuente independiente. Sin atribuir las fusiones a ChatGPT ni inventar métricas de uso."
+}

@@ -1,0 +1,1739 @@
+{
+  "schema": "recap-week/1",
+  "generated_at": {
+    "utc": "2026-12-06T17:04:15Z",
+    "madrid": "2026-12-06T18:04:15+01:00"
+  },
+  "week": {
+    "monday": "2026-11-30",
+    "yyyymmdd": "20261130",
+    "timezone": "Europe/Madrid",
+    "start": {
+      "utc": "2026-11-29T23:00:00Z",
+      "madrid": "2026-11-30T00:00:00+01:00"
+    },
+    "end_exclusive": {
+      "utc": "2026-12-06T23:00:00Z",
+      "madrid": "2026-12-07T00:00:00+01:00"
+    },
+    "covered_until": {
+      "utc": "2026-12-06T17:04:15Z",
+      "madrid": "2026-12-06T18:04:15+01:00"
+    },
+    "complete": false,
+    "start_effective": {
+      "utc": "2026-11-29T12:01:13Z",
+      "madrid": "2026-11-29T13:01:13+01:00"
+    },
+    "start_note": "el periodo empieza antes del lunes para recoger lo que quedó fuera del informe anterior"
+  },
+  "sources": {
+    "threads": "hilos y chat del proyecto (mensajes de Diego con su hora)",
+    "session_events": "rate_limit_event y result de cada sesión (list_events)",
+    "session_meta": "get_session (uso acumulado, modelo, fechas)",
+    "github": "gh api REST (pulls, issues, milestones); git log/diff de main para líneas (squash)"
+  },
+  "projects": [
+    {
+      "key": "skynet",
+      "repo": "guilu/skynet",
+      "surface": "Claude (proyecto «Skynet», sesiones en la nube)",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-11-29T20:58:26Z",
+            "madrid": "2026-11-29T21:58:26+01:00"
+          },
+          "session_id": null,
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y69m5h62canWY3yN3A2NRJTd",
+          "text": "hay 2 PRs abiertas las 356 y 357, mira como tengo que fusionarlas (en que orden) para que se integre todo en main"
+        },
+        {
+          "at": {
+            "utc": "2026-11-30T06:44:53Z",
+            "madrid": "2026-11-30T07:44:53+01:00"
+          },
+          "session_id": null,
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y69RWS1MvNVXw9GdrCrt2yF2",
+          "text": "si"
+        },
+        {
+          "at": {
+            "utc": "2026-11-30T06:55:23Z",
+            "madrid": "2026-11-30T07:55:23+01:00"
+          },
+          "session_id": null,
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6QfsmZYsDaisriBLfiYxmPz",
+          "text": "ahora revisa la 358 a ver si se puede fusionar"
+        },
+        {
+          "at": {
+            "utc": "2026-11-30T06:58:30Z",
+            "madrid": "2026-11-30T07:58:30+01:00"
+          },
+          "session_id": null,
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6Jg9ZWDK55mLmeE6PS9MC1n",
+          "text": "dame el prompt para antigravity"
+        },
+        {
+          "at": {
+            "utc": "2026-12-01T21:40:16Z",
+            "madrid": "2026-12-01T22:40:16+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y63nqmpSkF6sP9VGkqze8d1A",
+          "text": "Cómo van las PRs"
+        },
+        {
+          "at": {
+            "utc": "2026-12-01T21:41:16Z",
+            "madrid": "2026-12-01T22:41:16+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6FyKSZYw5Wr9VJKxyQKZTZs",
+          "text": "Si"
+        },
+        {
+          "at": {
+            "utc": "2026-12-01T21:43:18Z",
+            "madrid": "2026-12-01T22:43:18+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6J1K16t1w4uLbto53DkDQPg",
+          "text": "Puedes lanzar npm run dev en la carpeta web y así ver el estudio html?"
+        },
+        {
+          "at": {
+            "utc": "2026-12-01T21:45:37Z",
+            "madrid": "2026-12-01T22:45:37+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6CAd3RTUyXTvyrnJt9npGxd",
+          "text": "El\nEstado de pensando se ve muchas veces y me parece un poco soso, vamos a mejorarlo, dame opciones para que el estado Pensado se más espectacular u fluido"
+        },
+        {
+          "at": {
+            "utc": "2026-12-01T21:47:58Z",
+            "madrid": "2026-12-01T22:47:58+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6BzpRJAcWJ1uVouYZXUcjez",
+          "text": "Vamos con la recomendada la 1 con la 3"
+        },
+        {
+          "at": {
+            "utc": "2026-12-02T18:06:59Z",
+            "madrid": "2026-12-02T19:06:59+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6TGm4k2TABnHPqAMQU8YVDW",
+          "text": "separa un poco más las burbujas de pensando"
+        },
+        {
+          "at": {
+            "utc": "2026-12-02T19:54:52Z",
+            "madrid": "2026-12-02T20:54:52+01:00"
+          },
+          "session_id": null,
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y644bfD83p3HTfU6Q8Eaj8Kc",
+          "text": "Entonces se pueden fusionar?"
+        },
+        {
+          "at": {
+            "utc": "2026-12-02T19:59:41Z",
+            "madrid": "2026-12-02T20:59:41+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6JfcCXv98tiqyvSe7eUpg21",
+          "text": "Ya no sé qué más cosas hacer en skyny en la web, dame opciones chulas para que skyny tome protagonismo cuando navegues por la web y se estén ejecutando los workflows"
+        },
+        {
+          "at": {
+            "utc": "2026-12-02T20:04:54Z",
+            "madrid": "2026-12-02T21:04:54+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6Uy4M3STpNEHj8xpfqwQRxK",
+          "text": "Me parecen bien pero lo de los bocadillos no hace falta pues skyny ya puede mostrar scroll de texto en su pantalla, la barra de progreso debajo me parece bien pero me gustaría ver cómo hacemos como si fuera un tubo 3D que se llena poco a poco como si fuera líquido…. Y hay que quitar el cartel para girar que está visible siempre quizás que esté siempre invisible y se vea cuando hagas click en él o cuando arrastres, que se vea solo el icono y no el texto y en unos segundos que se vuelva a ocultar"
+        },
+        {
+          "at": {
+            "utc": "2026-12-02T20:48:14Z",
+            "madrid": "2026-12-02T21:48:14+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6JT7Do9QkKXcHtCrBbokRcM",
+          "text": "En la pantalla de ajustes del companion que el skyny flotante se marche, y que en mobile el panel donde está el skyny se quede fixed para poder cambiar de estado y verlo a la vez, que si no hay que hacer scroll para cambiar estado y no se ve.  Que skyny pase por todos los estados cuando está parado sin hacer nada\nConfunde y parece que están pasando cosas que no ocurren, eso vamos a quitarlo. Y queremos poder cambiar el color de skyny en el estado reposo."
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T11:10:15Z",
+            "madrid": "2026-12-04T12:10:15+01:00"
+          },
+          "session_id": "session_01PyBwEWTw4Hw2YGyRFgFeHY",
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6MiY7Z7Z1wC9d1v9a5FJsAv",
+          "text": "Nos queda alguna funcionalidad de skyny para desarrollar?"
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T11:11:09Z",
+            "madrid": "2026-12-04T12:11:09+01:00"
+          },
+          "session_id": "session_01PyBwEWTw4Hw2YGyRFgFeHY",
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y61Y29ciW1T3kafRN6EgSyT8",
+          "text": "Vamos a por ellas una por una"
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T12:43:49Z",
+            "madrid": "2026-12-04T13:43:49+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6JPsEaA9JHyxv7CyX6vG5MT",
+          "text": "fusiona"
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T12:59:57Z",
+            "madrid": "2026-12-04T13:59:57+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y64nUx9VbzVB8V3LjNDYftGX",
+          "text": "en la pagina de la ejecución de un workflow me sobra el panel con el resultado de la ejecución que sale skyny, Porque ya tenemos al skyny flotante y el resultado explicado arriba. Vamos a quitarlo"
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T19:49:09Z",
+            "madrid": "2026-12-04T20:49:09+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6LEA2XD6t1id2DS4rjEuSmH",
+          "text": "ya lo he probado funcionando... que más funcionalidades añadimos a skyny, hazme una lista de lo que tenemos y lo que podríamos poner"
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T20:02:16Z",
+            "madrid": "2026-12-04T21:02:16+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6AHYMLYTK9vKFhy5MfpUdTW",
+          "text": "Oh! me gustan todos, vamos a ir haciendo uno por uno..."
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T20:20:08Z",
+            "madrid": "2026-12-04T21:20:08+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6UYVBdsEhrxHov2GsTsRKV9",
+          "text": "sigue con la 1, lo fusionamos todo al final"
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T21:49:30Z",
+            "madrid": "2026-12-04T22:49:30+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6VbfzGh7VEqHZRs5c2FFzuB",
+          "text": "No me queda claro donde se abriria la tarjeta de comandos... puedo ver un ejemplo?"
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T22:03:15Z",
+            "madrid": "2026-12-04T23:03:15+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y631ob4fvnHJf4pwQpgRBaVJ",
+          "text": "vale, pues vamos a hacerlo así, viendo la captura, no me gusta como queda el tubo de progreso que hay bajo....vamos a probar que el progreso se vea en el visor de skyny, como una matriz de puntos donde vaya subiendo el progreso de abajo a arriba. Podemos alternar el texto y el progreso igual que se alterna el texto y los ojos. Enseñame como quedaría"
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T22:37:59Z",
+            "madrid": "2026-12-04T23:37:59+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6M5WuTbvFD2GEp3Q55NtMns",
+          "text": "veo el visor pero no veo que avance nada, debería de verse como se va llenando"
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T22:40:05Z",
+            "madrid": "2026-12-04T23:40:05+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y63wHc1ZvVkvMbYrwHZGNtMX",
+          "text": "estoy lanzando un workflow de revisión de seguridad y a lo mejor lo que no sabe cuando va a terminar y por eso no indica progreso en la matriz de puntos"
+        },
+        {
+          "at": {
+            "utc": "2026-12-04T22:43:43Z",
+            "madrid": "2026-12-04T23:43:43+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6PuwfhshaeYQy6fTFFoMuKP",
+          "text": "por cierto solo estoy viendo los estados ejecutando y Pensando cuando mira todos estos eventos:\n\n1. \n23:37:32`artifact.created`Artefacto changes.json (325 B)\n2. 23:37:32`stage.risk.assessed`revisar: Nivel 0: sin cambios\n3. 23:37:32`run.risk.raised`Riesgo de la ejecución: a 0 por revisar\n4. 23:37:32`agent.workspace.ready`Worktree listo en la rama skynet/aka-4/e0422fc1\n5. 23:37:35`agent.session.started`Sesión iniciada\n6. 23:37:35`agent.status.changed`Arrancando → Pensando\n7. 23:37:35`agent.message.received`Mensaje: {\"summary\":\"He confirmado dos patrones importantes: la mayoría de tests web invocan controladores directamente y no atr…\n8. ▸23:37:45`agent.tool.started`mcp__skynet_memoria__mem_session_summary\n9. 23:37:45`memory.created`Memoria: «Sesión: Revisar los tests del repositorio para AKA-4 con foco en seguridad, sin modificar archivos.» guardada\n10. ▸23:37:48`agent.tool.started`Bash: find . -maxdepth 4 -not -path '*/.*' -not -path './frontend/node_modules*' -not -path './backend/bu…\n11. ▸23:37:49`agent.tool.started`Bash: /usr/bin/bash -lc 'git status --short; git rev-parse HEAD'\n12. ▸23:37:54`agent.tool.started`2 comandos · 8 eventos\n13. ▸23:38:07`agent.tool.started`read_file ×6 · 24 eventos\n14. 23:38:14`agent.message.received`Mensaje: {\"summary\":\"Revisión estática completada sobre `c4e20961cb9df408553a932f76cfedf2560a8954`; repositorio limpio y sin cam…\n15. 23:38:14`agent.result`Resultado success · 1 turnos\n16. 23:38:15`agent.quota`Cuota de Codex: 27 % de 5 h, 38 % semanal\n17. 23:38:15`artifact.created`Artefacto prompt.txt (3,9 KB)\n18. 23:38:15`artifact.created`Artefacto agent.ndjson (449,9 KB)\n19. 23:38:15`artifact.created`Artefacto changes.json (325 B)\n20. 23:38:15`stage.risk.assessed`revisar: Nivel 0: sin cambios\n21. 23:38:15`agent.process.exited`Proceso terminado (código 0)\n22. 23:38:15`agent.status.changed`Pensando → Completado\n23. ▸23:38:19`agent.tool.started`read_file ×36 · 144 eventos\n24. ▸23:39:44`agent.tool.started`Bash: find backend/src/main/java/com/akdemya/application backend/src/main/java/com/akdemya/adapter/infras…\n25. ▸23:39:54`agent.tool.started`read_file ×24 · 96 eventos\n26. ▸23:40:49`agent.tool.started`Bash: grep -rn \"@Query\\|createNativeQuery\\|createQuery\\|JdbcTemplate\\|EntityManager\" backend/src/main/jav…\n27. ▸23:40:59`agent.tool.started`read_file ×4 · 14 eventos\n28. ▸23:41:06`agent.tool.started`Bash: grep -rn \"dangerouslySetInnerHTML\\|innerHTML\\|outerHTML\\|document\\.write\\|eval(\\|new Function\\|loca…\n29. ▸23:41:15`agent.tool.started`read_file ×5 · 20 eventos\n30. ▾23:41:26`agent.tool.started`4 comandos · 16 eventos\n31. 23:41:26`agent.tool.started`Bash: grep -rnEi \"sk_live|sk_test|pk_live|pk_test|whsec_|re_[A-Za-z0-9]{20}|gsk_[A-Za-z0-9]{20}|sk-or-[A-…\n32. 23:41:33`agent.tool.started`Bash: git ls-files | grep -iE '\\.env|secret|key|pem|p12|jks|docker-compose|dist/' || true\n33. 23:41:42`agent.tool.started`Bash: python3 -c ' import json with open(\"frontend/package-lock.json\") as f: lock = json.load(f) pkgs…\n34. 23:41:50`agent.tool.started`Bash: python3 -c ' import json with open(\"frontend/package-lock.json\") as f: lock = json.load(f) pkgs…"
+        },
+        {
+          "at": {
+            "utc": "2026-12-05T08:47:41Z",
+            "madrid": "2026-12-05T09:47:41+01:00"
+          },
+          "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+          "thread": "Hacer pequeños cambios rápidos en el frontend",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6KqRoZepJkAGrK4cp6Qavbc",
+          "text": "fusiona"
+        },
+        {
+          "at": {
+            "utc": "2026-12-05T10:27:04Z",
+            "madrid": "2026-12-05T11:27:04+01:00"
+          },
+          "session_id": "session_01PyBwEYwBiLCeyhMg1m7Hjf",
+          "thread": "Diseñar el modo puente del scouter",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6VrnJMTxWYxBR2C2ArzeiaA",
+          "text": "esto no está implementado en skynet, no?"
+        },
+        {
+          "at": {
+            "utc": "2026-12-05T10:34:49Z",
+            "madrid": "2026-12-05T11:34:49+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6WJFJes4FjApU13RkzFeak4",
+          "text": "Quiero mejorar la cortina, en modo web primero, skyny se podría ver más grande, y las conversaciones se ven muy planas y todo el texto muy seguido y poco estructurado, no sé como hacer que sea más legible toda la respuesta de skynet, y también hay que hacer mucho scroll para ir de una respuesta larga a la siguiente, igual se podría colapsar el texto, no sé si se puede elegir el modelo y también el proveedor (ya que tenemos codex, claude y agy). Propon soluciones para todo esto"
+        },
+        {
+          "at": {
+            "utc": "2026-12-05T13:27:24Z",
+            "madrid": "2026-12-05T14:27:24+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y61UbNbYbbBebGfQ8UH3f1vS",
+          "text": "si vamos con CV-A y CV-B pero si skyny queda como en esta imagen  es demasiado grande,no?"
+        },
+        {
+          "at": {
+            "utc": "2026-12-05T15:13:00Z",
+            "madrid": "2026-12-05T16:13:00+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6X8gwp1rwAH3qKi48D4VaLM",
+          "text": "Estará bien pero no se desplegó automáticamente la 365, Hermes me dice esto:  Añade el runbook canónico docs/tests/probar-<fase>.md, con preparación, escenarios, resultados esperados y limpieza.\n - Si hay más de tres escenarios interactivos, crea un driver en scripts/acceptance/ e invócalo desde el runbook. Debe ejecutar todas las comprobaciones automatizables contra el despliegue, verificar resultados concretos y devolver JSON sin secretos y un código de error si algo falla.\n - Usa datos y recursos de prueba aislados y límpialos incluso si falla la ejecución. Añade pruebas del driver para éxito, fallo y limpieza.\n - Identifica por separado lo que necesita revisión visual humana. No hagas pasar mocks por una aceptación real ni ejecutes acciones destructivas, publicaciones o llamadas de pago sin autorización.\n - Ejecuta las pruebas y deja en la PR el comando y la evidencia real, indicando qué queda pendiente manualmente."
+        },
+        {
+          "at": {
+            "utc": "2026-12-05T15:36:17Z",
+            "madrid": "2026-12-05T16:36:17+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6EiL96J1mSJYDtyRhYFW9ZE",
+          "text": "Fusiona la 365"
+        },
+        {
+          "at": {
+            "utc": "2026-12-05T15:56:12Z",
+            "madrid": "2026-12-05T16:56:12+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6DrgwFJMV4Ar99swV7QhyQo",
+          "text": "En móvil la página de login tiene los inputs muy anchos y cuando toman el zoom quedan demasiado grandes perdiendo visibilidad, arreglado en esta misma PR"
+        },
+        {
+          "at": {
+            "utc": "2026-12-05T23:27:03Z",
+            "madrid": "2026-12-06T00:27:03+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6NsLG3jDAsUHzXSEgzL1U4N",
+          "text": "Fusiona"
+        },
+        {
+          "at": {
+            "utc": "2026-12-06T01:18:17Z",
+            "madrid": "2026-12-06T02:18:17+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6Tpk3YCByTLnboFPcLhsZBZ",
+          "text": "Vamos con los hitos de elegir modelo y proveedor"
+        },
+        {
+          "at": {
+            "utc": "2026-12-06T01:26:57Z",
+            "madrid": "2026-12-06T02:26:57+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y63BykpbF7Cm61dWTeM2V66h",
+          "text": "En los 3 proveedores uso mi suscripción, el runner tiene sesión iniciada con mi auth y simplemente tiene que enviar el modelo al cliente headless al que se pasa la ejecución, no se donde entran los límites de gasto, cuando los proveedores lo que tienen son ventanas de ejecución de 5h y semanales, cuando se llega al límite se produce un cooldown de horas y luego se restablecen los límites"
+        },
+        {
+          "at": {
+            "utc": "2026-12-06T16:51:44Z",
+            "madrid": "2026-12-06T17:51:44+01:00"
+          },
+          "session_id": "session_01PyBwEXALukJxMNknBDmxdy",
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6QAoU7Vq4vPgjLdxqRqiQZJ",
+          "text": "Lanza el recap de la semana"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "kind": "hilo",
+      "title": "Hacer pequeños cambios rápidos en el frontend",
+      "thread": "Hacer pequeños cambios rápidos en el frontend",
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-11-07T17:59:50Z",
+        "madrid": "2026-11-07T18:59:50+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-12-05T08:48:07Z",
+        "madrid": "2026-12-05T09:48:07+01:00"
+      },
+      "status": "completada (hilo resuelto el 2026-12-05)",
+      "prompts": 20,
+      "first_prompt": {
+        "utc": "2026-12-01T21:40:16Z",
+        "madrid": "2026-12-01T22:40:16+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-12-05T08:47:41Z",
+        "madrid": "2026-12-05T09:47:41+01:00"
+      },
+      "prs": [
+        356,
+        359,
+        360,
+        361,
+        362
+      ],
+      "agent_replies": 160,
+      "usage_session_total": {
+        "cost_usd": 215.09,
+        "input_tokens": 52459,
+        "output_tokens": 1070660,
+        "cache_read_tokens": 504482496,
+        "cache_write_tokens": 11432742
+      },
+      "usage_this_week": {
+        "cost_usd": 58.9011,
+        "input": 12961,
+        "output": 309074,
+        "cache_read": 134354359,
+        "cache_write": 3224772,
+        "thinking": 57679,
+        "models": [
+          "claude-opus-5-5"
+        ]
+      },
+      "turns": {
+        "turns_total": 71,
+        "turns_by_origin": {
+          "desconocido": 6,
+          "task-notification": 46,
+          "human": 19
+        },
+        "turns_with_error": [],
+        "active_time_ms": 6747543,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1795991400,
+        1796038800,
+        1796179200,
+        1796252400,
+        1796400600,
+        1796431200,
+        1796478000
+      ],
+      "notes": "uso acumulado desde noviembre; el de la semana sale de los eventos"
+    },
+    {
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "kind": "hilo",
+      "title": "Elegir modelo y proveedor en el chat",
+      "thread": "Elegir modelo y proveedor en el chat",
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-12-05T10:34:58Z",
+        "madrid": "2026-12-05T11:34:58+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-12-06T02:08:44Z",
+        "madrid": "2026-12-06T03:08:44+01:00"
+      },
+      "status": "espera a Diego («fusiona» de la #371 y prueba de agy en su Mac)",
+      "prompts": 8,
+      "first_prompt": {
+        "utc": "2026-12-05T10:34:49Z",
+        "madrid": "2026-12-05T11:34:49+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-12-06T01:26:57Z",
+        "madrid": "2026-12-06T02:26:57+01:00"
+      },
+      "prs": [
+        365,
+        366,
+        371
+      ],
+      "agent_replies": 20,
+      "usage_session_total": {
+        "cost_usd": 41.48,
+        "input_tokens": 64860,
+        "output_tokens": 331561,
+        "cache_read_tokens": 110406826,
+        "cache_write_tokens": 1572098
+      },
+      "usage_this_week": {
+        "cost_usd": 41.48,
+        "input": 64860,
+        "output": 331561,
+        "cache_read": 110406826,
+        "cache_write": 1572098,
+        "note": "acumulado de get_session; la sesión empezó en el periodo y sus eventos de turno suman menos (o no hay)"
+      },
+      "turns": {
+        "turns_total": 28,
+        "turns_by_origin": {
+          "desconocido": 7,
+          "human": 6,
+          "task-notification": 15
+        },
+        "turns_with_error": [],
+        "active_time_ms": 5837302,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1796478000,
+        1796496000,
+        1796530800
+      ],
+      "notes": "hito CV «Cortina v2»"
+    },
+    {
+      "session_id": "session_01PyBwEYwBiLCeyhMg1m7Hjf",
+      "kind": "hilo",
+      "title": "Diseñar el modo puente del scouter",
+      "thread": "Diseñar el modo puente del scouter",
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-12-04T12:44:12Z",
+        "madrid": "2026-12-04T13:44:12+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-12-05T10:27:26Z",
+        "madrid": "2026-12-05T11:27:26+01:00"
+      },
+      "status": "espera a Diego (confirmar el plan PU)",
+      "prompts": 1,
+      "first_prompt": {
+        "utc": "2026-12-05T10:27:04Z",
+        "madrid": "2026-12-05T11:27:04+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-12-05T10:27:04Z",
+        "madrid": "2026-12-05T11:27:04+01:00"
+      },
+      "prs": [],
+      "agent_replies": 2,
+      "usage_session_total": {
+        "cost_usd": 3.28,
+        "input_tokens": 67,
+        "output_tokens": 15630,
+        "cache_read_tokens": 4481481,
+        "cache_write_tokens": 254516
+      },
+      "usage_this_week": {
+        "cost_usd": 3.28,
+        "input": 67,
+        "output": 15630,
+        "cache_read": 4481481,
+        "cache_write": 254516,
+        "note": "acumulado de get_session; la sesión empezó en el periodo y sus eventos de turno suman menos (o no hay)"
+      },
+      "turns": {
+        "turns_total": 4,
+        "turns_by_origin": {
+          "task-notification": 2,
+          "desconocido": 1,
+          "human": 1
+        },
+        "turns_with_error": [],
+        "active_time_ms": 380062,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1796400600,
+        1796478000
+      ],
+      "notes": "propuesta en plans/, sin código"
+    },
+    {
+      "session_id": "session_01PyBwEY2qVnJTsMbyh8EMTt",
+      "kind": "coordinador",
+      "title": "Project coordinator (Skynet)",
+      "thread": null,
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-11-29T11:49:36Z",
+        "madrid": "2026-11-29T12:49:36+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-11-29T17:46:18Z",
+        "madrid": "2026-11-29T18:46:18+01:00"
+      },
+      "status": "archivada",
+      "prompts": 0,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": {
+        "cost_usd": 1.04,
+        "input_tokens": 22,
+        "output_tokens": 6819,
+        "cache_read_tokens": 820493,
+        "cache_write_tokens": 92290
+      },
+      "usage_this_week": {
+        "cost_usd": 0.7643,
+        "input": 16,
+        "output": 6274,
+        "cache_read": 619247,
+        "cache_write": 64369,
+        "thinking": 38,
+        "models": [
+          "claude-opus-5-5"
+        ]
+      },
+      "turns": {
+        "turns_total": 5,
+        "turns_by_origin": {
+          "desconocido": 3,
+          "human": 2
+        },
+        "turns_with_error": [],
+        "active_time_ms": 66489,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1795960800,
+        1795991400
+      ],
+      "notes": "empezó antes de --desde"
+    },
+    {
+      "session_id": "session_01PyBwEWTw4Hw2YGyRFgFeHY",
+      "kind": "coordinador",
+      "title": "Project coordinator (Skynet)",
+      "thread": null,
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-12-04T11:10:14Z",
+        "madrid": "2026-12-04T12:10:14+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-12-04T13:16:56Z",
+        "madrid": "2026-12-04T14:16:56+01:00"
+      },
+      "status": "archivada",
+      "prompts": 2,
+      "first_prompt": {
+        "utc": "2026-12-04T11:10:15Z",
+        "madrid": "2026-12-04T12:10:15+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-12-04T11:11:09Z",
+        "madrid": "2026-12-04T12:11:09+01:00"
+      },
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": {
+        "cost_usd": 1.16,
+        "input_tokens": 35,
+        "output_tokens": 4589,
+        "cache_read_tokens": 1418322,
+        "cache_write_tokens": 98077
+      },
+      "usage_this_week": {
+        "cost_usd": 1.1602,
+        "input": 35,
+        "output": 4589,
+        "cache_read": 1418322,
+        "cache_write": 98077,
+        "thinking": 362,
+        "models": [
+          "claude-opus-5-5"
+        ]
+      },
+      "turns": {
+        "turns_total": 11,
+        "turns_by_origin": {
+          "task-notification": 1,
+          "human": 4,
+          "desconocido": 6
+        },
+        "turns_with_error": [],
+        "active_time_ms": 67003,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1796400600
+      ],
+      "notes": ""
+    },
+    {
+      "session_id": "session_01PyBwEVCQdJ7pVGWEA8MLSy",
+      "kind": "coordinador",
+      "title": "Project coordinator (Skynet)",
+      "thread": null,
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-12-05T08:47:42Z",
+        "madrid": "2026-12-05T09:47:42+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-12-05T16:08:33Z",
+        "madrid": "2026-12-05T17:08:33+01:00"
+      },
+      "status": "archivada",
+      "prompts": 0,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": 1,
+      "usage_session_total": {
+        "cost_usd": 3.26,
+        "input_tokens": 74,
+        "output_tokens": 5382,
+        "cache_read_tokens": 3778313,
+        "cache_write_tokens": 289035
+      },
+      "usage_this_week": {
+        "cost_usd": 3.26,
+        "input": 74,
+        "output": 5382,
+        "cache_read": 3778313,
+        "cache_write": 289035,
+        "note": "acumulado de get_session; la sesión empezó en el periodo y sus eventos de turno suman menos (o no hay)"
+      },
+      "turns": {
+        "turns_total": 25,
+        "turns_by_origin": {
+          "task-notification": 1,
+          "human": 7,
+          "desconocido": 17
+        },
+        "turns_with_error": [],
+        "active_time_ms": 99315,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1796478000,
+        1796496000
+      ],
+      "notes": ""
+    },
+    {
+      "session_id": "session_01PyBwEXALukJxMNknBDmxdy",
+      "kind": "coordinador",
+      "title": "Project coordinator (Skynet)",
+      "thread": null,
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-12-06T16:51:43Z",
+        "madrid": "2026-12-06T17:51:43+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-12-06T16:51:54Z",
+        "madrid": "2026-12-06T17:51:54+01:00"
+      },
+      "status": "activa",
+      "prompts": 1,
+      "first_prompt": {
+        "utc": "2026-12-06T16:51:44Z",
+        "madrid": "2026-12-06T17:51:44+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-12-06T16:51:44Z",
+        "madrid": "2026-12-06T17:51:44+01:00"
+      },
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": {
+        "cost_usd": 0.45,
+        "input_tokens": 6,
+        "output_tokens": 620,
+        "cache_read_tokens": 124493,
+        "cache_write_tokens": 47935
+      },
+      "usage_this_week": {
+        "cost_usd": 0.45,
+        "input": 6,
+        "output": 620,
+        "cache_read": 124493,
+        "cache_write": 47935,
+        "note": "acumulado de get_session; la sesión empezó en el periodo y sus eventos de turno suman menos (o no hay)"
+      },
+      "turns": {
+        "turns_total": 2,
+        "turns_by_origin": {
+          "task-notification": 1,
+          "human": 1
+        },
+        "turns_with_error": [],
+        "active_time_ms": 9587,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1796593800
+      ],
+      "notes": ""
+    }
+  ],
+  "prs": {
+    "merged": [
+      {
+        "number": 356,
+        "title": "UI: Modo paseo del Skyny flotante (enseña sus estados cuando no hay nada que hacer)",
+        "squash_sha": "61e0e34",
+        "merged_at": "2026-11-30T06:45:25Z",
+        "files_changed": 8,
+        "additions": 275,
+        "deletions": 3,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "UI",
+        "url": "https://github.com/guilu/skynet/pull/356",
+        "session_id": "session_01PyBwEXbBADKS5hr85yketR"
+      },
+      {
+        "number": 357,
+        "title": "UI: 3 nuevos estados de Skyny 3D con accesorios propios (web-search, building y encrypting)",
+        "squash_sha": "f0ce3cf",
+        "merged_at": "2026-11-30T06:45:32Z",
+        "files_changed": 9,
+        "additions": 352,
+        "deletions": 5,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "UI",
+        "url": "https://github.com/guilu/skynet/pull/357",
+        "session_id": null,
+        "note": "rama antigravity/, hecha con Antigravity en el Mac de Diego; sin sesión en este proyecto"
+      },
+      {
+        "number": 359,
+        "title": "UI: Reacciones de Skyny 3D en la web y estados ricos en En curso",
+        "squash_sha": "50fa198",
+        "merged_at": "2026-12-01T21:41:25Z",
+        "files_changed": 12,
+        "additions": 157,
+        "deletions": 24,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "UI",
+        "url": "https://github.com/guilu/skynet/pull/359",
+        "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+        "note": "incluye el contenido de la #358 (antigravity/), cerrada sin fusionar"
+      },
+      {
+        "number": 360,
+        "title": "UI: «Pensando» más vivo: burbujas que suben, bombilla de idea y mirada que repasa",
+        "squash_sha": "614a0be",
+        "merged_at": "2026-12-02T19:55:23Z",
+        "files_changed": 4,
+        "additions": 130,
+        "deletions": 21,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "UI",
+        "url": "https://github.com/guilu/skynet/pull/360",
+        "session_id": "session_01PyBwEXbBADKS5hr85yketR"
+      },
+      {
+        "number": 361,
+        "title": "UI: Skyny sigue los workflows (tubo 3D y avisos en su pantalla), color en reposo y sin modo paseo",
+        "squash_sha": "d10380f",
+        "merged_at": "2026-12-04T12:43:55Z",
+        "files_changed": 19,
+        "additions": 817,
+        "deletions": 299,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "UI",
+        "url": "https://github.com/guilu/skynet/pull/361",
+        "session_id": "session_01PyBwEXbBADKS5hr85yketR"
+      },
+      {
+        "number": 362,
+        "title": "UI: Skyny: aprobar, mini Skyny, campana, coste, resumen del día, atajos, logros, reacciones, humor, comandos y progreso en el visor",
+        "squash_sha": "03620b1",
+        "merged_at": "2026-12-05T08:47:55Z",
+        "files_changed": 57,
+        "additions": 2987,
+        "deletions": 608,
+        "milestone": null,
+        "closes_issues": [],
+        "phase": "UI",
+        "url": "https://github.com/guilu/skynet/pull/362",
+        "session_id": "session_01PyBwEXbBADKS5hr85yketR"
+      },
+      {
+        "number": 365,
+        "title": "CV-A - Cortina en dos columnas",
+        "squash_sha": "994eb03",
+        "merged_at": "2026-12-05T15:39:27Z",
+        "files_changed": 16,
+        "additions": 1933,
+        "deletions": 256,
+        "milestone": "CV-A - Cortina en dos columnas",
+        "closes_issues": [
+          363
+        ],
+        "phase": "CV",
+        "url": "https://github.com/guilu/skynet/pull/365",
+        "session_id": "session_01PyBwEX154ki1nZuk4gQbDX"
+      },
+      {
+        "number": 366,
+        "title": "CV-B - Respuestas con estructura",
+        "squash_sha": "5e2aa2b",
+        "merged_at": "2026-12-05T23:27:24Z",
+        "files_changed": 14,
+        "additions": 785,
+        "deletions": 30,
+        "milestone": "CV-B - Respuestas con estructura",
+        "closes_issues": [
+          364
+        ],
+        "phase": "CV",
+        "url": "https://github.com/guilu/skynet/pull/366",
+        "session_id": "session_01PyBwEX154ki1nZuk4gQbDX"
+      }
+    ],
+    "open": [
+      {
+        "number": 371,
+        "title": "CV-C - Modelo y proveedor por conversación (API)",
+        "url": "https://github.com/guilu/skynet/pull/371",
+        "created_at": "2026-12-06T01:36:48Z",
+        "milestone": "CV-C - Modelo y proveedor por conversación",
+        "state": "abierta",
+        "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+        "note": "checks en verde, espera el «fusiona» de Diego"
+      }
+    ]
+  },
+  "issues_closed": [
+    {
+      "number": 363,
+      "title": "CV-A - Cortina en dos columnas",
+      "closed_at": "2026-12-05T15:39:29Z",
+      "pr": 365
+    },
+    {
+      "number": 364,
+      "title": "CV-B - Respuestas con estructura",
+      "closed_at": "2026-12-05T23:27:25Z",
+      "pr": 366
+    }
+  ],
+  "milestones_closed": [
+    {
+      "number": 122,
+      "title": "CV-A - Cortina en dos columnas",
+      "closed_at": "2026-12-05T15:39:29Z"
+    },
+    {
+      "number": 123,
+      "title": "CV-B - Respuestas con estructura",
+      "closed_at": "2026-12-05T23:27:26Z"
+    }
+  ],
+  "dead_ends": [
+    {
+      "at": "2026-11-30T06:56:20Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 358,
+      "what": "PR #358 (Antigravity) no se podía fusionar",
+      "detail": "CI en rojo (Web) por errores de tipos: runLive.ts usaba agentRuns en vez de agents; el test usaba WAITING_APPROVAL, que no existe en RunStatus; RunBand.tsx leía .type y .key de un Gesture. Su base apuntaba a la rama de la #357 y chocaba con el modo paseo (#356) en FloatingSkyny.tsx. La descripción no mencionaba tsc, que es lo que fallaba.",
+      "outcome": "El agente preparó la #359 con los errores corregidos y resuelto el choque; el 1 de diciembre Diego dijo «Si», la #359 se fusionó en main y la #358 se cerró con una nota."
+    },
+    {
+      "at": "2026-11-30T06:56:24Z",
+      "session_id": null,
+      "pr": 358,
+      "what": "PR 358 no se puede fusionar",
+      "detail": "Falla la compilación de tipos en Web, la PR apunta a la rama de la #357 en vez de a main y choca con el modo paseo (el bostezo se mezclaría con el paseo).",
+      "outcome": "Diego eligió que lo arregle Antigravity con un prompt; mientras tanto se abrió la #359 con el arreglo sobre main (CI en verde), y queda por decidir cuál se usa."
+    },
+    {
+      "at": "2026-11-30T07:09:41Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": null,
+      "what": "Dos E2E lentas fallan en main desde la CH-F (#348)",
+      "detail": "spec.e2e.ts («Especificar, planificar e implementar» exige la propuesta) y approvals.e2e.ts (aprobar, pedir cambios y rechazar desde el centro de aprobaciones) fallan en cada push a main desde el 17 de noviembre. No son de las PRs #356 y #357. Solo corren en main, por eso no se habían visto.",
+      "outcome": "Sin resolver en este hilo. El agente ofreció mirarlo en un hilo aparte; no hay respuesta registrada."
+    },
+    {
+      "at": "2026-11-30T07:09:46Z",
+      "session_id": null,
+      "pr": null,
+      "what": "Dos E2E lentas fallan en main",
+      "detail": "Especificar/planificar y el centro de aprobaciones fallan en cada push a main desde la CH-F (17 de noviembre). No son de las PRs 356 y 357 y solo corren en main, por eso nadie lo vio.",
+      "outcome": "Sin resolver: el agente preguntó si las investiga aparte y no hay respuesta en el chat."
+    },
+    {
+      "at": "2026-12-01T21:43:22Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": null,
+      "what": "Servidor de desarrollo (npm run dev) para ver el estudio, descartado",
+      "detail": "Diego pidió lanzar npm run dev en la carpeta web para ver el estudio HTML. El agente explicó que un servidor lanzado en su entorno no sería accesible desde el equipo de Diego.",
+      "outcome": "Se generó el estudio HTML de main y se publicó en el enlace de siempre."
+    },
+    {
+      "at": "2026-12-02T20:04:54Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 361,
+      "what": "Bocadillos de progreso descartados",
+      "detail": "Diego dijo que los bocadillos no hacían falta porque Skyny ya puede mostrar scroll de texto en su pantalla. Pidió la barra de progreso como tubo 3D que se llena como líquido.",
+      "outcome": "No se hicieron los bocadillos. El progreso pasó a barra y después a matriz de puntos (ver 2026-12-04T22:03:15Z)."
+    },
+    {
+      "at": "2026-12-02T20:48:14Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 361,
+      "what": "Modo paseo (estados al azar en reposo) quitado",
+      "detail": "Diego indicó que, en reposo, Skyny pasaba por estados que no ocurrían, lo que confundía y hacía parecer que pasaban cosas que no pasaban.",
+      "outcome": "Se quitó el modo paseo en la PR #361, junto con el ajuste del color en reposo."
+    },
+    {
+      "at": "2026-12-04T12:59:57Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 362,
+      "what": "Panel de resultado de Skyny en la página de la ejecución, eliminado",
+      "detail": "Diego consideró que sobraba el panel con el resultado que sacaba Skyny en la página de la ejecución de un workflow, porque ya están el Skyny flotante y el resultado explicado arriba.",
+      "outcome": "Quitado en la PR #362. El resultado se ve en la cabecera y lo sigue contando el Skyny flotante."
+    },
+    {
+      "at": "2026-12-04T21:01:43Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 362,
+      "what": "Fallos de CI en la PR #362 antes de quedar en verde",
+      "detail": "Según el agente, los fallos eran de ejecuciones canceladas al subir commits seguidos y de un fallo de red al descargar Gradle, no del código.",
+      "outcome": "En verde en el último commit, con E2E y Docker Compose pasando; se puede fusionar sin conflictos."
+    },
+    {
+      "at": "2026-12-04T21:50:36Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": null,
+      "what": "Captura de la tarjeta de comandos no adjuntada",
+      "detail": "El hilo ya había alcanzado el máximo de adjuntos, así que la captura de la tarjeta de comandos no se pudo adjuntar.",
+      "outcome": "La captura quedó en la Biblioteca: /mnt/project-files/plans/frontend-rapido/skyny-comandos-ejemplo.png."
+    },
+    {
+      "at": "2026-12-04T22:03:15Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 362,
+      "what": "Tubo de progreso 3D bajo el visor descartado",
+      "detail": "Diego no le gustó cómo quedaba el tubo de progreso bajo el visor y pidió el progreso como matriz de puntos en el visor, subiendo de abajo arriba y alternando con el texto igual que con los ojos.",
+      "outcome": "Implementado en la PR #362: el tubo se retiró y el botón del estudio pasó a llamarse «Progreso» (antes «Tubo»)."
+    },
+    {
+      "at": "2026-12-04T22:37:59Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 362,
+      "what": "Matriz de progreso del visor no avanzaba",
+      "detail": "Diego veía la matriz vacía durante un workflow de revisión de seguridad. El agente explicó que Skyny no sabe cuánto le falta a un agente, que la estimación quedaba a cero con agentes en paralelo y que, si la ejecución no indicaba la fase en curso, no la encontraba y se quedaba en «ejecutando». No pudo comprobarlo con los datos reales de Diego.",
+      "outcome": "Corregido en la PR #362: cuentan los agentes ya terminados, se toma la fase en curso, siempre hay una fila encendida y una ola muestra el avance. Pasaron las pruebas; el agente lo dejó pendiente de comprobación con un workflow real."
+    },
+    {
+      "at": "2026-12-04T22:43:43Z",
+      "session_id": "session_01PyBwEXbBADKS5hr85yketR",
+      "pr": 362,
+      "what": "Skyny solo cambiaba entre estados y no reaccionaba a los eventos de herramientas",
+      "detail": "Diego vio que Skyny solo cambiaba entre Ejecutando y Pensando, aunque la ejecución emitía eventos como artifact.created, stage.risk.assessed, agent.tool.started y memory.created. El agente confirmó que Skyny no escuchaba los eventos de herramientas.",
+      "outcome": "Corregido en la PR #362: escucha agent.tool.started y la memoria, y cada herramienta cambia la cara de la fase durante 8 s. Pasaron 675 pruebas; queda pendiente la fusión."
+    },
+    {
+      "at": "2026-12-05T13:28:11Z",
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "pr": null,
+      "what": "Skyny salía al doble de tamaño en la maqueta",
+      "detail": "En pantallas retina el lienzo de Skyny de la maqueta salía al doble de tamaño; el fallo era de la maqueta, no de la web.",
+      "outcome": "Corregido: la maqueta mide 300 px y la captura se sustituyó en la misma ruta."
+    },
+    {
+      "at": "2026-12-05T13:45:14Z",
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "pr": 366,
+      "what": "Pruebas del control plane de CV-B bloqueadas",
+      "detail": "Maven Central limitaba las descargas y no dejaba ejecutar las pruebas del control plane.",
+      "outcome": "Resuelto: a las 13:48 se informó de 688 pruebas web más las del control plane en verde."
+    },
+    {
+      "at": "2026-12-05T15:13:05Z",
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "pr": 365,
+      "what": "PR 365 no se desplegó automáticamente",
+      "detail": "Hermes no la aceptó: pedía runbook canónico docs/tests/probar-<fase>.md, driver de aceptación en scripts/acceptance/ (más de tres escenarios), pruebas del driver y evidencia real en la PR.",
+      "outcome": "Se añadieron runbook y driver (scripts/acceptance/cv-a.mjs) con evidencia en la PR; Diego la aprobó y se fusionó a las 15:41."
+    },
+    {
+      "at": "2026-12-05T15:24:57Z",
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "pr": 365,
+      "what": "Alt+↓ no marcaba la pregunta",
+      "detail": "El driver de aceptación ejecutado contra un Skynet levantado encontró que Alt+↓ no movía la marca cuando la conversación cabía sin scroll.",
+      "outcome": "Arreglado; el driver de CV-A terminó con código 0 (informado a las 15:30)."
+    },
+    {
+      "at": "2026-12-05T15:56:12Z",
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "pr": 366,
+      "what": "Inputs del login demasiado anchos en móvil",
+      "detail": "En móvil los campos del login eran muy anchos y, al hacer zoom, quedaban demasiado grandes y perdían visibilidad (lo reportó Diego).",
+      "outcome": "Arreglado en la misma PR 366: letra de 16 px en los campos y 40 px de margen (15:58). Falta comprobar el zoom de Safari en un iPhone."
+    },
+    {
+      "at": "2026-12-06T01:27:04Z",
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "pr": null,
+      "what": "Límites de gasto en dólares por turno",
+      "detail": "El plan proponía topes de 0,50 $ (Haiku), 1 $ (Sonnet) y 2 $ (Opus) por turno. Diego señaló que los tres proveedores van con suscripción y se rigen por ventanas de 5 h y semanales; un tope en dólares cortaría un turno a mitad.",
+      "outcome": "Descartado: el plan se corrigió sin límites en dólares y con las ventanas de cuota; aprobado a las 01:28."
+    },
+    {
+      "at": "2026-12-06T02:08:31Z",
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "pr": null,
+      "what": "PR de CV-E no se puede abrir todavía",
+      "detail": "Solo se puede subir una rama a la vez, así que CV-E va apilado sobre CV-D y CV-C (PR 371).",
+      "outcome": "Pendiente de fusionar la 371; código, pruebas, driver y evidencia de CV-E están hechos en local."
+    },
+    {
+      "at": "2026-12-06T02:08:31Z",
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "pr": null,
+      "what": "CV-F bloqueado por una prueba en la Mac de Diego",
+      "detail": "No se sabe si agy --print usa el MCP declarado en .agents/mcp_config.json en modo headless; hay que ejecutar probar-agy-mcp.sh en la Mac de Diego.",
+      "outcome": "Pendiente: Diego debe pegar el RESUMEN que imprime el script."
+    }
+  ],
+  "decisions": [
+    {
+      "at": "2026-11-30T06:44:53Z",
+      "what": "Aprueba fusionar la PR 356 y después la 357 (ambas quedan en main)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-11-30T06:58:30Z",
+      "what": "Delega en Antigravity el arreglo de la PR 358 en lugar de arreglarla el agente",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-01T21:41:16Z",
+      "what": "Confirmar: fusionar la #359 en main y cerrar la #358 (recomendación del agente)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-01T21:47:58Z",
+      "what": "Estado «Pensando»: mezcla de las opciones 1 y 3 (burbujas que suben y mirada viva), la recomendada",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-02T20:04:54Z",
+      "what": "Progreso como barra debajo de Skyny, sin bocadillos; el botón de girar pasa a ser solo icono que se oculta solo",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-02T20:48:14Z",
+      "what": "Quitar el modo paseo; el Skyny flotante sale de la pantalla de Ajustes del companion; panel de Skyny fijo en móvil; color de Skyny en reposo",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-04T11:11:09Z",
+      "what": "Va a por las funcionalidades pendientes de Skyny una por una, empezando por la PR 361",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-04T12:43:49Z",
+      "what": "Fusionar la PR #361 (Skyny flotante sigue los workflows)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-04T12:59:57Z",
+      "what": "Quitar el panel con el resultado de la ejecución que sale Skyny en la página del workflow (PR #362)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-04T20:02:16Z",
+      "what": "Ir haciendo las ideas de Skyny una por una",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-04T20:20:08Z",
+      "what": "Seguir con la idea 1 en la misma rama y fusionar todo al final (PR #362)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-04T22:03:15Z",
+      "what": "Progreso en el visor como matriz de puntos, alternando con los ojos, en lugar del tubo de progreso",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-05T08:47:41Z",
+      "what": "Fusionar la PR #362 (ideas de Skyny, progreso en el visor y cara según la herramienta)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-05T11:14:53Z",
+      "what": "Elige la opción A: Skyny a la izquierda, a 300 px, con el índice de preguntas debajo",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-05T13:27:24Z",
+      "what": "Aprueba seguir con CV-A y CV-B, con la duda de si Skyny queda demasiado grande",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-05T15:36:17Z",
+      "what": "Fusionar la PR 365 (CV-A)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-05T23:27:03Z",
+      "what": "Fusionar la PR 366 (CV-B)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-06T01:18:17Z",
+      "what": "Arrancar los hitos CV-C (elegir modelo) y CV-D (proveedor)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-06T01:26:57Z",
+      "what": "Quitar los límites de gasto en dólares del plan: los proveedores van con suscripción y se rigen por ventanas de 5 h y semanales",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-06T01:28:36Z",
+      "what": "Aprueba el plan CV-C a CV-F corregido (opción «Sí, el plan entero»)",
+      "by": "Diego"
+    }
+  ],
+  "summary": {
+    "prompts": 37,
+    "sessions": 7,
+    "sessions_note": "sesiones con prompts o turnos esta semana: hilos de trabajo + coordinadores del chat del proyecto",
+    "windows_5h": {
+      "total": 10,
+      "per_day": {
+        "lunes": 1,
+        "martes": 1,
+        "miércoles": 1,
+        "jueves": 0,
+        "viernes": 2,
+        "sábado": 2,
+        "domingo": 2
+      },
+      "sparkline": {
+        "es": [
+          {
+            "d": "L",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "M",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "X",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "J",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "V",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "S",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "D",
+            "v": 2,
+            "on": 1
+          }
+        ],
+        "en": [
+          {
+            "d": "M",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "T",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "W",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "T",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "F",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "S",
+            "v": 2,
+            "on": 1
+          },
+          {
+            "d": "S",
+            "v": 2,
+            "on": 1
+          }
+        ],
+        "max": 2
+      },
+      "before_monday": {
+        "label": "domingo anterior, desde 13:01",
+        "windows": 1,
+        "prompts": 1,
+        "shared_with_previous_report": [
+          {
+            "start": {
+              "utc": "2026-11-29T09:00:00Z",
+              "madrid": "2026-11-29T10:00:00+01:00"
+            },
+            "end": {
+              "utc": "2026-11-29T14:00:00Z",
+              "madrid": "2026-11-29T15:00:00+01:00"
+            },
+            "prompts_in_this_report": 0
+          }
+        ],
+        "note": "ventanas del domingo anterior al lunes; cuentan en total pero no en per_day ni en sparkline. Las de shared_with_previous_report empezaron antes de --desde, ya están en el informe anterior y no se cuentan aquí"
+      },
+      "method": "una ventana por cada valor distinto de five_hour.resetsAt en los rate_limit_event; los prompts que no caen en ninguna se agrupan en ventanas inferidas desde su hora en punto"
+    },
+    "prompts_per_window": 3.7,
+    "first_timestamp": {
+      "utc": "2026-11-29T20:58:26Z",
+      "madrid": "2026-11-29T21:58:26+01:00"
+    },
+    "last_timestamp": {
+      "utc": "2026-12-06T16:51:44Z",
+      "madrid": "2026-12-06T17:51:44+01:00"
+    },
+    "days_without_activity": [
+      "jueves"
+    ],
+    "days_not_yet_elapsed": [],
+    "weekly_quota": {
+      "exhausted": false,
+      "warning": false,
+      "seven_day_utilization_max": 0.39,
+      "statuses_seen": [
+        "allowed"
+      ],
+      "periods": [
+        {
+          "resets_at": {
+            "utc": "2026-12-05T20:00:00Z",
+            "madrid": "2026-12-05T21:00:00+01:00"
+          },
+          "seven_day_utilization_max": 0.39,
+          "statuses_seen": [],
+          "warning": false,
+          "exhausted": false,
+          "events_from": "2026-11-29T12:01:37.288640Z",
+          "events_to": "2026-12-05T16:08:32.303488Z"
+        },
+        {
+          "resets_at": {
+            "utc": "2026-12-12T20:00:00Z",
+            "madrid": "2026-12-12T21:00:00+01:00"
+          },
+          "seven_day_utilization_max": 0.07,
+          "statuses_seen": [],
+          "warning": false,
+          "exhausted": false,
+          "events_from": "2026-12-05T23:27:21.501225Z",
+          "events_to": "2026-12-06T16:51:52.985644Z"
+        }
+      ],
+      "overage_used": false,
+      "five_hour_limit_reached": [],
+      "note": "allowed_warning = aviso de uso alto, no agotada; exhausted solo si el límite semanal llegó al 100 % o lo rechazó. Los rechazos del límite de 5 h van en five_hour_limit_reached"
+    },
+    "prs_merged": 8,
+    "prs_merged_by_repo": {
+      "guilu/skynet": 8
+    },
+    "prs_open": 1,
+    "prs_cumulative_skynet": 193,
+    "lines": {
+      "added": 7436,
+      "removed": 1246,
+      "files_changed_net": {
+        "files": 92,
+        "added": 7029,
+        "removed": 839,
+        "note": "git diff de main del domingo 29 a las 12:01 UTC (b551a69, tras la #355) → main del domingo 6 (5e2aa2b, tras la #366)"
+      }
+    },
+    "flyway_migrations": {
+      "range": null,
+      "added": [],
+      "engine": "Flyway / PostgreSQL"
+    },
+    "issues_closed": 2,
+    "milestones_closed": 2,
+    "deploys_to_production": null,
+    "cost_usd_week_estimate": 109.3
+  },
+  "windows_5h": [
+    {
+      "start": {
+        "utc": "2026-11-29T09:00:00Z",
+        "madrid": "2026-11-29T10:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-29T14:00:00Z",
+        "madrid": "2026-11-29T15:00:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 0,
+      "utilization_5h_max": 0.33,
+      "utilization_7d_max": 0.06,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEY2qVnJTsMbyh8EMTt"
+      ],
+      "source": "rate_limit_event",
+      "shared_with_previous_report": true
+    },
+    {
+      "start": {
+        "utc": "2026-11-29T17:30:00Z",
+        "madrid": "2026-11-29T18:30:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-29T22:30:00Z",
+        "madrid": "2026-11-29T23:30:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 1,
+      "utilization_5h_max": 0.3,
+      "utilization_7d_max": 0.1,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR",
+        "session_01PyBwEY2qVnJTsMbyh8EMTt"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": true
+    },
+    {
+      "start": {
+        "utc": "2026-11-30T06:40:00Z",
+        "madrid": "2026-11-30T07:40:00+01:00"
+      },
+      "end": {
+        "utc": "2026-11-30T11:40:00Z",
+        "madrid": "2026-11-30T12:40:00+01:00"
+      },
+      "weekday": "lunes",
+      "prompts": 3,
+      "utilization_5h_max": 0.14,
+      "utilization_7d_max": 0.12,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-01T21:40:00Z",
+        "madrid": "2026-12-01T22:40:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-02T02:40:00Z",
+        "madrid": "2026-12-02T03:40:00+01:00"
+      },
+      "weekday": "martes",
+      "prompts": 5,
+      "utilization_5h_max": 0.16,
+      "utilization_7d_max": 0.14,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-02T18:00:00Z",
+        "madrid": "2026-12-02T19:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-02T23:00:00Z",
+        "madrid": "2026-12-03T00:00:00+01:00"
+      },
+      "weekday": "miércoles",
+      "prompts": 5,
+      "utilization_5h_max": 0.26,
+      "utilization_7d_max": 0.18,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-04T11:10:00Z",
+        "madrid": "2026-12-04T12:10:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-04T16:10:00Z",
+        "madrid": "2026-12-04T17:10:00+01:00"
+      },
+      "weekday": "viernes",
+      "prompts": 4,
+      "utilization_5h_max": 0.22,
+      "utilization_7d_max": 0.21,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEWTw4Hw2YGyRFgFeHY",
+        "session_01PyBwEXbBADKS5hr85yketR",
+        "session_01PyBwEYwBiLCeyhMg1m7Hjf"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-04T19:40:00Z",
+        "madrid": "2026-12-04T20:40:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-05T00:40:00Z",
+        "madrid": "2026-12-05T01:40:00+01:00"
+      },
+      "weekday": "viernes",
+      "prompts": 8,
+      "utilization_5h_max": 0.78,
+      "utilization_7d_max": 0.31,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXbBADKS5hr85yketR"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-05T08:40:00Z",
+        "madrid": "2026-12-05T09:40:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-05T13:40:00Z",
+        "madrid": "2026-12-05T14:40:00+01:00"
+      },
+      "weekday": "sábado",
+      "prompts": 4,
+      "utilization_5h_max": 0.29,
+      "utilization_7d_max": 0.35,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEVCQdJ7pVGWEA8MLSy",
+        "session_01PyBwEX154ki1nZuk4gQbDX",
+        "session_01PyBwEXbBADKS5hr85yketR",
+        "session_01PyBwEYwBiLCeyhMg1m7Hjf"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-05T13:40:00Z",
+        "madrid": "2026-12-05T14:40:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-05T18:40:00Z",
+        "madrid": "2026-12-05T19:40:00+01:00"
+      },
+      "weekday": "sábado",
+      "prompts": 3,
+      "utilization_5h_max": 0.33,
+      "utilization_7d_max": 0.39,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEVCQdJ7pVGWEA8MLSy",
+        "session_01PyBwEX154ki1nZuk4gQbDX"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-05T23:20:00Z",
+        "madrid": "2026-12-06T00:20:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-06T04:20:00Z",
+        "madrid": "2026-12-06T05:20:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 3,
+      "utilization_5h_max": 0.51,
+      "utilization_7d_max": 0.07,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEX154ki1nZuk4gQbDX"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-06T16:50:00Z",
+        "madrid": "2026-12-06T17:50:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-06T21:50:00Z",
+        "madrid": "2026-12-06T22:50:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 1,
+      "utilization_5h_max": 0.01,
+      "utilization_7d_max": 0.07,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEXALukJxMNknBDmxdy"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    }
+  ],
+  "unavailable": [
+    {
+      "item": "skills_used",
+      "why": "Los registros a los que llego no listan las herramientas ni las skills invocadas por turno."
+    },
+    {
+      "item": "deploys_to_production",
+      "why": "No hay despliegues registrados en estas sesiones; Hermes despliega las PRs fuera de ellas."
+    },
+    {
+      "item": "engram",
+      "why": "Las sesiones en la nube no usan Engram."
+    },
+    {
+      "item": "periodo ampliado",
+      "why": "El informe empieza el domingo 29 a las 12:01 UTC, donde terminó el de la semana anterior."
+    },
+    {
+      "item": "coordinadores sin localizar",
+      "why": "Del domingo 29 a las 17:46 UTC al jueves 4 a las 11:10 UTC, y del viernes 5 a las 16:08 UTC al domingo 6 a las 16:51 UTC, el chat lo atendieron coordinadores que no aparecen como padre de ningún hilo; su uso y coste no están. Cinco mensajes de Diego en el chat quedan sin sesión."
+    },
+    {
+      "item": "Antigravity",
+      "why": "Las PRs de ramas antigravity/ (#357 fusionada, #358 cerrada) se hicieron con Antigravity en el Mac de Diego; su uso no está aquí."
+    },
+    {
+      "item": "uso de esta sesión",
+      "why": "La sesión que genera el fichero no se incluye en los totales."
+    },
+    {
+      "item": "lo posterior a la hora de generación",
+      "why": "El informe se generó el domingo 6 por la tarde a petición de Diego; la #371 (CV-C) sigue abierta."
+    }
+  ],
+  "digest_markdown": "# Semana 2026-11-30 (Europe/Madrid) · desde 2026-11-29 13:01\n\n## skynet\n\n- 2026-11-29 21:58 · Chat del proyecto · hay 2 PRs abiertas las 356 y 357, mira como tengo que fusionarlas (en que orden) para que se integre todo en main\n- 2026-11-30 07:44 · Chat del proyecto · si\n- 2026-11-30 07:55 · Chat del proyecto · ahora revisa la 358 a ver si se puede fusionar\n- 2026-11-30 07:58 · Chat del proyecto · dame el prompt para antigravity\n- 2026-12-01 22:40 · Hacer pequeños cambios rápidos en el frontend · Cómo van las PRs\n- 2026-12-01 22:41 · Hacer pequeños cambios rápidos en el frontend · Si\n- 2026-12-01 22:43 · Hacer pequeños cambios rápidos en el frontend · Puedes lanzar npm run dev en la carpeta web y así ver el estudio html?\n- 2026-12-01 22:45 · Hacer pequeños cambios rápidos en el frontend · El Estado de pensando se ve muchas veces y me parece un poco soso, vamos a mejorarlo, dame opciones para que el estado Pensado se más espectacular u fluido\n- 2026-12-01 22:47 · Hacer pequeños cambios rápidos en el frontend · Vamos con la recomendada la 1 con la 3\n- 2026-12-02 19:06 · Hacer pequeños cambios rápidos en el frontend · separa un poco más las burbujas de pensando\n- 2026-12-02 20:54 · Chat del proyecto · Entonces se pueden fusionar?\n- 2026-12-02 20:59 · Hacer pequeños cambios rápidos en el frontend · Ya no sé qué más cosas hacer en skyny en la web, dame opciones chulas para que skyny tome protagonismo cuando navegues por la web y se estén ejecutando los workflows\n- 2026-12-02 21:04 · Hacer pequeños cambios rápidos en el frontend · Me parecen bien pero lo de los bocadillos no hace falta pues skyny ya puede mostrar scroll de texto en su pantalla, la barra de progreso debajo me parece bien pero me gustaría ver cómo hacemos como si fuera un tubo 3D que se llena poco a poco como si fuera líquido…. Y hay que quitar el cartel para girar que está visible siempre quizás que esté siempre invisible y se vea cuando hagas click en él o cuando arrastres, que se vea solo el icono y no el texto y en unos segundos que se vuelva a ocultar\n- 2026-12-02 21:48 · Hacer pequeños cambios rápidos en el frontend · En la pantalla de ajustes del companion que el skyny flotante se marche, y que en mobile el panel donde está el skyny se quede fixed para poder cambiar de estado y verlo a la vez, que si no hay que hacer scroll para cambiar estado y no se ve.  Que skyny pase por todos los estados cuando está parado sin hacer nada Confunde y parece que están pasando cosas que no ocurren, eso vamos a quitarlo. Y queremos poder cambiar el color de skyny en el estado reposo.\n- 2026-12-04 12:10 · Chat del proyecto · Nos queda alguna funcionalidad de skyny para desarrollar?\n- 2026-12-04 12:11 · Chat del proyecto · Vamos a por ellas una por una\n- 2026-12-04 13:43 · Hacer pequeños cambios rápidos en el frontend · fusiona\n- 2026-12-04 13:59 · Hacer pequeños cambios rápidos en el frontend · en la pagina de la ejecución de un workflow me sobra el panel con el resultado de la ejecución que sale skyny, Porque ya tenemos al skyny flotante y el resultado explicado arriba. Vamos a quitarlo\n- 2026-12-04 20:49 · Hacer pequeños cambios rápidos en el frontend · ya lo he probado funcionando... que más funcionalidades añadimos a skyny, hazme una lista de lo que tenemos y lo que podríamos poner\n- 2026-12-04 21:02 · Hacer pequeños cambios rápidos en el frontend · Oh! me gustan todos, vamos a ir haciendo uno por uno...\n- 2026-12-04 21:20 · Hacer pequeños cambios rápidos en el frontend · sigue con la 1, lo fusionamos todo al final\n- 2026-12-04 22:49 · Hacer pequeños cambios rápidos en el frontend · No me queda claro donde se abriria la tarjeta de comandos... puedo ver un ejemplo?\n- 2026-12-04 23:03 · Hacer pequeños cambios rápidos en el frontend · vale, pues vamos a hacerlo así, viendo la captura, no me gusta como queda el tubo de progreso que hay bajo....vamos a probar que el progreso se vea en el visor de skyny, como una matriz de puntos donde vaya subiendo el progreso de abajo a arriba. Podemos alternar el texto y el progreso igual que se alterna el texto y los ojos. Enseñame como quedaría\n- 2026-12-04 23:37 · Hacer pequeños cambios rápidos en el frontend · veo el visor pero no veo que avance nada, debería de verse como se va llenando\n- 2026-12-04 23:40 · Hacer pequeños cambios rápidos en el frontend · estoy lanzando un workflow de revisión de seguridad y a lo mejor lo que no sabe cuando va a terminar y por eso no indica progreso en la matriz de puntos\n- 2026-12-04 23:43 · Hacer pequeños cambios rápidos en el frontend · por cierto solo estoy viendo los estados ejecutando y Pensando cuando mira todos estos eventos:  1.  23:37:32`artifact.created`Artefacto changes.json (325 B) 2. 23:37:32`stage.risk.assessed`revisar: Nivel 0: sin cambios 3. 23:37:32`run.risk.raised`Riesgo de la ejecución: a 0 por revisar 4. 23:37:32`agent.workspace.ready`Worktree listo en la rama skynet/aka-4/e0422fc1 5. 23:37:35`agent.session.started`Sesión iniciada 6. 23:37:35`agent.status.changed`Arrancando → Pensando 7. 23:37:35`agent.message.received`Mensaje: {\"summary\":\"He confirmado dos patrones importantes: la mayoría de tests web invocan controladores directamente y no atr… 8. ▸23:37:45`agent.tool.started`mcp__skynet_memoria__mem_session_summary 9. 23:37:45`memory.created`Memoria: «Sesión: Revisar los tests del repositorio para AKA-4 con foco en seguridad, sin modificar archivos.» guardada 10. ▸23:37:48`agent.tool.started`Bash: find . -maxdepth 4 -not -path '*/.*' -not -path './frontend/node_modules*' -not -path './backend/bu… 11. ▸23:37:49`agent.tool.started`Bash: /usr/bin/bash -lc 'git status --short; git rev-parse HEAD' 12. ▸23:37:54`agent.tool.started`2 comandos · 8 eventos 13. ▸23:38:07`agent.tool.started`read_file ×6 · 24 eventos 14. 23:38:14`agent.message.received`Mensaje: {\"summary\":\"Revisión estática completada sobre `c4e20961cb9df408553a932f76cfedf2560a8954`; repositorio limpio y sin cam… 15. 23:38:14`agent.result`Resultado success · 1 turnos 16. 23:38:15`agent.quota`Cuota de Codex: 27 % de 5 h, 38 % semanal 17. 23:38:15`artifact.created`Artefacto prompt.txt (3,9 KB) 18. 23:38:15`artifact.created`Artefacto agent.ndjson (449,9 KB) 19. 23:38:15`artifact.created`Artefacto changes.json (325 B) 20. 23:38:15`stage.risk.assessed`revisar: Nivel 0: sin cambios 21. 23:38:15`agent.process.exited`Proceso terminado (código 0) 22. 23:38:15`agent.status.changed`Pensando → Completado 23. ▸23:38:19`agent.tool.started`read_file ×36 · 144 eventos 24. ▸23:39:44`agent.tool.started`Bash: find backend/src/main/java/com/akdemya/application backend/src/main/java/com/akdemya/adapter/infras… 25. ▸23:39:54`agent.tool.started`read_file ×24 · 96 eventos 26. ▸23:40:49`agent.tool.started`Bash: grep -rn \"@Query\\|createNativeQuery\\|createQuery\\|JdbcTemplate\\|EntityManager\" backend/src/main/jav… 27. ▸23:40:59`agent.tool.started`read_file ×4 · 14 eventos 28. ▸23:41:06`agent.tool.started`Bash: grep -rn \"dangerouslySetInnerHTML\\|innerHTML\\|outerHTML\\|document\\.write\\|eval(\\|new Function\\|loca… 29. ▸23:41:15`agent.tool.started`read_file ×5 · 20 eventos 30. ▾23:41:26`agent.tool.started`4 comandos · 16 eventos 31. 23:41:26`agent.tool.started`Bash: grep -rnEi \"sk_live|sk_test|pk_live|pk_test|whsec_|re_[A-Za-z0-9]{20}|gsk_[A-Za-z0-9]{20}|sk-or-[A-… 32. 23:41:33`agent.tool.started`Bash: git ls-files | grep -iE '\\.env|secret|key|pem|p12|jks|docker-compose|dist/' || true 33. 23:41:42`agent.tool.started`Bash: python3 -c ' import json with open(\"frontend/package-lock.json\") as f: lock = json.load(f) pkgs… 34. 23:41:50`agent.tool.started`Bash: python3 -c ' import json with open(\"frontend/package-lock.json\") as f: lock = json.load(f) pkgs…\n- 2026-12-05 09:47 · Hacer pequeños cambios rápidos en el frontend · fusiona\n- 2026-12-05 11:27 · Diseñar el modo puente del scouter · esto no está implementado en skynet, no?\n- 2026-12-05 11:34 · Elegir modelo y proveedor en el chat · Quiero mejorar la cortina, en modo web primero, skyny se podría ver más grande, y las conversaciones se ven muy planas y todo el texto muy seguido y poco estructurado, no sé como hacer que sea más legible toda la respuesta de skynet, y también hay que hacer mucho scroll para ir de una respuesta larga a la siguiente, igual se podría colapsar el texto, no sé si se puede elegir el modelo y también el proveedor (ya que tenemos codex, claude y agy). Propon soluciones para todo esto\n- 2026-12-05 14:27 · Elegir modelo y proveedor en el chat · si vamos con CV-A y CV-B pero si skyny queda como en esta imagen  es demasiado grande,no?\n- 2026-12-05 16:13 · Elegir modelo y proveedor en el chat · Estará bien pero no se desplegó automáticamente la 365, Hermes me dice esto:  Añade el runbook canónico docs/tests/probar-<fase>.md, con preparación, escenarios, resultados esperados y limpieza.  - Si hay más de tres escenarios interactivos, crea un driver en scripts/acceptance/ e invócalo desde el runbook. Debe ejecutar todas las comprobaciones automatizables contra el despliegue, verificar resultados concretos y devolver JSON sin secretos y un código de error si algo falla.  - Usa datos y recursos de prueba aislados y límpialos incluso si falla la ejecución. Añade pruebas del driver para éxito, fallo y limpieza.  - Identifica por separado lo que necesita revisión visual humana. No hagas pasar mocks por una aceptación real ni ejecutes acciones destructivas, publicaciones o llamadas de pago sin autorización.  - Ejecuta las pruebas y deja en la PR el comando y la evidencia real, indicando qué queda pendiente manualmente.\n- 2026-12-05 16:36 · Elegir modelo y proveedor en el chat · Fusiona la 365\n- 2026-12-05 16:56 · Elegir modelo y proveedor en el chat · En móvil la página de login tiene los inputs muy anchos y cuando toman el zoom quedan demasiado grandes perdiendo visibilidad, arreglado en esta misma PR\n- 2026-12-06 00:27 · Elegir modelo y proveedor en el chat · Fusiona\n- 2026-12-06 02:18 · Elegir modelo y proveedor en el chat · Vamos con los hitos de elegir modelo y proveedor\n- 2026-12-06 02:26 · Elegir modelo y proveedor en el chat · En los 3 proveedores uso mi suscripción, el runner tiene sesión iniciada con mi auth y simplemente tiene que enviar el modelo al cliente headless al que se pasa la ejecución, no se donde entran los límites de gasto, cuando los proveedores lo que tienen son ventanas de ejecución de 5h y semanales, cuando se llega al límite se produce un cooldown de horas y luego se restablecen los límites\n- 2026-12-06 17:51 · Chat del proyecto · Lanza el recap de la semana\n\n## Summary\n\n- prompts: 37\n- sesiones: 7\n- ventanas de 5 h: 10 (domingo anterior 1, lunes 1, martes 1, miércoles 1, jueves 0, viernes 2, sábado 2, domingo 2)\n- primera marca: 2026-11-29T21:58:26+01:00 · última: 2026-12-06T17:51:44+01:00\n- días sin actividad: jueves\n- cuota semanal agotada: no; periodo hasta 2026-12-05T21:00:00+01:00: uso máx. 0.39; periodo hasta 2026-12-12T21:00:00+01:00: uso máx. 0.07\n- límite de 5 h alcanzado: no\n- PRs fusionadas: 8 · +7436 / -1246 líneas"
+}
