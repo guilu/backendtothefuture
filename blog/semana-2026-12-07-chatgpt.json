@@ -1,0 +1,631 @@
+{
+  "schema": "recap-week/1",
+  "generated_at": {
+    "utc": "2026-12-13T12:58:37Z",
+    "madrid": "2026-12-13T13:58:37+01:00"
+  },
+  "week": {
+    "monday": "2026-12-07",
+    "yyyymmdd": "20261207",
+    "timezone": "Europe/Madrid",
+    "start": {
+      "utc": "2026-12-06T23:00:00Z",
+      "madrid": "2026-12-07T00:00:00+01:00"
+    },
+    "end_exclusive": {
+      "utc": "2026-12-13T23:00:00Z",
+      "madrid": "2026-12-14T00:00:00+01:00"
+    },
+    "covered_until": {
+      "utc": "2026-12-13T12:58:37Z",
+      "madrid": "2026-12-13T13:58:37+01:00"
+    },
+    "complete": false,
+    "start_effective": {
+      "utc": "2026-12-06T23:00:00Z",
+      "madrid": "2026-12-07T00:00:00+01:00"
+    },
+    "start_note": "Semana natural todavía en curso al generar el informe. El alcance temporal solicitado empieza el lunes 7. Los mensajes recuperados constituyen una muestra parcial."
+  },
+  "sources": {
+    "threads": "Extractos de conversaciones recuperados mediante búsquedas por intervalo y contexto visible de ChatGPT, incluido este hilo. Dot: extracto visible del 9 de diciembre.",
+    "session_events": "Sin telemetría ni exportación de mensajes.",
+    "session_meta": "Los identificadores local-* son claves de este archivo. Algunos títulos son descriptivos. Se conserva la precisión temporal disponible.",
+    "github": "Estados citados en conversaciones, sin consulta independiente del repositorio.",
+    "reference_schema": "Perfil de compatibilidad recap-week/1. projects incluye agrupaciones temáticas además de proyectos de software.",
+    "artifact_metadata": "Archivos guardados durante el periodo, usados para corroborar actividad.",
+    "links": [
+      "https://chatgpt.com/library?file_id=libfile_6b78c6122e688191be689a37bfea7182&account_id=personal"
+    ],
+    "redaction": "Versión publicada sin las conversaciones personales (imágenes, familia): se han retirado sus proyectos, sesiones, temas, decisiones y enlaces."
+  },
+  "projects": [
+    {
+      "key": "skynet",
+      "repo": "guilu/skynet",
+      "surface": "ChatGPT y Dot",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-12-09T13:31:00Z",
+            "madrid": "2026-12-09T14:31:00+01:00"
+          },
+          "session_id": "local-dot-orca",
+          "thread": "Dot · Orca y el papel de Skynet",
+          "message_id": null,
+          "text": "Explicaste que usarías Kiro CLI con Orca en el trabajo y que en tus proyectos personales ya coordinas Claude, Codex y Gemini/Antigravity desde Orca.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de Dot visible",
+          "date_madrid": "2026-12-09"
+        },
+        {
+          "at": {
+            "utc": "2026-12-09T13:35:30Z",
+            "madrid": "2026-12-09T14:35:30+01:00"
+          },
+          "session_id": "local-dot-orca",
+          "thread": "Dot · Orca y el papel de Skynet",
+          "message_id": null,
+          "text": "Planteaste mantener Skynet como experimento de fábrica de software y explorar una conexión para que funcione como interfaz entre tú y Orca.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de Dot visible",
+          "date_madrid": "2026-12-09"
+        },
+        {
+          "at": {
+            "utc": "2026-12-10T10:20:00Z",
+            "madrid": "2026-12-10T11:20:00+01:00"
+          },
+          "session_id": "local-voz-hermes",
+          "thread": "Comunicación con Hermes",
+          "message_id": null,
+          "text": "Revisaste con el asistente qué pruebas del puente GitHub–Hermes habían respondido y qué versión estaba desplegada.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-10"
+        },
+        {
+          "at": {
+            "utc": "2026-12-10T13:13:14Z",
+            "madrid": "2026-12-10T14:13:14+01:00"
+          },
+          "session_id": "local-puente-hermes",
+          "thread": "Puente general GitHub–Hermes",
+          "message_id": null,
+          "text": "Pediste que cualquier issue nueva de guilu/skynet-commands etiquetada con hermes:run se procese de forma general y reciba un comentario en la misma issue, sin aprobación manual para la prueba de texto simple.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-10"
+        },
+        {
+          "at": {
+            "utc": "2026-12-10T13:14:38Z",
+            "madrid": "2026-12-10T14:14:38+01:00"
+          },
+          "session_id": "local-puente-hermes",
+          "thread": "Puente general GitHub–Hermes",
+          "message_id": null,
+          "text": "Pediste un prompt listo para Hermes con una prueba NUBE → EBUN en la #19 y una segunda issue para comprobar que la ruta no depende del número.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "key": "recap",
+      "repo": "",
+      "surface": "ChatGPT",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-12-10T13:17:46Z",
+            "madrid": "2026-12-10T14:17:46+01:00"
+          },
+          "session_id": "local-recap-requisitos",
+          "thread": "Recap semanal y estadísticas de uso",
+          "message_id": null,
+          "text": "Comentaste el recap semanal de tus sesiones de ChatGPT, con Skynet como foco habitual.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-10"
+        },
+        {
+          "at": {
+            "utc": "2026-12-10T13:18:41Z",
+            "madrid": "2026-12-10T14:18:41+01:00"
+          },
+          "session_id": "local-recap-requisitos",
+          "thread": "Recap semanal y estadísticas de uso",
+          "message_id": null,
+          "text": "Planteaste guardar títulos, fechas, mensajes y tokens por conversación, además de estadísticas agregadas para ChatGPT, Work y Codex.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-10"
+        },
+        {
+          "at": {
+            "utc": "2026-12-13T10:26:38Z",
+            "madrid": "2026-12-13T11:26:38+01:00"
+          },
+          "session_id": "local-recap-actual",
+          "thread": "Recap de toda la actividad en ChatGPT",
+          "message_id": null,
+          "text": "Preguntaste si el recap tenía que limitarse a Skynet y si hubo prompts dentro de ese proyecto en la semana.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-13"
+        },
+        {
+          "at": {
+            "utc": "2026-12-13T10:28:10Z",
+            "madrid": "2026-12-13T11:28:10+01:00"
+          },
+          "session_id": "local-recap-actual",
+          "thread": "Recap de toda la actividad en ChatGPT",
+          "message_id": null,
+          "text": "Pediste un recap de toda tu actividad accesible del 7 al 13 de diciembre, con proyectos, chats sueltos y Dot, en JSON con digest_markdown.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "local-dot-orca",
+      "kind": "dot",
+      "title": "Dot · Orca y el papel de Skynet",
+      "thread": "Dot · Orca y el papel de Skynet",
+      "model": null,
+      "created_at": null,
+      "last_activity": {
+        "utc": "2026-12-09T13:35:30Z",
+        "madrid": "2026-12-09T14:35:30+01:00"
+      },
+      "last_activity_date_madrid": "2026-12-09",
+      "status": "cobertura parcial",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-12-09T13:31:00Z",
+            "madrid": "2026-12-09T14:31:00+01:00"
+          },
+          "session_id": "local-dot-orca",
+          "thread": "Dot · Orca y el papel de Skynet",
+          "message_id": null,
+          "text": "Explicaste que usarías Kiro CLI con Orca en el trabajo y que en tus proyectos personales ya coordinas Claude, Codex y Gemini/Antigravity desde Orca.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de Dot visible",
+          "date_madrid": "2026-12-09"
+        },
+        {
+          "at": {
+            "utc": "2026-12-09T13:35:30Z",
+            "madrid": "2026-12-09T14:35:30+01:00"
+          },
+          "session_id": "local-dot-orca",
+          "thread": "Dot · Orca y el papel de Skynet",
+          "message_id": null,
+          "text": "Planteaste mantener Skynet como experimento de fábrica de software y explorar una conexión para que funcione como interfaz entre tú y Orca.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de Dot visible",
+          "date_madrid": "2026-12-09"
+        }
+      ],
+      "first_prompt": "Explicaste que usarías Kiro CLI con Orca en el trabajo y que en tus proyectos personales ya coordinas Claude, Codex y Gemini/Antigravity desde Orca.",
+      "last_prompt": "Planteaste mantener Skynet como experimento de fábrica de software y explorar una conexión para que funcione como interfaz entre tú y Orca.",
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "Los prompts incluidos son paráfrasis de los extractos recuperados."
+      ],
+      "progress": [
+        "Identificaste que Orca ya cubre la ejecución de tus workflows personales de desarrollo."
+      ],
+      "decisions": [
+        "Mantener Skynet como experimento y explorar la integración con Orca."
+      ],
+      "pending": [
+        "Definir y, si encaja, implementar un workflow específico que conecte Skynet con Orca."
+      ],
+      "evidence": []
+    },
+    {
+      "session_id": "local-voz-hermes",
+      "kind": "chatgpt",
+      "title": "Comunicación con Hermes",
+      "thread": "Comunicación con Hermes",
+      "model": null,
+      "created_at": null,
+      "last_activity": {
+        "utc": "2026-12-10T10:20:00Z",
+        "madrid": "2026-12-10T11:20:00+01:00"
+      },
+      "last_activity_date_madrid": "2026-12-10",
+      "status": "cobertura parcial",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-12-10T10:20:00Z",
+            "madrid": "2026-12-10T11:20:00+01:00"
+          },
+          "session_id": "local-voz-hermes",
+          "thread": "Comunicación con Hermes",
+          "message_id": null,
+          "text": "Revisaste con el asistente qué pruebas del puente GitHub–Hermes habían respondido y qué versión estaba desplegada.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-10"
+        }
+      ],
+      "first_prompt": "Revisaste con el asistente qué pruebas del puente GitHub–Hermes habían respondido y qué versión estaba desplegada.",
+      "last_prompt": "Revisaste con el asistente qué pruebas del puente GitHub–Hermes habían respondido y qué versión estaba desplegada.",
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "Los prompts incluidos son paráfrasis de los extractos recuperados."
+      ],
+      "progress": [
+        "En la conversación se informó de que la prueba fija de la issue #15 devolvió PONG y de que el contenedor y el webhook estaban activos."
+      ],
+      "decisions": [],
+      "pending": [
+        "La #17 seguía sin respuesta en lo que se recuperó. La #18 figuraba como prueba preparada, sin etiqueta."
+      ],
+      "evidence": []
+    },
+    {
+      "session_id": "local-puente-hermes",
+      "kind": "chatgpt",
+      "title": "Puente general GitHub–Hermes",
+      "thread": "Puente general GitHub–Hermes",
+      "model": null,
+      "created_at": null,
+      "last_activity": {
+        "utc": "2026-12-10T13:14:38Z",
+        "madrid": "2026-12-10T14:14:38+01:00"
+      },
+      "last_activity_date_madrid": "2026-12-10",
+      "status": "cobertura parcial",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-12-10T13:13:14Z",
+            "madrid": "2026-12-10T14:13:14+01:00"
+          },
+          "session_id": "local-puente-hermes",
+          "thread": "Puente general GitHub–Hermes",
+          "message_id": null,
+          "text": "Pediste que cualquier issue nueva de guilu/skynet-commands etiquetada con hermes:run se procese de forma general y reciba un comentario en la misma issue, sin aprobación manual para la prueba de texto simple.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-10"
+        },
+        {
+          "at": {
+            "utc": "2026-12-10T13:14:38Z",
+            "madrid": "2026-12-10T14:14:38+01:00"
+          },
+          "session_id": "local-puente-hermes",
+          "thread": "Puente general GitHub–Hermes",
+          "message_id": null,
+          "text": "Pediste un prompt listo para Hermes con una prueba NUBE → EBUN en la #19 y una segunda issue para comprobar que la ruta no depende del número.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-10"
+        }
+      ],
+      "first_prompt": "Pediste que cualquier issue nueva de guilu/skynet-commands etiquetada con hermes:run se procese de forma general y reciba un comentario en la misma issue, sin aprobación manual para la prueba de texto simple.",
+      "last_prompt": "Pediste un prompt listo para Hermes con una prueba NUBE → EBUN en la #19 y una segunda issue para comprobar que la ruta no depende del número.",
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "Los prompts incluidos son paráfrasis de los extractos recuperados."
+      ],
+      "progress": [
+        "Se redactó el prompt de implementación y comprobación. En un estado de Hermes compartido después se informó de que el adaptador aislado devolvió EBUN y de que una reentrega simulada con respuesta perdida no repitió la publicación."
+      ],
+      "decisions": [
+        "Mantener el disparador general hermes:run y devolver la respuesta en la issue que originó la petición."
+      ],
+      "pending": [
+        "Verificar reinicio real, recuperación y exclusión entre workers, integrar y comprobar el servicio completo y activar el modo general. El estado compartido indicaba que el despliegue seguía pendiente."
+      ],
+      "evidence": []
+    },
+    {
+      "session_id": "local-recap-requisitos",
+      "kind": "chatgpt",
+      "title": "Recap semanal y estadísticas de uso",
+      "thread": "Recap semanal y estadísticas de uso",
+      "model": null,
+      "created_at": null,
+      "last_activity": {
+        "utc": "2026-12-10T13:18:41Z",
+        "madrid": "2026-12-10T14:18:41+01:00"
+      },
+      "last_activity_date_madrid": "2026-12-10",
+      "status": "cobertura parcial",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-12-10T13:17:46Z",
+            "madrid": "2026-12-10T14:17:46+01:00"
+          },
+          "session_id": "local-recap-requisitos",
+          "thread": "Recap semanal y estadísticas de uso",
+          "message_id": null,
+          "text": "Comentaste el recap semanal de tus sesiones de ChatGPT, con Skynet como foco habitual.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-10"
+        },
+        {
+          "at": {
+            "utc": "2026-12-10T13:18:41Z",
+            "madrid": "2026-12-10T14:18:41+01:00"
+          },
+          "session_id": "local-recap-requisitos",
+          "thread": "Recap semanal y estadísticas de uso",
+          "message_id": null,
+          "text": "Planteaste guardar títulos, fechas, mensajes y tokens por conversación, además de estadísticas agregadas para ChatGPT, Work y Codex.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-10"
+        }
+      ],
+      "first_prompt": "Comentaste el recap semanal de tus sesiones de ChatGPT, con Skynet como foco habitual.",
+      "last_prompt": "Planteaste guardar títulos, fechas, mensajes y tokens por conversación, además de estadísticas agregadas para ChatGPT, Work y Codex.",
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "Los prompts incluidos son paráfrasis de los extractos recuperados."
+      ],
+      "progress": [
+        "Se recuperaron los requisitos planteados para el seguimiento semanal."
+      ],
+      "decisions": [],
+      "pending": [
+        "Comprobar qué informes y métricas se pueden obtener con una fuente verificable."
+      ],
+      "evidence": [
+        {
+          "title": "Recap de la semana anterior, consultado como referencia de formato",
+          "url": "https://chatgpt.com/library?file_id=libfile_6b78c6122e688191be689a37bfea7182&account_id=personal"
+        }
+      ]
+    },
+    {
+      "session_id": "local-recap-actual",
+      "kind": "chatgpt",
+      "title": "Recap de toda la actividad en ChatGPT",
+      "thread": "Recap de toda la actividad en ChatGPT",
+      "model": null,
+      "created_at": null,
+      "last_activity": {
+        "utc": "2026-12-13T10:28:10Z",
+        "madrid": "2026-12-13T11:28:10+01:00"
+      },
+      "last_activity_date_madrid": "2026-12-13",
+      "status": "cobertura parcial",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-12-13T10:26:38Z",
+            "madrid": "2026-12-13T11:26:38+01:00"
+          },
+          "session_id": "local-recap-actual",
+          "thread": "Recap de toda la actividad en ChatGPT",
+          "message_id": null,
+          "text": "Preguntaste si el recap tenía que limitarse a Skynet y si hubo prompts dentro de ese proyecto en la semana.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-13"
+        },
+        {
+          "at": {
+            "utc": "2026-12-13T10:28:10Z",
+            "madrid": "2026-12-13T11:28:10+01:00"
+          },
+          "session_id": "local-recap-actual",
+          "thread": "Recap de toda la actividad en ChatGPT",
+          "message_id": null,
+          "text": "Pediste un recap de toda tu actividad accesible del 7 al 13 de diciembre, con proyectos, chats sueltos y Dot, en JSON con digest_markdown.",
+          "text_kind": "paraphrase",
+          "timestamp_precision": "segundo",
+          "source_quality": "extracto de conversación recuperado",
+          "date_madrid": "2026-12-13"
+        }
+      ],
+      "first_prompt": "Preguntaste si el recap tenía que limitarse a Skynet y si hubo prompts dentro de ese proyecto en la semana.",
+      "last_prompt": "Pediste un recap de toda tu actividad accesible del 7 al 13 de diciembre, con proyectos, chats sueltos y Dot, en JSON con digest_markdown.",
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": null,
+      "usage_this_week": null,
+      "turns": null,
+      "rate_limit_windows_seen": [],
+      "notes": [
+        "Los prompts incluidos son paráfrasis de los extractos recuperados."
+      ],
+      "progress": [
+        "Se encontraron conversaciones sobre Skynet durante la semana. La pertenencia al proyecto de ChatGPT no pudo verificarse."
+      ],
+      "decisions": [
+        "Ampliar el alcance a toda la actividad accesible en ChatGPT."
+      ],
+      "pending": [
+        "El inventario completo requeriría acceso a todo el historial del periodo."
+      ],
+      "evidence": []
+    }
+  ],
+  "prs": {
+    "merged": [],
+    "note": "Sin inventario verificado de PRs para este periodo."
+  },
+  "issues_closed": [],
+  "milestones_closed": [],
+  "dead_ends": [
+    {
+      "at": null,
+      "session_id": "local-puente-hermes",
+      "pr": null,
+      "what": "Activación de la escucha general",
+      "detail": "Hermes informó de una posible carrera durante el arranque y la recuperación, además de la falta de una prueba de reinicio real.",
+      "outcome": "Modo general pendiente en el último estado compartido."
+    }
+  ],
+  "decisions": [
+    {
+      "at": {
+        "utc": "2026-12-09T13:35:30Z",
+        "madrid": "2026-12-09T14:35:30+01:00"
+      },
+      "what": "Mantener Skynet como experimento y explorar la integración con Orca.",
+      "by": "Diego",
+      "thread": "Dot · Orca y el papel de Skynet"
+    },
+    {
+      "at": {
+        "utc": "2026-12-10T13:14:38Z",
+        "madrid": "2026-12-10T14:14:38+01:00"
+      },
+      "what": "Mantener el disparador general hermes:run y devolver la respuesta en la issue que originó la petición.",
+      "by": "Diego",
+      "thread": "Puente general GitHub–Hermes"
+    },
+    {
+      "at": {
+        "utc": "2026-12-13T10:28:10Z",
+        "madrid": "2026-12-13T11:28:10+01:00"
+      },
+      "what": "Ampliar el alcance a toda la actividad accesible en ChatGPT.",
+      "by": "Diego",
+      "thread": "Recap de toda la actividad en ChatGPT"
+    }
+  ],
+  "summary": {
+    "prompts": null,
+    "sessions": null,
+    "reconstructed_topics": 4,
+    "recovered_prompt_texts": 0,
+    "note": "Los totales de prompts y sesiones son desconocidos. recovered_prompt_texts cuenta textos literales incluidos. Los extractos se presentan como paráfrasis. Las cifras de grupos y extractos incluyen conversaciones personales retiradas de esta versión.",
+    "windows_5h": null,
+    "prs_merged": null,
+    "additions": null,
+    "deletions": null,
+    "weekly_quota": null,
+    "recovered_conversation_groups": 8,
+    "recovered_user_message_excerpts": 15,
+    "observed_dates_madrid": [
+      "2026-12-07",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-13"
+    ]
+  },
+  "windows_5h": [],
+  "unavailable": [
+    {
+      "item": "Historial completo de ChatGPT y pertenencia formal a proyectos",
+      "why": "La consulta de proyectos e hilos no estuvo disponible. La búsqueda de conversaciones devuelve extractos. No se puede confirmar el total de chats y prompts ni si alguno pertenecía al proyecto Skynet."
+    },
+    {
+      "item": "Cobertura completa de Dot",
+      "why": "El buscador específico de Dot no estuvo disponible. Se incorporó el extracto de Orca del 9 de diciembre visible en el contexto."
+    },
+    {
+      "item": "8, 11 y 12 de diciembre",
+      "why": "No se recuperaron conversaciones fechadas en esos días. Los huecos no prueban ausencia de actividad."
+    },
+    {
+      "item": "Telemetría y transcripciones",
+      "why": "No se dispone de exportación, transcripciones completas ni métricas verificadas de tokens, coste, cuota o ventanas de cinco horas."
+    },
+    {
+      "item": "GitHub y despliegue",
+      "why": "Las pruebas y los estados de issues citados proceden de las conversaciones. No se contrastaron directamente PRs, issues, hitos ni despliegue."
+    }
+  ],
+  "topics": [
+    {
+      "key": "skynet",
+      "title": "Skynet, Orca y Hermes",
+      "sessions": [
+        "local-dot-orca",
+        "local-voz-hermes",
+        "local-puente-hermes"
+      ],
+      "progress": [
+        "Identificaste que Orca ya cubre la ejecución de tus workflows personales de desarrollo.",
+        "En la conversación se informó de que la prueba fija de la issue #15 devolvió PONG y de que el contenedor y el webhook estaban activos.",
+        "Se redactó el prompt de implementación y comprobación. En un estado de Hermes compartido después se informó de que el adaptador aislado devolvió EBUN y de que una reentrega simulada con respuesta perdida no repitió la publicación."
+      ],
+      "decisions": [
+        "Mantener Skynet como experimento y explorar la integración con Orca.",
+        "Mantener el disparador general hermes:run y devolver la respuesta en la issue que originó la petición."
+      ],
+      "pending": [
+        "Definir y, si encaja, implementar un workflow específico que conecte Skynet con Orca.",
+        "La #17 seguía sin respuesta en lo que se recuperó. La #18 figuraba como prueba preparada, sin etiqueta.",
+        "Verificar reinicio real, recuperación y exclusión entre workers, integrar y comprobar el servicio completo y activar el modo general. El estado compartido indicaba que el despliegue seguía pendiente."
+      ]
+    },
+    {
+      "key": "recap",
+      "title": "Recap y seguimiento del uso de asistentes",
+      "sessions": [
+        "local-recap-requisitos",
+        "local-recap-actual"
+      ],
+      "progress": [
+        "Se recuperaron los requisitos planteados para el seguimiento semanal.",
+        "Se encontraron conversaciones sobre Skynet durante la semana. La pertenencia al proyecto de ChatGPT no pudo verificarse."
+      ],
+      "decisions": [
+        "Ampliar el alcance a toda la actividad accesible en ChatGPT."
+      ],
+      "pending": [
+        "Comprobar qué informes y métricas se pueden obtener con una fuente verificable.",
+        "El inventario completo requeriría acceso a todo el historial del periodo."
+      ]
+    }
+  ],
+  "digest_markdown": "# Recap de ChatGPT · 7–13 de diciembre de 2026\n\nCorte del domingo 13 a las 13:58 de Madrid. La semana seguía en curso y la cobertura del historial es parcial.\n\n## Skynet, Orca y Hermes\n\n- **9 dic. · Dot.** Explicaste que ya lanzas tus workflows desde Orca. Decidiste mantener Skynet como experimento de fábrica de software y explorar que sirva de interfaz con Orca.\n\n- **10 dic. · GitHub y Hermes.** Pediste que `hermes:run` procese cualquier issue nueva y publique la respuesta en la propia issue. La #15 había devuelto `PONG` según lo comentado. Se preparó una prueba `NUBE → EBUN` para la #19 y otra issue. Hermes informó de que `EBUN` funcionó en el adaptador aislado. Quedaron pendientes el reinicio real, la exclusión entre workers y la verificación del servicio completo antes de activar la ruta general.\n\n## Recap semanal\n\n- **10 y 13 dic.** Planteaste guardar más detalle por conversación y estadísticas de uso. Después ampliaste el alcance del recap a todos los proyectos, chats sueltos y Dot.\n\n## Cobertura\n\nSe revisaron extractos de conversaciones de ChatGPT, un extracto de Dot y metadatos de archivos asociados. Se recuperó actividad fechada los días 7, 9, 10 y 13. El inventario de proyectos, los días 8, 11 y 12, los totales de uso y el estado de GitHub quedan sin verificar."
+}

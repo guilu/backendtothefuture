@@ -1,0 +1,1254 @@
+{
+  "schema": "recap-week/1",
+  "generated_at": {
+    "utc": "2026-12-13T16:23:25Z",
+    "madrid": "2026-12-13T17:23:25+01:00"
+  },
+  "week": {
+    "monday": "2026-12-07",
+    "yyyymmdd": "20261207",
+    "timezone": "Europe/Madrid",
+    "start": {
+      "utc": "2026-12-06T23:00:00Z",
+      "madrid": "2026-12-07T00:00:00+01:00"
+    },
+    "end_exclusive": {
+      "utc": "2026-12-13T23:00:00Z",
+      "madrid": "2026-12-14T00:00:00+01:00"
+    },
+    "covered_until": {
+      "utc": "2026-12-13T16:23:25Z",
+      "madrid": "2026-12-13T17:23:25+01:00"
+    },
+    "complete": false,
+    "start_effective": {
+      "utc": "2026-12-06T17:04:15Z",
+      "madrid": "2026-12-06T18:04:15+01:00"
+    },
+    "start_note": "el periodo empieza antes del lunes para recoger lo que quedó fuera del informe anterior"
+  },
+  "sources": {
+    "threads": "hilos y chat del proyecto (mensajes de Diego con su hora)",
+    "session_events": "rate_limit_event y result de cada sesión (list_events)",
+    "session_meta": "get_session (uso acumulado, modelo, fechas)",
+    "github": "gh api REST (pulls, issues, milestones) de guilu/skynet, guilu/forma y guilu/casa-nueva; git log/diff de main de skynet para el diff neto"
+  },
+  "projects": [
+    {
+      "key": "skynet",
+      "repo": "guilu/skynet",
+      "surface": "Claude (proyecto «Skynet», sesiones en la nube)",
+      "prompts": [
+        {
+          "at": {
+            "utc": "2026-12-06T18:09:05Z",
+            "madrid": "2026-12-06T19:09:05+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y68uXXjpsa45EaosVeSfGDHr",
+          "text": "el resumen es el siguiente: \n   ~/   19:06  ./probar-agy-mcp.sh\n== agy: 1.5.25\n== 1. Primera pregunta (headless, con el MCP del workspace)\n\n   código 1\n   conversación: (no la encuentro en la salida)\n== 2. Segunda pregunta en la misma conversación (--conversation)\n\n================ RESUMEN (pégalo en el hilo) ================\nagy: 1.5.25\nllamadas al MCP: 0 (initialize: 0, tools/list: 0)\nla palabra sale en la respuesta 1: no\nconversación reanudable: no\n--- eventos y herramientas de la respuesta 1:\n  result: 1\n  herramientas: ninguna\n  result: {\"status\": null, \"response\": null, \"denied_actions\": null}\n--- últimas líneas de error de agy (si las hay):\n\n  Waiting for authentication (timeout 60s)...\n  Or, paste the authorization code here and press Enter:\n  Error: authentication timed out.\n  error: authentication failed or timed out\n============================================================="
+        },
+        {
+          "at": {
+            "utc": "2026-12-06T18:12:14Z",
+            "madrid": "2026-12-06T19:12:14+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y66whdWZBhjV22i4kJZNjU8R",
+          "text": "he abierto agy y me he logueado. Luego ejecuto y me sale:\n== agy: 1.5.25\n== 1. Primera pregunta (headless, con el MCP del workspace)\n   código 0\n   conversación: 7c52fed0-55d4-4af4-95c6-f6d2e0cdc28b\n== 2. Segunda pregunta en la misma conversación (--conversation)\n   código 0\n\n================ RESUMEN (pégalo en el hilo) ================\nagy: 1.5.25\nllamadas al MCP: 2 (initialize: 2, tools/list: 2)\nla palabra sale en la respuesta 1: sí\nconversación reanudable: sí\nla palabra sale en la respuesta 2: sí\n--- eventos y herramientas de la respuesta 1:\n  init: 1\n  step_update: 8\n  result: 1\n  herramientas: call_mcp_tool, read_file\n  result: {\"status\": null, \"response\": null, \"denied_actions\": null}\n--- últimas líneas de error de agy (si las hay):\n============================================================="
+        },
+        {
+          "at": {
+            "utc": "2026-12-12T17:13:51Z",
+            "madrid": "2026-12-12T18:13:51+01:00"
+          },
+          "session_id": null,
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6HWFRsJZidgvYwUhjvWMoJg",
+          "text": "la skill del recap es solo para el proyecto skynet?"
+        },
+        {
+          "at": {
+            "utc": "2026-12-13T09:11:26Z",
+            "madrid": "2026-12-13T10:11:26+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6PMkj6wqqCCgcDo3pP1AFnC",
+          "text": "el ancho de la barra lateral izquierda (que contiene las conversaciones) y tambien el ancho d ela conversación en la vista web puede ser más grande. En la barra izquierda podemos evitar el scroll horizontal, permitiendo 2 líneas por conversación y una elipsis al final de la segunda linea si todavía hay más.\nSobre el ancho de la seccion lateral y la seccion de la conversación no sé si está en % o fijo, vamos a probar un par de tamaños, enseñame bocetos y decidimos\n\n[Adjuntos: image.png, image.png]"
+        },
+        {
+          "at": {
+            "utc": "2026-12-13T09:22:27Z",
+            "madrid": "2026-12-13T10:22:27+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6FtPvm5rchHoZQzt5s2sJG9",
+          "text": "fusiona"
+        },
+        {
+          "at": {
+            "utc": "2026-12-13T09:40:41Z",
+            "madrid": "2026-12-13T10:40:41+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6XQNK82GXST3uoxnxWQBi8B",
+          "text": "acabo de fusionarla yo manualmente"
+        },
+        {
+          "at": {
+            "utc": "2026-12-13T09:41:53Z",
+            "madrid": "2026-12-13T10:41:53+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6TS7cEJbf1PHsSuFUFuFnGX",
+          "text": "recuerdame que era CV-E"
+        },
+        {
+          "at": {
+            "utc": "2026-12-13T09:45:15Z",
+            "madrid": "2026-12-13T10:45:15+01:00"
+          },
+          "session_id": "session_01PyBwEYt6vF4sH2WPEu9Laf",
+          "thread": "Separar el filtro de Proyecto en Trabajos",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y699RPYawBFxHX8ZTBi3GwB3",
+          "text": "Hay una pequeña pega de UI en la pagina de Trabajos. NO hay espacio entre el combo de Proyectos y el panel con el resultado de los trabajos. Hay que darle un poco de padding\n\n[Adjuntos: image.png, image.png]"
+        },
+        {
+          "at": {
+            "utc": "2026-12-13T10:04:02Z",
+            "madrid": "2026-12-13T11:04:02+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y61wmebbFarprsmJ6atjP3NP",
+          "text": "fusiona"
+        },
+        {
+          "at": {
+            "utc": "2026-12-13T12:56:43Z",
+            "madrid": "2026-12-13T13:56:43+01:00"
+          },
+          "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+          "thread": "Elegir modelo y proveedor en el chat",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y64QRCjUHan85LBjK4v15dw5",
+          "text": "fusiona"
+        },
+        {
+          "at": {
+            "utc": "2026-12-13T16:16:28Z",
+            "madrid": "2026-12-13T17:16:28+01:00"
+          },
+          "session_id": "session_01PyBwEW2yPBiTiBhzUCZHZm",
+          "thread": "Chat del proyecto",
+          "message_id": "cmsg_01FF2SWhWNaR6RyBSpGvb6Y6SNaTB2YpQHzTc8CyURUiUD",
+          "text": "Puedes generar el recap de la semana pero añadiendo todos los proyectos? Skynet,Homelab,Casa Nueva y Forma?"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "kind": "hilo",
+      "title": "Elegir modelo y proveedor en el chat",
+      "thread": "Elegir modelo y proveedor en el chat",
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-12-05T10:34:58Z",
+        "madrid": "2026-12-05T11:34:58+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-12-13T12:57:17Z",
+        "madrid": "2026-12-13T13:57:17+01:00"
+      },
+      "status": "completada (hito CV cerrado)",
+      "prompts": 8,
+      "first_prompt": {
+        "utc": "2026-12-06T18:09:05Z",
+        "madrid": "2026-12-06T19:09:05+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-12-13T12:56:43Z",
+        "madrid": "2026-12-13T13:56:43+01:00"
+      },
+      "prs": [
+        371,
+        372,
+        373,
+        375
+      ],
+      "agent_replies": 37,
+      "usage_session_total": {
+        "cost_usd": 56.31,
+        "input_tokens": 67215,
+        "output_tokens": 397138,
+        "cache_read_tokens": 146692064,
+        "cache_write_tokens": 2328636
+      },
+      "usage_this_week": {
+        "cost_usd": 14.6299,
+        "input": 2355,
+        "output": 65577,
+        "cache_read": 36285238,
+        "cache_write": 756538,
+        "thinking": 6477,
+        "models": [
+          "claude-haiku-5-5",
+          "claude-opus-5-5"
+        ]
+      },
+      "turns": {
+        "turns_total": 20,
+        "turns_by_origin": {
+          "human": 7,
+          "task-notification": 13
+        },
+        "turns_with_error": [],
+        "active_time_ms": 1725073,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1796593800,
+        1797165000,
+        1797184200
+      ],
+      "notes": "uso acumulado desde el 5 dic; el de la semana sale de los eventos"
+    },
+    {
+      "session_id": "session_01PyBwEYt6vF4sH2WPEu9Laf",
+      "kind": "hilo",
+      "title": "Separar el filtro de Proyecto en Trabajos",
+      "thread": "Separar el filtro de Proyecto en Trabajos",
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-12-13T09:45:23Z",
+        "madrid": "2026-12-13T10:45:23+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-12-13T09:54:28Z",
+        "madrid": "2026-12-13T10:54:28+01:00"
+      },
+      "status": "PR #374 abierta",
+      "prompts": 1,
+      "first_prompt": {
+        "utc": "2026-12-13T09:45:15Z",
+        "madrid": "2026-12-13T10:45:15+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-12-13T09:45:15Z",
+        "madrid": "2026-12-13T10:45:15+01:00"
+      },
+      "prs": [
+        374
+      ],
+      "agent_replies": 1,
+      "usage_session_total": {
+        "cost_usd": 1.57,
+        "input_tokens": 79,
+        "output_tokens": 7824,
+        "cache_read_tokens": 3723649,
+        "cache_write_tokens": 79186
+      },
+      "usage_this_week": {
+        "cost_usd": 1.57,
+        "input": 79,
+        "output": 7824,
+        "cache_read": 3723649,
+        "cache_write": 79186,
+        "note": "acumulado de get_session; la sesión empezó en el periodo y sus eventos de turno suman menos (o no hay)"
+      },
+      "turns": {
+        "turns_total": 7,
+        "turns_by_origin": {
+          "desconocido": 3,
+          "human": 1,
+          "task-notification": 3
+        },
+        "turns_with_error": [],
+        "active_time_ms": 350576,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1797165000
+      ],
+      "notes": ""
+    },
+    {
+      "session_id": "session_01PyBwEXALukJxMNknBDmxdy",
+      "kind": "coordinador",
+      "title": "Project coordinator (Skynet)",
+      "thread": null,
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-12-06T16:51:43Z",
+        "madrid": "2026-12-06T17:51:43+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-12-06T18:19:02Z",
+        "madrid": "2026-12-06T19:19:02+01:00"
+      },
+      "status": "archivada",
+      "prompts": 0,
+      "first_prompt": null,
+      "last_prompt": null,
+      "prs": [],
+      "agent_replies": null,
+      "usage_session_total": {
+        "cost_usd": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cache_read_tokens": null,
+        "cache_write_tokens": null
+      },
+      "usage_this_week": {
+        "cost_usd": 0.5843,
+        "input": 12,
+        "output": 817,
+        "cache_read": 503534,
+        "cache_write": 58402,
+        "thinking": 45,
+        "models": [
+          "claude-opus-5-5"
+        ]
+      },
+      "turns": {
+        "turns_total": 6,
+        "turns_by_origin": {
+          "desconocido": 4,
+          "human": 2
+        },
+        "turns_with_error": [],
+        "active_time_ms": 13031,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1796593800
+      ],
+      "notes": "empezó antes de --desde"
+    },
+    {
+      "session_id": "session_01PyBwEW2yPBiTiBhzUCZHZm",
+      "kind": "coordinador",
+      "title": "Project coordinator (Skynet)",
+      "thread": null,
+      "model": "claude-opus-5-5",
+      "created_at": {
+        "utc": "2026-12-13T09:11:27Z",
+        "madrid": "2026-12-13T10:11:27+01:00"
+      },
+      "last_activity": {
+        "utc": "2026-12-13T16:16:41Z",
+        "madrid": "2026-12-13T17:16:41+01:00"
+      },
+      "status": "activa",
+      "prompts": 1,
+      "first_prompt": {
+        "utc": "2026-12-13T16:16:28Z",
+        "madrid": "2026-12-13T17:16:28+01:00"
+      },
+      "last_prompt": {
+        "utc": "2026-12-13T16:16:28Z",
+        "madrid": "2026-12-13T17:16:28+01:00"
+      },
+      "prs": [],
+      "agent_replies": 1,
+      "usage_session_total": {
+        "cost_usd": 2.43,
+        "input_tokens": 62,
+        "output_tokens": 3580,
+        "cache_read_tokens": 2742689,
+        "cache_write_tokens": 220338
+      },
+      "usage_this_week": {
+        "cost_usd": 2.43,
+        "input": 62,
+        "output": 3580,
+        "cache_read": 2742689,
+        "cache_write": 220338,
+        "note": "acumulado de get_session; la sesión empezó en el periodo y sus eventos de turno suman menos (o no hay)"
+      },
+      "turns": {
+        "turns_total": 25,
+        "turns_by_origin": {
+          "task-notification": 1,
+          "human": 8,
+          "desconocido": 16
+        },
+        "turns_with_error": [],
+        "active_time_ms": 71425,
+        "subagents_spawned": 0
+      },
+      "rate_limit_windows_seen": [
+        1797165000,
+        1797184200
+      ],
+      "notes": ""
+    }
+  ],
+  "prs": {
+    "merged": [
+      {
+        "number": 371,
+        "title": "CV-C - Modelo y proveedor por conversación",
+        "squash_sha": "0ff5a16",
+        "merged_at": "2026-12-13T09:22:35Z",
+        "files_changed": 13,
+        "additions": 1031,
+        "deletions": 65,
+        "milestone": "CV-C - Modelo y proveedor por conversación",
+        "closes_issues": [
+          367
+        ],
+        "phase": "CV",
+        "url": "https://github.com/guilu/skynet/pull/371",
+        "session_id": "session_01PyBwEX154ki1nZuk4gQbDX"
+      },
+      {
+        "number": 372,
+        "title": "CV-D - Selector del modelo en la cortina",
+        "squash_sha": "d1a7dfd",
+        "merged_at": "2026-12-13T09:40:20Z",
+        "files_changed": 15,
+        "additions": 854,
+        "deletions": 24,
+        "milestone": "CV-D - Selector de modelo y proveedor en la cortina",
+        "closes_issues": [
+          368
+        ],
+        "phase": "CV",
+        "url": "https://github.com/guilu/skynet/pull/372",
+        "session_id": "session_01PyBwEX154ki1nZuk4gQbDX"
+      },
+      {
+        "number": 373,
+        "title": "CV-E - Codex en el chat",
+        "squash_sha": "e58e867",
+        "merged_at": "2026-12-13T10:04:10Z",
+        "files_changed": 23,
+        "additions": 889,
+        "deletions": 70,
+        "milestone": "CV-E - Codex en el chat con Skyny",
+        "closes_issues": [
+          369
+        ],
+        "phase": "CV",
+        "url": "https://github.com/guilu/skynet/pull/373",
+        "session_id": "session_01PyBwEX154ki1nZuk4gQbDX"
+      },
+      {
+        "number": 375,
+        "title": "CV-F - Antigravity en el chat",
+        "squash_sha": "5b9d8ef",
+        "merged_at": "2026-12-13T12:56:53Z",
+        "files_changed": 19,
+        "additions": 514,
+        "deletions": 58,
+        "milestone": "CV-F - Antigravity en el chat con Skyny",
+        "closes_issues": [
+          370
+        ],
+        "phase": "CV",
+        "url": "https://github.com/guilu/skynet/pull/375",
+        "session_id": "session_01PyBwEX154ki1nZuk4gQbDX"
+      }
+    ],
+    "open": [
+      {
+        "number": 374,
+        "title": "UI: Espacio entre el filtro de Proyecto y la lista en Trabajos",
+        "url": "https://github.com/guilu/skynet/pull/374",
+        "created_at": "2026-12-13T09:50:51Z",
+        "milestone": null,
+        "state": "abierta",
+        "session_id": "session_01PyBwEYt6vF4sH2WPEu9Laf"
+      }
+    ]
+  },
+  "issues_closed": [
+    {
+      "number": 367,
+      "closed_at": "2026-12-13T09:22:36Z",
+      "title": "CV-C - Modelo y proveedor por conversación (API)",
+      "pr": 371
+    },
+    {
+      "number": 368,
+      "closed_at": "2026-12-13T09:40:21Z",
+      "title": "CV-D - Selector de modelo y proveedor en la cortina",
+      "pr": 372
+    },
+    {
+      "number": 369,
+      "closed_at": "2026-12-13T10:04:11Z",
+      "title": "CV-E - Codex en el chat con Skyny",
+      "pr": 373
+    },
+    {
+      "number": 370,
+      "closed_at": "2026-12-13T12:56:54Z",
+      "title": "CV-F - Antigravity en el chat con Skyny",
+      "pr": 375
+    }
+  ],
+  "milestones_closed": [
+    {
+      "number": 124,
+      "closed_at": "2026-12-13T09:22:40Z",
+      "title": "CV-C - Modelo y proveedor por conversación (API)"
+    },
+    {
+      "number": 125,
+      "closed_at": "2026-12-13T09:40:33Z",
+      "title": "CV-D - Selector de modelo y proveedor en la cortina"
+    },
+    {
+      "number": 126,
+      "closed_at": "2026-12-13T10:04:11Z",
+      "title": "CV-E - Codex en el chat con Skyny"
+    },
+    {
+      "number": 127,
+      "closed_at": "2026-12-13T12:56:55Z",
+      "title": "CV-F - Antigravity en el chat con Skyny"
+    }
+  ],
+  "dead_ends": [
+    {
+      "at": "2026-12-06T18:09:25Z",
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "pr": null,
+      "what": "Prueba de agy en headless sin sesión iniciada",
+      "detail": "El script probar-agy-mcp.sh se quedó esperando la autenticación de agy («authentication timed out») y salió con código 1 antes de contestar; el MCP recibió 0 llamadas (ni initialize ni tools/list). Causa: en el Mac, agy solo tenía la sesión guardada para el modo interactivo.",
+      "outcome": "Diego abrió agy a mano e inició sesión (18:12). Al relanzar, agy usó el MCP del workspace en headless (2 llamadas) y retomó la conversación; CV-F se pudo implementar."
+    },
+    {
+      "at": "2026-12-13T10:32:27Z",
+      "session_id": "session_01PyBwEX154ki1nZuk4gQbDX",
+      "pr": 375,
+      "what": "Fallo de CI en Docker Compose en la PR de CV-F",
+      "detail": "Un check de Docker Compose falló porque un repositorio de Gradle no respondía. Según el agente, no tenía relación con el cambio.",
+      "outcome": "Al volver a ejecutarse el check salió bien; los 12 checks quedaron en verde y la PR 375 se fusionó a las 12:57."
+    }
+  ],
+  "decisions": [
+    {
+      "at": "2026-12-13T09:18:46Z",
+      "what": "Anchos de la cortina: opción B (proporcional), en la PR de CV-D",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-13T09:22:27Z",
+      "what": "Fusionar la PR 371 (CV-C, API del modelo por conversación)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-13T09:40:41Z",
+      "what": "Fusionar a mano la PR 372 (CV-D, selector de modelo y proveedor en la cortina)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-13T10:04:02Z",
+      "what": "Fusionar la PR 373 (CV-E, Codex en el chat)",
+      "by": "Diego"
+    },
+    {
+      "at": "2026-12-13T12:56:43Z",
+      "what": "Fusionar la PR 375 (CV-F, Antigravity en el chat); cierra el hito CV",
+      "by": "Diego"
+    }
+  ],
+  "summary": {
+    "prompts": 11,
+    "sessions": 4,
+    "sessions_note": "sesiones con prompts o turnos esta semana: hilos de trabajo + coordinadores del chat del proyecto",
+    "windows_5h": {
+      "total": 3,
+      "per_day": {
+        "lunes": 0,
+        "martes": 0,
+        "miércoles": 0,
+        "jueves": 0,
+        "viernes": 0,
+        "sábado": 1,
+        "domingo": 2
+      },
+      "sparkline": {
+        "es": [
+          {
+            "d": "L",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "M",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "X",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "J",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "V",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "S",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "D",
+            "v": 2,
+            "on": 1
+          }
+        ],
+        "en": [
+          {
+            "d": "M",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "T",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "W",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "T",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "F",
+            "v": 0,
+            "on": 0
+          },
+          {
+            "d": "S",
+            "v": 1,
+            "on": 1
+          },
+          {
+            "d": "S",
+            "v": 2,
+            "on": 1
+          }
+        ],
+        "max": 2
+      },
+      "before_monday": {
+        "label": "domingo anterior, desde 18:04",
+        "windows": 0,
+        "prompts": 0,
+        "shared_with_previous_report": [
+          {
+            "start": {
+              "utc": "2026-12-06T16:50:00Z",
+              "madrid": "2026-12-06T17:50:00+01:00"
+            },
+            "end": {
+              "utc": "2026-12-06T21:50:00Z",
+              "madrid": "2026-12-06T22:50:00+01:00"
+            },
+            "prompts_in_this_report": 2
+          }
+        ],
+        "note": "ventanas del domingo anterior al lunes; cuentan en total pero no en per_day ni en sparkline. Las de shared_with_previous_report empezaron antes de --desde, ya están en el informe anterior y no se cuentan aquí"
+      },
+      "method": "una ventana por cada valor distinto de five_hour.resetsAt en los rate_limit_event; los prompts que no caen en ninguna se agrupan en ventanas inferidas desde su hora en punto"
+    },
+    "prompts_per_window": 3.7,
+    "first_timestamp": {
+      "utc": "2026-12-06T18:09:05Z",
+      "madrid": "2026-12-06T19:09:05+01:00"
+    },
+    "last_timestamp": {
+      "utc": "2026-12-13T16:16:28Z",
+      "madrid": "2026-12-13T17:16:28+01:00"
+    },
+    "days_without_activity": [
+      "lunes",
+      "martes",
+      "miércoles",
+      "jueves",
+      "viernes"
+    ],
+    "days_not_yet_elapsed": [],
+    "weekly_quota": {
+      "exhausted": false,
+      "warning": false,
+      "seven_day_utilization_max": 0.11,
+      "statuses_seen": [
+        "allowed"
+      ],
+      "periods": [
+        {
+          "resets_at": {
+            "utc": "2026-12-12T20:00:00Z",
+            "madrid": "2026-12-12T21:00:00+01:00"
+          },
+          "seven_day_utilization_max": 0.11,
+          "statuses_seen": [],
+          "warning": false,
+          "exhausted": false,
+          "events_from": "2026-12-06T17:04:42.658997Z",
+          "events_to": "2026-12-06T18:19:02.535728Z"
+        },
+        {
+          "resets_at": {
+            "utc": "2026-12-19T20:00:00Z",
+            "madrid": "2026-12-19T21:00:00+01:00"
+          },
+          "seven_day_utilization_max": 0.1,
+          "statuses_seen": [],
+          "warning": false,
+          "exhausted": false,
+          "events_from": "2026-12-13T09:11:30.670942Z",
+          "events_to": "2026-12-13T16:16:37.070953Z"
+        }
+      ],
+      "overage_used": false,
+      "five_hour_limit_reached": [],
+      "note": "allowed_warning = aviso de uso alto, no agotada; exhausted solo si el límite semanal llegó al 100 % o lo rechazó. Los rechazos del límite de 5 h van en five_hour_limit_reached"
+    },
+    "prs_merged": 4,
+    "prs_merged_by_repo": {
+      "guilu/skynet": 4,
+      "guilu/forma": 24,
+      "guilu/casa-nueva": 2
+    },
+    "prs_open": 1,
+    "prs_cumulative_skynet": 197,
+    "lines": {
+      "added": 3288,
+      "removed": 217,
+      "files_changed_net": {
+        "files": 52,
+        "added": 3209,
+        "removed": 138,
+        "note": "git diff de main del domingo 6 a las 17:04 UTC (5e2aa2b, tras la #366) → main del domingo 13 (5b9d8ef, tras la #375)"
+      }
+    },
+    "flyway_migrations": {
+      "range": "V67",
+      "added": [
+        "control-plane/src/main/resources/db/migration/V67__chat_turn_model.sql"
+      ],
+      "engine": "Flyway / PostgreSQL"
+    },
+    "issues_closed": 4,
+    "milestones_closed": 4,
+    "deploys_to_production": null,
+    "cost_usd_week_estimate": 19.21,
+    "all_projects": {
+      "prs_merged": 30,
+      "lines_added": 37575,
+      "lines_removed": 4259,
+      "issues_closed": 23,
+      "note": "Skynet con todos sus datos; Forma y Casa Nueva solo con GitHub; Homelab con lo que cuenta Diego (sin PRs). Prompts, ventanas, cuota y coste son solo de Skynet."
+    }
+  },
+  "windows_5h": [
+    {
+      "start": {
+        "utc": "2026-12-06T16:50:00Z",
+        "madrid": "2026-12-06T17:50:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-06T21:50:00Z",
+        "madrid": "2026-12-06T22:50:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 2,
+      "utilization_5h_max": 0.35,
+      "utilization_7d_max": 0.11,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEX154ki1nZuk4gQbDX",
+        "session_01PyBwEXALukJxMNknBDmxdy"
+      ],
+      "source": "rate_limit_event",
+      "shared_with_previous_report": true
+    },
+    {
+      "start": {
+        "utc": "2026-12-12T17:00:00Z",
+        "madrid": "2026-12-12T18:00:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-12T22:00:00Z",
+        "madrid": "2026-12-12T23:00:00+01:00"
+      },
+      "weekday": "sábado",
+      "prompts": 1,
+      "utilization_5h_max": null,
+      "utilization_7d_max": null,
+      "status": [],
+      "sessions": [],
+      "source": "inferida_de_prompts",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-13T07:30:00Z",
+        "madrid": "2026-12-13T08:30:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-13T12:30:00Z",
+        "madrid": "2026-12-13T13:30:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 6,
+      "utilization_5h_max": 0.37,
+      "utilization_7d_max": 0.1,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEW2yPBiTiBhzUCZHZm",
+        "session_01PyBwEX154ki1nZuk4gQbDX",
+        "session_01PyBwEYt6vF4sH2WPEu9Laf"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-13T12:50:00Z",
+        "madrid": "2026-12-13T13:50:00+01:00"
+      },
+      "end": {
+        "utc": "2026-12-13T17:50:00Z",
+        "madrid": "2026-12-13T18:50:00+01:00"
+      },
+      "weekday": "domingo",
+      "prompts": 2,
+      "utilization_5h_max": 0.05,
+      "utilization_7d_max": 0.1,
+      "status": [
+        "allowed"
+      ],
+      "sessions": [
+        "session_01PyBwEW2yPBiTiBhzUCZHZm",
+        "session_01PyBwEX154ki1nZuk4gQbDX"
+      ],
+      "source": "rate_limit_event",
+      "before_monday": false
+    }
+  ],
+  "unavailable": [
+    {
+      "item": "skills_used",
+      "why": "Los registros a los que llego no listan las herramientas ni las skills invocadas por turno."
+    },
+    {
+      "item": "deploys_to_production",
+      "why": "No hay despliegues registrados en estas sesiones; Hermes despliega fuera de ellas."
+    },
+    {
+      "item": "engram",
+      "why": "Las sesiones en la nube no usan Engram."
+    },
+    {
+      "item": "periodo ampliado",
+      "why": "El informe empieza el domingo 6 a las 17:04 UTC, donde terminó el de la semana anterior."
+    },
+    {
+      "item": "coordinadores sin localizar",
+      "why": "Del domingo 6 a las 18:19 UTC al sábado 13 a las 09:11 UTC el chat lo atendieron coordinadores que no aparecen como padre de ningún hilo; su uso y coste no están. Un mensaje de Diego en el chat (viernes 12 a las 17:13 UTC, sobre la skill del recap) queda sin sesión."
+    },
+    {
+      "item": "otros proyectos: prompts, sesiones, ventanas, tokens y coste",
+      "why": "Homelab, Casa Nueva y Forma son otros proyectos de Claude (o trabajo fuera de este proyecto). Desde aquí no se ven sus hilos ni sus sesiones: list_sessions no lista sesiones de proyectos y las herramientas de hilos solo leen este proyecto. De ellos solo hay datos de GitHub (otros_proyectos). Para tenerlos completos, cada proyecto tendría que generar su propio informe."
+    },
+    {
+      "item": "Forma: quién hizo las PRs",
+      "why": "Las ramas de Forma (feat/…, fix/…, guilu/…) no dicen con qué agente se hicieron; no se atribuyen a Claude, Codex ni Antigravity."
+    },
+    {
+      "item": "uso de esta sesión",
+      "why": "La sesión que genera el fichero no se incluye en los totales."
+    },
+    {
+      "item": "lo posterior a la hora de generación",
+      "why": "El informe se generó el domingo 13 por la tarde; la #374 de Skynet y la #3 de Casa Nueva siguen abiertas."
+    },
+    {
+      "item": "Homelab",
+      "why": "No hay PRs ni commits: el diagrama se generó en el sandbox de Claude y no se guardó. Lo que consta es lo que contó Diego; su sesión no se ve desde aquí."
+    }
+  ],
+  "digest_markdown": "# Semana 2026-12-07 (Europe/Madrid) · desde 2026-12-06 18:04\n\n## skynet\n\n- 2026-12-06 19:09 · Elegir modelo y proveedor en el chat · el resumen es el siguiente:     ~/   19:06  ./probar-agy-mcp.sh == agy: 1.5.25 == 1. Primera pregunta (headless, con el MCP del workspace)     código 1    conversación: (no la encuentro en la salida) == 2. Segunda pregunta en la misma conversación (--conversation)  ================ RESUMEN (pégalo en el hilo) ================ agy: 1.5.25 llamadas al MCP: 0 (initialize: 0, tools/list: 0) la palabra sale en la respuesta 1: no conversación reanudable: no --- eventos y herramientas de la respuesta 1:   result: 1   herramientas: ninguna   result: {\"status\": null, \"response\": null, \"denied_actions\": null} --- últimas líneas de error de agy (si las hay):    Waiting for authentication (timeout 60s)...   Or, paste the authorization code here and press Enter:   Error: authentication timed out.   error: authentication failed or timed out =============================================================\n- 2026-12-06 19:12 · Elegir modelo y proveedor en el chat · he abierto agy y me he logueado. Luego ejecuto y me sale: == agy: 1.5.25 == 1. Primera pregunta (headless, con el MCP del workspace)    código 0    conversación: 7c52fed0-55d4-4af4-95c6-f6d2e0cdc28b == 2. Segunda pregunta en la misma conversación (--conversation)    código 0  ================ RESUMEN (pégalo en el hilo) ================ agy: 1.5.25 llamadas al MCP: 2 (initialize: 2, tools/list: 2) la palabra sale en la respuesta 1: sí conversación reanudable: sí la palabra sale en la respuesta 2: sí --- eventos y herramientas de la respuesta 1:   init: 1   step_update: 8   result: 1   herramientas: call_mcp_tool, read_file   result: {\"status\": null, \"response\": null, \"denied_actions\": null} --- últimas líneas de error de agy (si las hay): =============================================================\n- 2026-12-12 18:13 · Chat del proyecto · la skill del recap es solo para el proyecto skynet?\n- 2026-12-13 10:11 · Elegir modelo y proveedor en el chat · el ancho de la barra lateral izquierda (que contiene las conversaciones) y tambien el ancho d ela conversación en la vista web puede ser más grande. En la barra izquierda podemos evitar el scroll horizontal, permitiendo 2 líneas por conversación y una elipsis al final de la segunda linea si todavía hay más. Sobre el ancho de la seccion lateral y la seccion de la conversación no sé si está en % o fijo, vamos a probar un par de tamaños, enseñame bocetos y decidimos  [Adjuntos: image.png, image.png]\n- 2026-12-13 10:22 · Elegir modelo y proveedor en el chat · fusiona\n- 2026-12-13 10:40 · Elegir modelo y proveedor en el chat · acabo de fusionarla yo manualmente\n- 2026-12-13 10:41 · Elegir modelo y proveedor en el chat · recuerdame que era CV-E\n- 2026-12-13 10:45 · Separar el filtro de Proyecto en Trabajos · Hay una pequeña pega de UI en la pagina de Trabajos. NO hay espacio entre el combo de Proyectos y el panel con el resultado de los trabajos. Hay que darle un poco de padding  [Adjuntos: image.png, image.png]\n- 2026-12-13 11:04 · Elegir modelo y proveedor en el chat · fusiona\n- 2026-12-13 13:56 · Elegir modelo y proveedor en el chat · fusiona\n- 2026-12-13 17:16 · Chat del proyecto · Puedes generar el recap de la semana pero añadiendo todos los proyectos? Skynet,Homelab,Casa Nueva y Forma?\n\n## Summary\n\n- prompts: 11\n- sesiones: 4\n- ventanas de 5 h: 3 (lunes 0, martes 0, miércoles 0, jueves 0, viernes 0, sábado 1, domingo 2)\n- primera marca: 2026-12-06T19:09:05+01:00 · última: 2026-12-13T17:16:28+01:00\n- días sin actividad: lunes, martes, miércoles, jueves, viernes\n- cuota semanal agotada: no; periodo hasta 2026-12-12T21:00:00+01:00: uso máx. 0.11; periodo hasta 2026-12-19T21:00:00+01:00: uso máx. 0.1\n- límite de 5 h alcanzado: no\n- PRs fusionadas: 4 · +3288 / -217 líneas\n\n## Otros proyectos (solo GitHub)\n\n- Forma: 24 PRs fusionadas · +31110 / -3978 líneas\n- Casa Nueva: 2 PRs fusionadas · +3177 / -64 líneas\n- Homelab: actividad sin PRs · JSON generado con Hermes y diagrama en PNG en el sandbox de Claude; nada guardado en guilu/homelab-diagram\n- Total todos los proyectos: 30 PRs · +37575 / -4259 líneas",
+  "other_projects": [
+    {
+      "key": "forma",
+      "name": "Forma",
+      "repo": "guilu/forma",
+      "source": "GitHub (gh api REST)",
+      "prs_merged": [
+        {
+          "number": 299,
+          "title": "✨ feat(nutrición): generar y revisar planes desde la cuenta",
+          "merged_at": "2026-12-06T22:07:10Z",
+          "merge_commit_sha": "617fda0",
+          "files_changed": 50,
+          "additions": 1243,
+          "deletions": 185,
+          "head": "feat/generacion-planes-cuenta",
+          "url": "https://github.com/guilu/forma/pull/299"
+        },
+        {
+          "number": 300,
+          "title": "✨ feat(nutrición): añadir un diario editable por fecha",
+          "merged_at": "2026-12-07T11:36:36Z",
+          "merge_commit_sha": "efbf57f",
+          "files_changed": 23,
+          "additions": 662,
+          "deletions": 133,
+          "head": "feat/diario-nutricion-editable",
+          "url": "https://github.com/guilu/forma/pull/300"
+        },
+        {
+          "number": 301,
+          "title": "✨ feat(nutrición): lista de la compra desde el plan, vista semanal, escalado, recetas y equivalencias",
+          "merged_at": "2026-12-08T07:50:07Z",
+          "merge_commit_sha": "1af5153",
+          "files_changed": 82,
+          "additions": 3282,
+          "deletions": 591,
+          "head": "feat/compra-desde-plan-y-envases",
+          "url": "https://github.com/guilu/forma/pull/301"
+        },
+        {
+          "number": 308,
+          "title": "🐛 fix(compra): la lista regenerada dice su semana y elige el mismo producto siempre",
+          "merged_at": "2026-12-08T21:31:08Z",
+          "merge_commit_sha": "5c131c8",
+          "files_changed": 7,
+          "additions": 200,
+          "deletions": 25,
+          "head": "guilu/fix-compra-la-lista-regenerada-dice-su-semana-y",
+          "url": "https://github.com/guilu/forma/pull/308"
+        },
+        {
+          "number": 310,
+          "title": "✨ feat(compra): la lista dice de qué plan sale y avisa cuando el plan ha cambiado",
+          "merged_at": "2026-12-09T06:53:47Z",
+          "merge_commit_sha": "4689e58",
+          "files_changed": 25,
+          "additions": 1273,
+          "deletions": 132,
+          "head": "guilu/feat-compra-la-lista-dice-de-que-plan-sale-y-avi",
+          "url": "https://github.com/guilu/forma/pull/310"
+        },
+        {
+          "number": 311,
+          "title": "🧪 test(compra): evitar borrados de tablas enteras sobre la base H2 compartida",
+          "merged_at": "2026-12-09T07:53:59Z",
+          "merge_commit_sha": "e2cca00",
+          "files_changed": 21,
+          "additions": 104,
+          "deletions": 52,
+          "head": "guilu/test-compra-jdbcshoppinglistrepositorytest-no-de",
+          "url": "https://github.com/guilu/forma/pull/311"
+        },
+        {
+          "number": 312,
+          "title": "✨ feat(compra): cada artículo dice en qué días y comidas del plan se usa",
+          "merged_at": "2026-12-09T08:23:49Z",
+          "merge_commit_sha": "5af78f3",
+          "files_changed": 22,
+          "additions": 1619,
+          "deletions": 136,
+          "head": "feat/compra-usos-del-plan",
+          "url": "https://github.com/guilu/forma/pull/312"
+        },
+        {
+          "number": 313,
+          "title": "✨ feat(compra): avisar de las comidas del plan que la lista no cubre",
+          "merged_at": "2026-12-09T13:38:22Z",
+          "merge_commit_sha": "167adf1",
+          "files_changed": 24,
+          "additions": 1564,
+          "deletions": 32,
+          "head": "feat/305-compra-avisa-comidas-no-cubiertas",
+          "url": "https://github.com/guilu/forma/pull/313"
+        },
+        {
+          "number": 314,
+          "title": "🐛 fix(compra): calcular envases por unidades y señalar artículos sin cantidad calculada",
+          "merged_at": "2026-12-09T18:07:34Z",
+          "merge_commit_sha": "3c8d175",
+          "files_changed": 48,
+          "additions": 1872,
+          "deletions": 140,
+          "head": "fix/306-compra-envases-por-unidades",
+          "url": "https://github.com/guilu/forma/pull/314"
+        },
+        {
+          "number": 315,
+          "title": "✨ feat(compra): descontar lo que sobra de la semana anterior (despensa)",
+          "merged_at": "2026-12-09T20:52:38Z",
+          "merge_commit_sha": "03e14fe",
+          "files_changed": 56,
+          "additions": 4330,
+          "deletions": 145,
+          "head": "feat/307-compra-despensa",
+          "url": "https://github.com/guilu/forma/pull/315"
+        },
+        {
+          "number": 317,
+          "title": "🐛 fix(admin): los botones del detalle del catálogo ya no se salen en móvil",
+          "merged_at": "2026-12-09T21:09:44Z",
+          "merge_commit_sha": "5c3eda0",
+          "files_changed": 2,
+          "additions": 23,
+          "deletions": 14,
+          "head": "fix/316-admin-botones-detalle-movil",
+          "url": "https://github.com/guilu/forma/pull/317"
+        },
+        {
+          "number": 327,
+          "title": "📝 docs(agents): poner al día AGENTS.md, .ai y el roadmap con el estado real del repositorio",
+          "merged_at": "2026-12-11T16:44:11Z",
+          "merge_commit_sha": "fe4751e",
+          "files_changed": 3,
+          "additions": 56,
+          "deletions": 28,
+          "head": "docs/320-agents-md-al-dia",
+          "url": "https://github.com/guilu/forma/pull/327"
+        },
+        {
+          "number": 328,
+          "title": "🐛 fix(compra): elegir el producto que abarata la compra, no el de menor id",
+          "merged_at": "2026-12-11T16:44:29Z",
+          "merge_commit_sha": "639005e",
+          "files_changed": 4,
+          "additions": 593,
+          "deletions": 52,
+          "head": "fix/319-compra-producto-mas-barato",
+          "url": "https://github.com/guilu/forma/pull/328"
+        },
+        {
+          "number": 329,
+          "title": "✨ feat(compra): refrescar precios de la tienda automáticamente y mostrar su antigüedad",
+          "merged_at": "2026-12-11T19:07:30Z",
+          "merge_commit_sha": "18a5533",
+          "files_changed": 37,
+          "additions": 1406,
+          "deletions": 40,
+          "head": "feat/318-compra-precios-automaticos",
+          "url": "https://github.com/guilu/forma/pull/329"
+        },
+        {
+          "number": 331,
+          "title": "🐛 fix(admin): la tabla de Compra cabe en móvil, se puede sincronizar todo y se ve qué no sincroniza",
+          "merged_at": "2026-12-11T20:06:14Z",
+          "merge_commit_sha": "465b592",
+          "files_changed": 20,
+          "additions": 1366,
+          "deletions": 205,
+          "head": "fix/330-admin-sincronizar-todo",
+          "url": "https://github.com/guilu/forma/pull/331"
+        },
+        {
+          "number": 332,
+          "title": "♻️ refactor(compra): partir ShoppingListService antes de seguir creciendo",
+          "merged_at": "2026-12-11T20:06:42Z",
+          "merge_commit_sha": "92637b8",
+          "files_changed": 13,
+          "additions": 2296,
+          "deletions": 1244,
+          "head": "refactor/321-compra-partir-shopping-list-service",
+          "url": "https://github.com/guilu/forma/pull/332"
+        },
+        {
+          "number": 333,
+          "title": "✨ feat(compra): detectar desfase de la lista cuando cambia el catálogo",
+          "merged_at": "2026-12-12T08:47:40Z",
+          "merge_commit_sha": "5c6249c",
+          "files_changed": 17,
+          "additions": 1146,
+          "deletions": 134,
+          "head": "feat/322-compra-desfase-por-catalogo",
+          "url": "https://github.com/guilu/forma/pull/333"
+        },
+        {
+          "number": 334,
+          "title": "✨ feat(compra): avisar de lo que caduca pronto en la despensa",
+          "merged_at": "2026-12-12T08:48:09Z",
+          "merge_commit_sha": "987d519",
+          "files_changed": 28,
+          "additions": 940,
+          "deletions": 123,
+          "head": "feat/326-compra-aviso-caducidad",
+          "url": "https://github.com/guilu/forma/pull/334"
+        },
+        {
+          "number": 335,
+          "title": "🐛 fix(compra): no descontar dos veces una corrección manual de despensa a mitad de semana",
+          "merged_at": "2026-12-12T10:45:49Z",
+          "merge_commit_sha": "b44a860",
+          "files_changed": 6,
+          "additions": 515,
+          "deletions": 40,
+          "head": "fix/323-despensa-correccion-a-mitad-de-semana",
+          "url": "https://github.com/guilu/forma/pull/335"
+        },
+        {
+          "number": 336,
+          "title": "✨ feat(compra): añadir artículos manuales a la lista, también desde comidas no cubiertas",
+          "merged_at": "2026-12-12T10:46:56Z",
+          "merge_commit_sha": "f44e39e",
+          "files_changed": 39,
+          "additions": 2738,
+          "deletions": 124,
+          "head": "feat/324-compra-articulos-manuales",
+          "url": "https://github.com/guilu/forma/pull/336"
+        },
+        {
+          "number": 337,
+          "title": "✨ feat(compra): la despensa descuenta lo que comes según el diario, no el plan entero",
+          "merged_at": "2026-12-12T19:14:03Z",
+          "merge_commit_sha": "bd315e8",
+          "files_changed": 39,
+          "additions": 2015,
+          "deletions": 71,
+          "head": "feat/325-despensa-segun-diario",
+          "url": "https://github.com/guilu/forma/pull/337"
+        },
+        {
+          "number": 339,
+          "title": "🐛 fix(compra): fundir productos de tienda duplicados y no dejar crear más",
+          "merged_at": "2026-12-12T22:13:14Z",
+          "merge_commit_sha": "9ca0c43",
+          "files_changed": 12,
+          "additions": 731,
+          "deletions": 13,
+          "head": "fix/338-compra-productos-duplicados",
+          "url": "https://github.com/guilu/forma/pull/339"
+        },
+        {
+          "number": 340,
+          "title": "✨ feat(training): la sesión pasa a tarjetas y las series se registran de una en una",
+          "merged_at": "2026-12-13T00:04:23Z",
+          "merge_commit_sha": "b0ac8fa",
+          "files_changed": 28,
+          "additions": 1071,
+          "deletions": 315,
+          "head": "feat/sesion-serie-a-serie",
+          "url": "https://github.com/guilu/forma/pull/340"
+        },
+        {
+          "number": 341,
+          "title": "🐛 fix(training): la página de la sesión dibuja frente y espalda con los músculos iluminados",
+          "merged_at": "2026-12-13T08:50:01Z",
+          "merge_commit_sha": "d3acbfc",
+          "files_changed": 3,
+          "additions": 65,
+          "deletions": 4,
+          "head": "fix/sesion-figuras-musculares",
+          "url": "https://github.com/guilu/forma/pull/341"
+        }
+      ],
+      "prs_open_list": [],
+      "issues_closed": 19,
+      "issues_closed_note": "19 issues cerradas por sus PRs (#302-#326, #330, #338); además las #1-#6 (MVPs antiguos) se cerraron a mano el martes 8 a las 08:14 UTC y no se cuentan",
+      "milestones_closed": 0,
+      "focus": "lista de la compra y despensa (compra), diario de nutrición y sesión de entrenamiento",
+      "lines": {
+        "added": 31110,
+        "removed": 3978
+      }
+    },
+    {
+      "key": "casa-nueva",
+      "name": "Casa Nueva",
+      "repo": "guilu/casa-nueva",
+      "source": "GitHub (gh api REST); ramas claude/project-thread-… de un proyecto de Claude que no es este",
+      "prs_merged": [
+        {
+          "number": 1,
+          "title": "Modelo 3D de la casa y visor interactivo",
+          "merged_at": "2026-12-09T17:27:03Z",
+          "merge_commit_sha": "8328729",
+          "files_changed": 15,
+          "additions": 3014,
+          "deletions": 0,
+          "head": "claude/project-thread-qv0ne5",
+          "url": "https://github.com/guilu/casa-nueva/pull/1"
+        },
+        {
+          "number": 2,
+          "title": "Puerta doble del salón, puertas en roble y suelos",
+          "merged_at": "2026-12-09T18:02:35Z",
+          "merge_commit_sha": "ac69b0e",
+          "files_changed": 9,
+          "additions": 163,
+          "deletions": 64,
+          "head": "claude/project-thread-qv0ne5",
+          "url": "https://github.com/guilu/casa-nueva/pull/2"
+        }
+      ],
+      "prs_open_list": [
+        {
+          "number": 3,
+          "title": "Puerta de entrada a la izquierda y tarima más clara y aleatoria",
+          "created_at": "2026-12-10T18:44:18Z",
+          "url": "https://github.com/guilu/casa-nueva/pull/3"
+        }
+      ],
+      "direct_commits_to_main": [
+        {
+          "sha": "dcfe056",
+          "at": "2026-12-08T13:53:24Z",
+          "title": "Estructura inicial: README, carpetas y planos limpios"
+        }
+      ],
+      "issues_closed": 0,
+      "milestones_closed": 0,
+      "focus": "repositorio nuevo: modelo 3D de la casa y visor interactivo",
+      "lines": {
+        "added": 3177,
+        "removed": 64
+      }
+    },
+    {
+      "key": "homelab",
+      "name": "Homelab",
+      "repo": "guilu/homelab-diagram",
+      "source": "lo que cuenta Diego en el chat (domingo 13); GitHub sin cambios",
+      "prs_merged": [],
+      "note": "actividad sin PRs",
+      "lines": {
+        "added": 0,
+        "removed": 0
+      },
+      "activity": "Diego generó el JSON del homelab con Hermes y lanzó la generación del diagrama en el sandbox de Claude (sale un PNG). No abrió PRs ni guardó cambios en guilu/homelab-diagram (fork de otro repo).",
+      "outputs": [
+        "diagrama del homelab en PNG (no guardado en el repo)"
+      ]
+    }
+  ]
+}
