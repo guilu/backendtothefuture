@@ -7,18 +7,11 @@ const BASE = "https://backendtothefuture.com";
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-      disallow: [
-        // Internal design reference — kept out of the index.
-        "/design-system/",
-        // Render targets for the social cards. Nothing links here and there is
-        // no article on them — one headline and a count — so a search result
-        // pointing at one would be a dead end where /blog/ belongs.
-      ],
-    },
+    // /design-system/ is not disallowed on purpose: it carries
+    // `noindex`, and a crawler blocked by robots.txt never gets to read it, so
+    // a linked URL could still be indexed without a snippet.
+    rules: { userAgent: "*", allow: "/" },
+    // No `host`: a Yandex-only directive that Google ignores.
     sitemap: `${BASE}/sitemap.xml`,
-    host: BASE,
   };
 }

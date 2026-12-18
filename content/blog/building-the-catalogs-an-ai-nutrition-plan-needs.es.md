@@ -43,7 +43,7 @@ genera planes que no se sostienen.
 | Tokens de salida | 1,87 M |
 
 El dato que me interesa de ahí es el último bloque. La semana pasada
-[agoté la cuota semanal el viernes por la tarde](/blog/spec-driven-ai-agents-with-gentle-ai-and-the-token-bill).
+[agoté la cuota semanal el viernes por la tarde](/blog/spec-driven-ai-agents-with-gentle-ai-and-the-token-bill/).
 Esta ha entrado sin sustos con un volumen de trabajo parecido, y no es porque
 haya optimizado nada: es porque **siete PRs de CRUD sobre un modelo de datos ya
 pensado consumen muchísimo menos que siete historias con ciclo de specs

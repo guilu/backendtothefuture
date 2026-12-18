@@ -3,7 +3,7 @@ import BlogLayout from "@/components/BlogLayout";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { LangProvider } from "@/context/LangContext";
-import { alternatesFor } from "@/lib/metadata";
+import { alternatesFor, ogLocale } from "@/lib/metadata";
 import { blogOgPath, OG_WIDTH, OG_HEIGHT } from "@/lib/og";
 import type { Metadata } from "next";
 
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     description: BLOG_DESC,
     url: "https://backendtothefuture.com/en/blog/",
     siteName: "Backend to the Future",
-    locale: "en_US",
+    ...ogLocale("en"),
     images: [{ url: OG_IMAGE, width: OG_WIDTH, height: OG_HEIGHT, alt: BLOG_TITLE }],
   },
   twitter: {
