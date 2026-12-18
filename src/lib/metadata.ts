@@ -58,7 +58,7 @@ export function rootMetadata(lang: Lang): Metadata {
       description: copy.short,
       url: `${BASE}${home}`,
       siteName: "Backend to the Future",
-      locale: copy.locale,
+      ...ogLocale(lang),
       type: "website",
       images: [{ url: "/home-og.jpg", width: 1200, height: 630, alt: "Backend to the Future" }],
     },
@@ -87,4 +87,16 @@ export function alternatesFor(barePath: string, lang: Lang) {
     languages: languageAlternates(barePath),
     types: { "application/rss+xml": lang === "es" ? "/feed.xml" : "/en/feed.xml" },
   };
+}
+
+/**
+ * `og:locale` plus the other language as `og:locale:alternate`.
+ *
+ * <p>Like `alternates`, a page-level `openGraph` **replaces** the layout's, so
+ * every page that declared its own card silently lost the locale. Spread this
+ * into each page's `openGraph` instead of writing the locale by hand.
+ */
+export function ogLocale(lang: Lang) {
+  const other: Lang = lang === "es" ? "en" : "es";
+  return { locale: COPY[lang].locale, alternateLocale: [COPY[other].locale] };
 }

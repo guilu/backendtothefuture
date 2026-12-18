@@ -3,6 +3,7 @@
 import { ArrowIcon } from "./design-system/Icons";
 import HeroArt from "./HeroArt";
 import { useLang } from "@/context/LangContext";
+import { localizePath } from "@/lib/i18n";
 
 const copy = {
   en: {
@@ -53,7 +54,7 @@ export default function Hero() {
               {tx.projects}
               <ArrowIcon />
             </a>
-            <a href="/blog" className="btn btn-outline btn-lg">
+            <a href={localizePath("/blog/", lang)} className="btn btn-outline btn-lg">
               {tx.blog}
               <ArrowIcon />
             </a>

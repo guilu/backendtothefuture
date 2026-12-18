@@ -27,21 +27,39 @@ function bothLocales(
   ];
 }
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+/**
+ * When the cookie policy text last changed (`CookiesPolicy.tsx`). Update it by
+ * hand when the policy changes.
+ *
+ * <p>`lastModified` used to be the build time for every page that is not a
+ * post, so it moved on each deploy whether anything changed or not. Google
+ * stops trusting a site's `lastmod` once it learns the values are noise.
+ */
+const COOKIES_UPDATED = new Date("2026-08-09");
 
-  const posts = getAllPosts().flatMap((post) =>
+export default function sitemap(): MetadataRoute.Sitemap {
+  const all = getAllPosts();
+  // The home and the blog index change when a post is published, so they take
+  // the date of the newest one.
+  const latest = all
+    .map((post) => post.date)
+    .filter(Boolean)
+    .sort()
+    .at(-1);
+  const latestDate = latest ? new Date(latest) : COOKIES_UPDATED;
+
+  const posts = all.flatMap((post) =>
     bothLocales(`/blog/${post.slug}/`, {
-      lastModified: post.date ? new Date(post.date) : now,
+      lastModified: post.date ? new Date(post.date) : latestDate,
       changeFrequency: "yearly",
       priority: 0.6,
     }),
   );
 
   return [
-    ...bothLocales("/", { lastModified: now, changeFrequency: "monthly", priority: 1 }),
-    ...bothLocales("/blog/", { lastModified: now, changeFrequency: "weekly", priority: 0.8 }),
+    ...bothLocales("/", { lastModified: latestDate, changeFrequency: "monthly", priority: 1 }),
+    ...bothLocales("/blog/", { lastModified: latestDate, changeFrequency: "weekly", priority: 0.8 }),
     ...posts,
-    ...bothLocales("/cookies/", { lastModified: now, changeFrequency: "yearly", priority: 0.2 }),
+    ...bothLocales("/cookies/", { lastModified: COOKIES_UPDATED, changeFrequency: "yearly", priority: 0.2 }),
   ];
 }

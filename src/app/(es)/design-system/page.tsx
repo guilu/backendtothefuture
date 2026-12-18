@@ -35,6 +35,8 @@ export const metadata = {
   description: "Design system tokens, components and visual language for Backend to the Future.",
   // Internal design reference — keep it out of search results.
   robots: { index: false, follow: false },
+  // Its own og:url instead of the home page's inherited one.
+  openGraph: { url: "https://backendtothefuture.com/design-system/" },
 };
 
 export default function DesignSystemPage() {

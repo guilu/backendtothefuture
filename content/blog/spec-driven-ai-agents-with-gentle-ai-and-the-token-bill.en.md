@@ -19,7 +19,7 @@ That last one deserves to go first, because it's the most important decision I'v
 
 ## I swapped my own skills for someone else's
 
-[Last week was 62 pull requests](/blog/shipping-62-prs-in-a-week-with-spec-driven-ai-agents), driven by two skills I'd written myself: `/jira-sdd-specs` generated the specs for a Jira epic, `/jira-sdd-ai` implemented one story from those specs. Short cycle, two steps, one agent. It worked beautifully.
+[Last week was 62 pull requests](/en/blog/shipping-62-prs-in-a-week-with-spec-driven-ai-agents/), driven by two skills I'd written myself: `/jira-sdd-specs` generated the specs for a Jira epic, `/jira-sdd-ai` implemented one story from those specs. Short cycle, two steps, one agent. It worked beautifully.
 
 This week, halfway through, I switched to **SDD with [Gentle AI](https://github.com/Gentleman-Programming/gentle-ai)** — an open-source suite of skills and agents I'd already used on other projects. And the number changed: **20 pull requests merged** (#151 through #170), 519 files touched, +26,258 / −3,070 lines.
 

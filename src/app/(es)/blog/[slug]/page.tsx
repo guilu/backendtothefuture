@@ -6,7 +6,7 @@ import PostArticle from "@/components/PostArticle";
 import JsonLd from "@/components/JsonLd";
 import { LangProvider } from "@/context/LangContext";
 import { getAllPosts, getPostBySlug, type PostContent } from "@/lib/blog";
-import { alternatesFor } from "@/lib/metadata";
+import { alternatesFor, ogLocale } from "@/lib/metadata";
 import { AUTHOR } from "@/lib/site";
 import { imageSize } from "@/lib/imageSize";
 
@@ -46,6 +46,7 @@ export async function generateMetadata({
       description: p.description,
       url,
       siteName: "Backend to the Future",
+      ...ogLocale("es"),
       publishedTime: p.date,
       tags: p.tags,
       images: [{ url: ogImage, ...imageSize(ogImage), alt: p.title }],
@@ -79,7 +80,7 @@ export default async function BlogPostPage({
     dateModified: p.date,
     keywords: p.tags.join(", "),
     url: `${BASE}/blog/${slug}/`,
-    inLanguage: ["es", "en"],
+    inLanguage: "es",
     author: {
       "@type": "Person",
       name: AUTHOR.name,

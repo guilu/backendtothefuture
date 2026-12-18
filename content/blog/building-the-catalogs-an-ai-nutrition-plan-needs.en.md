@@ -44,7 +44,7 @@ don't hold up.
 | Output tokens | 1.87 M |
 
 The number I care about there is the last block. Last week I
-[burned through the weekly quota on Friday afternoon](/blog/spec-driven-ai-agents-with-gentle-ai-and-the-token-bill).
+[burned through the weekly quota on Friday afternoon](/en/blog/spec-driven-ai-agents-with-gentle-ai-and-the-token-bill/).
 This week came in with no scares at a similar volume of work, and it isn't
 because I optimized anything: it's because **seven CRUD PRs on a data model
 that's already been thought through cost vastly less than seven stories with a
