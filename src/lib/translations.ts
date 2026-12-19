@@ -60,10 +60,28 @@ export const t = {
     projects: {
       tag: "Projects",
       h2: ["Things I built", "for real"],
-      subtitle: "Production-grade apps. Not side projects gathering dust — things you can open right now.",
+      subtitle: "Production-grade apps. Not side projects gathering dust — things you can open right now or read on GitHub.",
       // Ordered newest first. No published dates exist for these, so the order
       // is editorial and lives here rather than being derived from anything.
       featured: [
+        {
+          id: "skynet",
+          name: "Skynet",
+          label: "WIP",
+          status: "self-hosted",
+          tagline: "Coding agents, from task to PR",
+          description:
+            "A web app to launch, follow and audit coding agents. The workflow is defined in YAML and the backend runs it: it decides which stage comes next, runs the tests itself and stops when it needs your approval. Works with Claude Code, Codex and Antigravity.",
+          tags: ["AI", "Spring Boot", "React", "PostgreSQL", "Agents"],
+          metrics: [
+            { label: "Type", value: "Web App" },
+            { label: "Stack", value: "Java + React" },
+            { label: "Status", value: "WIP" },
+          ],
+          openApp: "View the code",
+          url: "https://github.com/guilu/skynet",
+          browserUrl: "github.com/guilu/skynet",
+        },
         {
           id: "forma",
           name: "FORMA",
@@ -246,10 +264,28 @@ export const t = {
     projects: {
       tag: "Proyectos",
       h2: ["Lo que he", "construido de verdad"],
-      subtitle: "Apps de calidad productiva. No proyectos acumulando polvo — cosas que puedes abrir ahora mismo.",
+      subtitle: "Apps de calidad productiva. No proyectos acumulando polvo — cosas que puedes abrir ahora mismo o leer en GitHub.",
       // Ordenadas de más reciente a más antigua. No hay fechas de publicación
       // de estas apps, así que el orden es editorial y vive aquí.
       featured: [
+        {
+          id: "skynet",
+          name: "Skynet",
+          label: "WIP",
+          status: "autoalojado",
+          tagline: "Agentes de código, de la tarea a la PR",
+          description:
+            "Una aplicación web para lanzar, seguir y auditar agentes de programación. El workflow se define en YAML y lo gobierna el backend: decide qué fase toca, pasa los tests por su cuenta y se para cuando necesita tu aprobación. Funciona con Claude Code, Codex y Antigravity.",
+          tags: ["IA", "Spring Boot", "React", "PostgreSQL", "Agentes"],
+          metrics: [
+            { label: "Tipo", value: "Web App" },
+            { label: "Stack", value: "Java + React" },
+            { label: "Estado", value: "WIP" },
+          ],
+          openApp: "Ver el código",
+          url: "https://github.com/guilu/skynet",
+          browserUrl: "github.com/guilu/skynet",
+        },
         {
           id: "forma",
           name: "FORMA",
