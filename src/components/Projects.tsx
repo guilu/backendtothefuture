@@ -6,6 +6,14 @@ import { useLang } from "@/context/LangContext";
 import { t } from "@/lib/translations";
 
 const SCREENSHOTS: Record<string, string[]> = {
+  // Skynet's own web build with demo data: the real install is private.
+  skynet: [
+    "/screenshots/skynet/skynet-1.webp",
+    "/screenshots/skynet/skynet-2.webp",
+    "/screenshots/skynet/skynet-3.webp",
+    "/screenshots/skynet/skynet-4.webp",
+    "/screenshots/skynet/skynet-5.webp",
+  ],
   forma: [
     "/screenshots/forma/forma-1.png?v=2",
     "/screenshots/forma/forma-2.png?v=2",
@@ -42,6 +50,9 @@ function ProjectIcon({ id }: { id: string }) {
   }
   if (id === "akademia") {
     return <img src="/img/akademia.png" alt="" className="h-9 w-9 shrink-0 object-contain" />;
+  }
+  if (id === "skynet") {
+    return <img src="/img/skynet.svg" alt="" className="h-9 w-9 shrink-0 object-contain" />;
   }
   if (id === "forma") {
     return <img src="/img/forma.svg" alt="" className="h-9 w-9 shrink-0 object-contain" />;

@@ -40,7 +40,7 @@ No es solo una landing. Es la landing **y** el blog **y** la tubería que lo pub
 - 🖼️ **Open Graph dinámico** — una tarjeta por artículo y por idioma, renderizada como página real y capturada a imagen tras el build
 - 🤖 **`llms.txt`** para los rastreadores de IA
 - 📣 **Autopublicación** de artículos nuevos a Mastodon y LinkedIn desde scripts, sin pasar por la web
-- 🗂️ **Escaparate de proyectos** con carruseles de capturas de [forma](https://forma.backendtothefuture.com), [akadem.ia](https://akademia.backendtothefuture.com) y [tokenmeter](https://tokenmeter.backendtothefuture.com)
+- 🗂️ **Escaparate de proyectos** con carruseles de capturas de [Skynet](https://github.com/guilu/skynet), [forma](https://forma.backendtothefuture.com), [akadem.ia](https://akademia.backendtothefuture.com) y [tokenmeter](https://tokenmeter.backendtothefuture.com)
 - 🌗 **Tema claro y oscuro**, detectando la preferencia del sistema y recordando la elección
 - 🍪 **Consentimiento de cookies** explícito, con página de política. Analítica e intent analytics solo después de aceptar
 - 🔎 **`sitemap.ts` y `robots.ts`** nativos de Next, y JSON-LD de datos estructurados

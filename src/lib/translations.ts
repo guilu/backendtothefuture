@@ -65,6 +65,24 @@ export const t = {
       // is editorial and lives here rather than being derived from anything.
       featured: [
         {
+          id: "skynet",
+          name: "Skynet",
+          label: "WIP",
+          status: "self-hosted",
+          tagline: "Coding agents, from task to PR",
+          description:
+            "A web app to launch, follow and audit coding agents. The workflow is defined in YAML and the backend runs it: it decides which stage comes next, runs the tests itself and stops when it needs your approval. Works with Claude Code, Codex and Antigravity.",
+          tags: ["AI", "Spring Boot", "React", "PostgreSQL", "Agents"],
+          metrics: [
+            { label: "Type", value: "Web App" },
+            { label: "Stack", value: "Java + React" },
+            { label: "Status", value: "WIP" },
+          ],
+          openApp: "View the code",
+          url: "https://github.com/guilu/skynet",
+          browserUrl: "github.com/guilu/skynet",
+        },
+        {
           id: "forma",
           name: "FORMA",
           label: "WIP",
@@ -250,6 +268,24 @@ export const t = {
       // Ordenadas de más reciente a más antigua. No hay fechas de publicación
       // de estas apps, así que el orden es editorial y vive aquí.
       featured: [
+        {
+          id: "skynet",
+          name: "Skynet",
+          label: "WIP",
+          status: "autoalojado",
+          tagline: "Agentes de código, de la tarea a la PR",
+          description:
+            "Una aplicación web para lanzar, seguir y auditar agentes de programación. El workflow se define en YAML y lo gobierna el backend: decide qué fase toca, pasa los tests por su cuenta y se para cuando necesita tu aprobación. Funciona con Claude Code, Codex y Antigravity.",
+          tags: ["IA", "Spring Boot", "React", "PostgreSQL", "Agentes"],
+          metrics: [
+            { label: "Tipo", value: "Web App" },
+            { label: "Stack", value: "Java + React" },
+            { label: "Estado", value: "WIP" },
+          ],
+          openApp: "Ver el código",
+          url: "https://github.com/guilu/skynet",
+          browserUrl: "github.com/guilu/skynet",
+        },
         {
           id: "forma",
           name: "FORMA",
