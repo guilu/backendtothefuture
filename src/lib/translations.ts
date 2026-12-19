@@ -60,7 +60,7 @@ export const t = {
     projects: {
       tag: "Projects",
       h2: ["Things I built", "for real"],
-      subtitle: "Production-grade apps. Not side projects gathering dust — things you can open right now.",
+      subtitle: "Production-grade apps. Not side projects gathering dust — things you can open right now or read on GitHub.",
       // Ordered newest first. No published dates exist for these, so the order
       // is editorial and lives here rather than being derived from anything.
       featured: [
@@ -264,7 +264,7 @@ export const t = {
     projects: {
       tag: "Proyectos",
       h2: ["Lo que he", "construido de verdad"],
-      subtitle: "Apps de calidad productiva. No proyectos acumulando polvo — cosas que puedes abrir ahora mismo.",
+      subtitle: "Apps de calidad productiva. No proyectos acumulando polvo — cosas que puedes abrir ahora mismo o leer en GitHub.",
       // Ordenadas de más reciente a más antigua. No hay fechas de publicación
       // de estas apps, así que el orden es editorial y vive aquí.
       featured: [
