@@ -8,23 +8,28 @@ description: >
   published post — even if they don't say the word "recap". Triggers on Sunday
   blog-writing intent, "resumen de la semana", "entrada semanal del blog",
   "post de la semana", or mentions of the blog/chatgpt-*.md / gemini-*.md /
-  claude-*.md source files.
+  hermes-*.md / hermes-mbp2011-*.md / claude-*.md source files.
 ---
 
 # Weekly blog recap
 
 The user ships side projects on weekends and wants one blog post per week
 summarizing what was learned, tried, and shipped. The post is synthesized from
-up to three AI perspectives, each dropped into `blog/` as a raw source note:
+several AI perspectives, each dropped into `blog/` as a raw source note:
 
 - `blog/chatgpt-YYYYMMDD.md` — ChatGPT's view (user provides)
 - `blog/gemini-YYYYMMDD.md` — Gemini's view (user provides)
+- `blog/hermes-YYYYMMDD.md` — the original Hermes agent's view (user provides)
+- `blog/hermes-mbp2011-YYYYMMDD.md` — the view of a second, separate Hermes
+  agent, running on `mbp2011`, an old laptop recovered for the home network
+  (user provides). Don't merge or confuse it with `hermes-YYYYMMDD.md`: when
+  both exist, read both and attribute each one's work to the right agent.
 - `blog/claude-YYYYMMDD.md` — **you generate this one**
 
 `YYYYMMDD` is the **Monday that starts the week**. The final post is a
 bilingual pair under `content/blog/`, which the site renders.
 
-Why three sources: each model sees a different slice. Claude knows what actually
+Why several sources: each model sees a different slice. Claude knows what actually
 shipped (it did the building), ChatGPT tends to hold the exploratory/infra
 thread, Gemini tends to hold the wider portfolio/planning view. Fusing them
 gives a post no single one could write.
@@ -33,7 +38,7 @@ gives a post no single one could write.
 
 Determine the Monday of the target week as `YYYYMMDD`. Default to the current
 week's Monday unless the user names another week. Use the same date for all
-three source files and the final post's slug.
+source files and the final post's slug.
 
 ## Step 2 — Mine Claude's week
 
@@ -75,7 +80,7 @@ it. The published post is the opposite: a story, not a log.
 ## Step 4 — Detect available sources
 
 List `blog/*-YYYYMMDD.md`. Fuse **whatever exists** — don't block on a missing
-Gemini or ChatGPT file. Read each present source in full before fusing.
+Gemini, ChatGPT or Hermes file. Read each present source in full before fusing.
 
 ## Step 5 — Capture screenshots of what shipped
 
